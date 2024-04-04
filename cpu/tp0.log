@@ -1,0 +1,51 @@
+2024/04/04 00:44:19 Soy un log
+2024/04/04 00:44:19 error enviando mensaje a ip: puerto:0
+2024/04/04 00:46:53 Soy un log
+2024/04/04 00:46:53 Configuracion cargada: &{Port:0 Ip_memory: Port_memory:0 Number_felling_tlb:0 Algorithm_tlb:}
+2024/04/04 00:46:53 error enviando mensaje a ip: puerto:0
+2024/04/04 00:48:28 Soy un log
+2024/04/04 00:48:28 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 00:48:28 respuesta del servidor: 200 OK
+2024/04/04 00:54:18 Soy un log
+2024/04/04 00:54:18 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 00:54:18 error enviando mensaje a ip:127.0.0.1 puerto:8002
+2024/04/04 00:54:50 Soy un log
+2024/04/04 00:54:50 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 00:54:50 error enviando mensaje a ip:127.0.0.1 puerto:8002
+2024/04/04 00:56:07 Soy un log
+2024/04/04 00:56:07 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 00:56:07 respuesta del servidor: 200 OK
+2024/04/04 01:05:11 Soy un log
+2024/04/04 01:05:11 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:05:11 respuesta del servidor: 200 OK
+2024/04/04 01:06:52 Soy un log
+2024/04/04 01:06:52 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:06:52 respuesta del servidor: 200 OK
+2024/04/04 01:07:53 Soy un log
+2024/04/04 01:07:53 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:07:53 respuesta del servidor: 200 OK
+2024/04/04 01:07:53 Escuchando en puerto: :8003
+2024/04/04 01:08:31 Soy un log
+2024/04/04 01:08:31 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:08:31 respuesta del servidor: 200 OK
+2024/04/04 01:08:31 Escuchando en puerto: :8003
+2024/04/04 01:09:28 Me llego un mensaje de un cliente
+2024/04/04 01:09:28 {Mensaje:Hola Cpu}
+2024/04/04 01:10:04 Soy un log
+2024/04/04 01:10:04 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:10:04 respuesta del servidor: 200 OK
+2024/04/04 01:10:04 Escuchando en puerto: :8003
+2024/04/04 01:10:09 Me llego un mensaje de un cliente
+2024/04/04 01:10:09 {Mensaje:Hola Cpu}
+2024/04/04 01:11:38 Soy un log
+2024/04/04 01:11:38 Configuracion cargada: &{Port:8006 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:11:38 respuesta del servidor: 200 OK
+2024/04/04 01:11:38 Escuchando en puerto: :8006
+2024/04/04 01:11:55 Me llego un mensaje de un cliente
+2024/04/04 01:11:55 {Mensaje:Hola Cpu}
+2024/04/04 01:14:15 Soy un log
+2024/04/04 01:14:15 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/04 01:14:15 respuesta del servidor: 200 OK
+2024/04/04 01:14:15 Escuchando en puerto: :8003
+2024/04/04 01:14:18 Me llego un mensaje de un cliente
+2024/04/04 01:14:18 {Mensaje:Hola Cpu}
