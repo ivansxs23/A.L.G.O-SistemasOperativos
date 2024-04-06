@@ -23,15 +23,17 @@ func main() {
 		return
 	}
 
-	log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
+	//log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
 
-	cliente.EnviarMensaje(utils.Kernel.Ip_memory, utils.Kernel.Port_memory, "Hola memoria")
-	cliente.EnviarMensaje(utils.Kernel.Ip_cpu, utils.Kernel.Port_cpu, "Hola Cpu")
+	//cliente.EnviarMensaje(utils.Kernel.Ip_memory, utils.Kernel.Port_memory, "Hola memoria")
+	//cliente.EnviarMensaje(utils.Kernel.Ip_cpu, utils.Kernel.Port_cpu, "Hola Cpu")
 
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
+
+	mux.HandleFunc("/process", utils.HandleProcessRequest) //Implementacion de iniciar proceso
 
 	puerto := strconv.Itoa(utils.Kernel.Port)
 	puerto = ":" + puerto
@@ -39,7 +41,7 @@ func main() {
 	log.Print("Escuchando en puerto: ", puerto)
 
 	//panic("no implementado!")
-	err := http.ListenAndServe(puerto, mux) // Puerto de CPU Hardcodeado
+	err := http.ListenAndServe(puerto, mux)
 	if err != nil {
 		panic(err)
 	}
