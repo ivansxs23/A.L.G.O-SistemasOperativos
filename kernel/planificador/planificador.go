@@ -9,7 +9,7 @@ import (
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 )
 
-var CanalPcb chan *estructuras.Pcb = make(chan *estructuras.Pcb)
+//var CanalPcb chan *estructuras.Pcb = make(chan *estructuras.Pcb)
 
 func IniciarPlanificadorLargoPlazo() {
 	for {

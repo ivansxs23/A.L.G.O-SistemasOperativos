@@ -24,6 +24,7 @@ func main() {
 		log.Println("Error al cargar la configuración")
 		return
 	}
+	//hola
 
 	go planificador.IniciarPlanificadorLargoPlazo()
 
@@ -39,12 +40,12 @@ func main() {
 
 	//EndPoints Para el Checkpoint 1
 
-	mux.HandleFunc("/PUT/process", apis.HandleProcessRequest)                //Implementacion de iniciar proceso
-	mux.HandleFunc("/PUT/plani", apis.HandlePlanificationRequest)            //Implementacion de reanudar planificacion
-	mux.HandleFunc("/DELETE/process/", apis.HandleTerminateProcess)          //Implementacion de terminar proceso
-	mux.HandleFunc("/GET/process/", apis.HandleFuncandleProcessStateRequest) //Implementacion de ver estado de proceso
-	mux.HandleFunc("/GET/process", apis.HandleListProcessesRequest)          //Implementacion de listar procesos
-	mux.HandleFunc("/DELETE/plani", apis.HandlePausePlanificationRequest)    //Implementacion de pausar planificacion
+	mux.HandleFunc("/PUT/process", apis.HandleProcessRequest)                //Implementacion de iniciar proceso Probado
+	mux.HandleFunc("/PUT/plani", apis.HandlePlanificationRequest)            //Implementacion de reanudar planificacion Probado
+	mux.HandleFunc("/DELETE/process/", apis.HandleTerminateProcess)          //Implementacion de terminar proceso Probado
+	mux.HandleFunc("/GET/process/", apis.HandleFuncandleProcessStateRequest) //Implementacion de ver estado de proceso Probado
+	mux.HandleFunc("/GET/process", apis.HandleListProcessesRequest)          //Implementacion de listar procesos Probado
+	mux.HandleFunc("/DELETE/plani", apis.HandlePausePlanificationRequest)    //Implementacion de pausar planificacion Probado
 
 	puerto := strconv.Itoa(config.Kernel.Port)
 	puerto = ":" + puerto

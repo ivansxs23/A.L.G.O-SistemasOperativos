@@ -3,8 +3,8 @@ package apis
 import (
 	"encoding/json"
 	"net/http"
-	"os"
 	"strconv"
+	"strings"
 
 	"github.com/sisoputnfrba/tp-golang/kernel/globales"
 	"github.com/sisoputnfrba/tp-golang/kernel/planificador"
@@ -74,27 +74,31 @@ func HandleTerminateProcess(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Obtener el PID del path de la solicitud
-	pidStr := r.URL.Path[len("DELETE/process/"):]
-	pidTerminar, err := strconv.Atoi(pidStr)
-	if err != nil {
-		http.Error(w, "PID inválido", http.StatusBadRequest)
-		return
-	}
+	/*
+		// Obtener el PID del path de la solicitud
+		pidStr := r.URL.Path[len("DELETE/process/"):]
+		pidTerminar, err := strconv.Atoi(pidStr)
+		if err != nil {
+			http.Error(w, "PID inválido", http.StatusBadRequest)
+			return
+		}
 
-	// Obtener el proceso con el PID especificado
-	process, err := os.FindProcess(pidTerminar) //funcion que busque el proceso por pid
-	if err != nil {
-		http.Error(w, "No se pudo encontrar el proceso", http.StatusNotFound)
-		return
-	}
+		matarProceso(pidTerminar)
 
-	// Terminar el proceso
-	err = process.Kill() //Tiene que ir una funcion que finaliza un proceso
-	if err != nil {
-		http.Error(w, "No se pudo finalizar el proceso", http.StatusInternalServerError)
-		return
-	}
+		// Obtener el proceso con el PID especificado
+		process, err := os.FindProcess(pidTerminar) //funcion que busque el proceso por pid
+		if err != nil {
+			http.Error(w, "No se pudo encontrar el proceso", http.StatusNotFound)
+			return
+		}
+
+		// Terminar el proceso
+		err = process.Kill() //Tiene que ir una funcion que finaliza un proceso
+		if err != nil {
+			http.Error(w, "No se pudo finalizar el proceso", http.StatusInternalServerError)
+			return
+		}
+	*/
 
 	// Responder con éxito
 	w.WriteHeader(http.StatusOK)
@@ -114,11 +118,10 @@ func HandleFuncandleProcessStateRequest(w http.ResponseWriter, r *http.Request) 
 		return
 	}
 
-	// Obtener el PID del path de la solicitud
-	pidStr := r.URL.Path[len("GET/process/"):]
+	pidStr := strings.TrimPrefix(r.URL.Path, "/GET/process/")
 	pidEstado, err := strconv.Atoi(pidStr)
 	if err != nil {
-		http.Error(w, "PID inválido", http.StatusBadRequest)
+		http.Error(w, "Error al convertir el PID a entero", http.StatusBadRequest)
 		return
 	}
 
