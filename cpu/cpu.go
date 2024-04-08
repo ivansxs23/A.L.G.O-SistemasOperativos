@@ -12,7 +12,7 @@ import (
 
 func main() {
 
-	cliente.ConfigurarLogger()
+	cliente.ConfigurarLogger("cpu")
 	log.Println("Soy un log")
 
 	utils.Cpu = utils.IniciarConfiguracion("/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/cpu/config.json") //path hardcodeado

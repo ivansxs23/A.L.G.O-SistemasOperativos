@@ -5,23 +5,27 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/sisoputnfrba/tp-golang/kernel/utils"
+	"github.com/sisoputnfrba/tp-golang/kernel/apis"
+	"github.com/sisoputnfrba/tp-golang/kernel/config"
+	"github.com/sisoputnfrba/tp-golang/kernel/planificador"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
 
 func main() {
 
-	cliente.ConfigurarLogger()
+	cliente.ConfigurarLogger("kernel")
 	log.Println("Soy un log")
 
-	utils.Kernel = utils.IniciarConfiguracion("/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/config.json") //path hardcodeado
+	config.Kernel = config.IniciarConfiguracion("./kernel/config.json") //path hardcodeado
 	// validar que la config este cargada correctamente
 
-	if utils.Kernel == nil {
+	if config.Kernel == nil {
 		log.Println("Error al cargar la configuración")
 		return
 	}
+
+	go planificador.IniciarPlanificadorLargoPlazo()
 
 	//log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
 
@@ -33,9 +37,16 @@ func main() {
 	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 
-	mux.HandleFunc("/process", utils.HandleProcessRequest) //Implementacion de iniciar proceso
+	//EndPoints Para el Checkpoint 1
 
-	puerto := strconv.Itoa(utils.Kernel.Port)
+	mux.HandleFunc("/PUT/process", apis.HandleProcessRequest)                //Implementacion de iniciar proceso
+	mux.HandleFunc("/PUT/plani", apis.HandlePlanificationRequest)            //Implementacion de reanudar planificacion
+	mux.HandleFunc("/DELETE/process/", apis.HandleTerminateProcess)          //Implementacion de terminar proceso
+	mux.HandleFunc("/GET/process/", apis.HandleFuncandleProcessStateRequest) //Implementacion de ver estado de proceso
+	mux.HandleFunc("/GET/process", apis.HandleListProcessesRequest)          //Implementacion de listar procesos
+	mux.HandleFunc("/DELETE/plani", apis.HandlePausePlanificationRequest)    //Implementacion de pausar planificacion
+
+	puerto := strconv.Itoa(config.Kernel.Port)
 	puerto = ":" + puerto
 
 	log.Print("Escuchando en puerto: ", puerto)

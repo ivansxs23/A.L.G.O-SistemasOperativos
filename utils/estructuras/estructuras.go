@@ -5,7 +5,6 @@ type Pcb struct {
 	Program_counter int
 	Quantum         int
 	Registros       *Registros
-	Instruciones    []*Instruccion
 	Estado          string
 }
 
