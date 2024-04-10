@@ -58,3 +58,46 @@
 2024/04/08 11:42:39 Se crea el Pid 1 en NEW
 2024/04/08 11:48:07 Soy un log
 2024/04/08 11:48:07 Escuchando en puerto: :8001
+2024/04/09 12:49:50 Soy un log
+2024/04/09 12:49:50 Escuchando en puerto: :8001
+2024/04/09 12:53:16 Soy un log
+2024/04/09 12:53:16 Escuchando en puerto: :8001
+2024/04/09 12:53:46 Se crea el Pid 0 en NEW
+2024/04/09 12:56:17 Soy un log
+2024/04/09 12:56:17 Escuchando en puerto: :8001
+2024/04/09 12:56:53 Soy un log
+2024/04/09 12:56:53 Escuchando en puerto: :8001
+2024/04/09 12:57:26 Soy un log
+2024/04/09 12:57:26 Escuchando en puerto: :8001
+2024/04/09 12:57:52 http: panic serving [::1]:55123: sync: negative WaitGroup counter
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124e640, 0x130a2c0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0x10abb46?, 0xb19d90?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(...)
+	/usr/local/go/src/sync/waitgroup.go:87
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandlePlanificationRequest({0x130c770, 0xc0000a6380}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:63 +0x77
+net/http.HandlerFunc.ServeHTTP(0xc00012e100?, {0x130c770?, 0xc0000a6380?}, 0x100cd88?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130c770, 0xc0000a6380}, 0xc000092400)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0xc00006afc0?}, {0x130c770, 0xc0000a6380}, 0xc000092400)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc000126240, {0x130c938, 0xc00006ade0})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/09 13:15:59 Soy un log
+2024/04/09 13:15:59 Escuchando en puerto: :8001
+2024/04/09 13:16:07 Se crea el Pid 0 en NEW
+2024/04/10 00:25:52 Soy un log
+2024/04/10 00:25:52 Escuchando en puerto: :8001
+2024/04/10 00:26:04 Se crea el Pid 0 en NEW
+2024/04/10 00:27:48 Soy un log
+2024/04/10 00:27:48 Escuchando en puerto: :8001
+2024/04/10 00:30:45 Soy un log
+2024/04/10 00:30:45 Escuchando en puerto: :8001

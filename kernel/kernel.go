@@ -9,6 +9,7 @@ import (
 	"github.com/sisoputnfrba/tp-golang/kernel/config"
 	"github.com/sisoputnfrba/tp-golang/kernel/planificador"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
+	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
 
@@ -24,9 +25,10 @@ func main() {
 		log.Println("Error al cargar la configuración")
 		return
 	}
-	//hola
 
-	go planificador.IniciarPlanificadorLargoPlazo()
+	sem_multiprogramacion := make(chan estructuras.Pcb, config.Kernel.Multiprogramming)
+	go planificador.IniciarPlanificadorLargoPlazo(sem_multiprogramacion)
+	go planificador.PlanificadorCortoPlazo(sem_multiprogramacion)
 
 	//log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
 
@@ -40,12 +42,11 @@ func main() {
 
 	//EndPoints Para el Checkpoint 1
 
-	mux.HandleFunc("/PUT/process", apis.HandleProcessRequest)                //Implementacion de iniciar proceso Probado
-	mux.HandleFunc("/PUT/plani", apis.HandlePlanificationRequest)            //Implementacion de reanudar planificacion Probado
-	mux.HandleFunc("/DELETE/process/", apis.HandleTerminateProcess)          //Implementacion de terminar proceso Probado
-	mux.HandleFunc("/GET/process/", apis.HandleFuncandleProcessStateRequest) //Implementacion de ver estado de proceso Probado
-	mux.HandleFunc("/GET/process", apis.HandleListProcessesRequest)          //Implementacion de listar procesos Probado
-	mux.HandleFunc("/DELETE/plani", apis.HandlePausePlanificationRequest)    //Implementacion de pausar planificacion Probado
+	mux.HandleFunc("/process", apis.HandleRequestIniciar_Listar) //Implementacion de iniciar proceso Probado o Implementacion de listar procesos Probado
+
+	mux.HandleFunc("/process/", apis.HandleRequestTerminar_VerEstado) //Implementacion de terminar proceso Probado o Implementacion de ver estado de proceso Probado
+
+	mux.HandleFunc("/plani", apis.HandleIniciar_Pausar_Planificacion) //Implementacion de reanudar planificacion Probado o Implementacion de pausar planificacion Probado
 
 	puerto := strconv.Itoa(config.Kernel.Port)
 	puerto = ":" + puerto

@@ -18,8 +18,22 @@ type ProcessResponse struct {
 	Pid int `json:"Pid"`
 }
 
+func HandleRequestIniciar_Listar(w http.ResponseWriter, r *http.Request) {
+
+	switch r.Method {
+	case http.MethodPut:
+		HandleIniciarProceso(w, r)
+	case http.MethodGet:
+		HandleListarProcesos(w, r)
+
+	default:
+		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
+	}
+
+}
+
 // Implementacion de iniciar proceso
-func HandleProcessRequest(w http.ResponseWriter, r *http.Request) {
+func HandleIniciarProceso(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodPut {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
@@ -50,25 +64,51 @@ func HandleProcessRequest(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(resp)
 }
 
-func HandlePlanificationRequest(w http.ResponseWriter, r *http.Request) {
-	if r.Method != http.MethodPut {
+type ProcessInfo struct {
+	PID   int    `json:"pid"`
+	State string `json:"state"`
+}
+
+func ListProcesses() ([]ProcessInfo, error) {
+
+	return []ProcessInfo{
+		{PID: 1, State: "Running"},
+	}, nil
+}
+
+func HandleListarProcesos(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodGet {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
 	}
 
-	// Aquí puedes agregar la lógica para retomar la planificación de corto y largo plazo,
-	// en caso de que se encuentre pausada. Si la planificación no está pausada, puedes
-	// simplemente ignorar este mensaje.
+	// Obtener la lista de procesos
+	processList, err := ListProcesses()
+	if err != nil {
+		http.Error(w, "Error al obtener la lista de procesos", http.StatusInternalServerError)
+		return
+	}
 
-	globales.Semaforo.Done()
-
-	// Por simplicidad, aquí no se realiza ninguna acción específica, ya que no se proporciona un cuerpo
-	// en la solicitud y la respuesta es vacía.
-
-	w.WriteHeader(http.StatusOK)
+	// Responder con la lista de procesos
+	w.Header().Set("Content-Type", "application/json")
+	json.NewEncoder(w).Encode(processList)
 }
 
-func HandleTerminateProcess(w http.ResponseWriter, r *http.Request) {
+func HandleRequestTerminar_VerEstado(w http.ResponseWriter, r *http.Request) {
+
+	switch r.Method {
+	case http.MethodDelete:
+		HandleTerminarProceso(w, r)
+	case http.MethodGet:
+		HandleVerEstadoProceso(w, r)
+
+	default:
+		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
+	}
+
+}
+
+func HandleTerminarProceso(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodDelete {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
@@ -112,13 +152,13 @@ func GetProcessState(pid int) (string, error) {
 	return "Running", nil //Provicional
 }
 
-func HandleFuncandleProcessStateRequest(w http.ResponseWriter, r *http.Request) {
+func HandleVerEstadoProceso(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodGet {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
 	}
 
-	pidStr := strings.TrimPrefix(r.URL.Path, "/GET/process/")
+	pidStr := strings.TrimPrefix(r.URL.Path, "/process/")
 	pidEstado, err := strconv.Atoi(pidStr)
 	if err != nil {
 		http.Error(w, "Error al convertir el PID a entero", http.StatusBadRequest)
@@ -140,37 +180,39 @@ func HandleFuncandleProcessStateRequest(w http.ResponseWriter, r *http.Request) 
 	json.NewEncoder(w).Encode(resp)
 }
 
-type ProcessInfo struct {
-	PID   int    `json:"pid"`
-	State string `json:"state"`
+func HandleIniciar_Pausar_Planificacion(w http.ResponseWriter, r *http.Request) {
+
+	switch r.Method {
+	case http.MethodPut:
+		HandleIniciarPlanificacion(w, r)
+	case http.MethodDelete:
+		HandlePausarPlanificacion(w, r)
+
+	default:
+		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
+	}
+
 }
 
-func ListProcesses() ([]ProcessInfo, error) {
-
-	return []ProcessInfo{
-		{PID: 1, State: "Running"},
-	}, nil
-}
-
-func HandleListProcessesRequest(w http.ResponseWriter, r *http.Request) {
-	if r.Method != http.MethodGet {
+func HandleIniciarPlanificacion(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPut {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
 	}
 
-	// Obtener la lista de procesos
-	processList, err := ListProcesses()
-	if err != nil {
-		http.Error(w, "Error al obtener la lista de procesos", http.StatusInternalServerError)
-		return
-	}
+	// Aquí puedes agregar la lógica para retomar la planificación de corto y largo plazo,
+	// en caso de que se encuentre pausada. Si la planificación no está pausada, puedes
+	// simplemente ignorar este mensaje.
 
-	// Responder con la lista de procesos
-	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(processList)
+	globales.Semaforo.Done()
+
+	// Por simplicidad, aquí no se realiza ninguna acción específica, ya que no se proporciona un cuerpo
+	// en la solicitud y la respuesta es vacía.
+
+	w.WriteHeader(http.StatusOK)
 }
 
-func HandlePausePlanificationRequest(w http.ResponseWriter, r *http.Request) {
+func HandlePausarPlanificacion(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodDelete {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return

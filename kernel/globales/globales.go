@@ -14,3 +14,5 @@ var ListaReady []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 //var Sem_multiprogramacion = make(chan int, config.Kernel.Multiprogramming)
 
 var Semaforo sync.WaitGroup
+
+var ReadyQueue = make(chan estructuras.Pcb, 10)

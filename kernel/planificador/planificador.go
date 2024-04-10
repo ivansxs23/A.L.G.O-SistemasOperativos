@@ -9,13 +9,36 @@ import (
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 )
 
-//var CanalPcb chan *estructuras.Pcb = make(chan *estructuras.Pcb)
-
-func IniciarPlanificadorLargoPlazo() {
+func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 	for {
 		globales.Semaforo.Add(1)
 		globales.Semaforo.Wait()
-		fmt.Println("Iniciando planificador de largo plazo")
+
+		//mutex.Lock()
+		pcb := globales.ListaNew[0]
+		//mutex.Unlock()
+
+		chanMultiprogramacion <- *pcb
+
+		//mutex.Lock()
+		globales.ListaNew = globales.ListaNew[1:]
+		//mutex.Unlock()
+
+		fmt.Println("Paso a ready el proceso de la cola de new")
+		//globales.Semaforo.Done()
+
+	}
+
+}
+
+func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
+	for {
+
+		pcb := <-chanMultiprogramacion
+
+		fmt.Println("Paso al planificador de corto plazo")
+
+		pcb.Estado = "READY"
 
 	}
 
@@ -31,7 +54,9 @@ func CrearProceso(pid int) {
 	Pcb.Estado = "NEW"
 
 	// Agregar el proceso a la lista de new
+	//mutex.Lock()
 	globales.ListaNew = append(globales.ListaNew, Pcb)
+	//mutex.Unlock()
 
 	log.Printf("Se crea el Pid %d en NEW\n", pid)
 
