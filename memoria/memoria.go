@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/sisoputnfrba/tp-golang/memoria/utils"
+	"github.com/sisoputnfrba/tp-golang/memoria/config"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
@@ -17,10 +17,10 @@ func main() {
 	cliente.ConfigurarLogger("memoria")
 	log.Println("Soy un log")
 
-	utils.Memoria = utils.IniciarConfiguracion("/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/memoria/config.json")
+	config.Memoria = config.IniciarConfiguracion("/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/memoria/config.json")
 	// validar que la config este cargada correctamente
 
-	if utils.Memoria == nil {
+	if config.Memoria == nil {
 		log.Println("Error al cargar la configuración")
 		return
 	}
@@ -38,7 +38,7 @@ func main() {
 
 	}()
 
-	puerto := strconv.Itoa(utils.Memoria.Port)
+	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto
 
 	//panic("no implementado!")
