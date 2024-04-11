@@ -101,3 +101,740 @@ created by net/http.(*Server).Serve
 2024/04/10 00:27:48 Escuchando en puerto: :8001
 2024/04/10 00:30:45 Soy un log
 2024/04/10 00:30:45 Escuchando en puerto: :8001
+2024/04/10 10:45:13 Soy un log
+2024/04/10 10:45:13 Escuchando en puerto: :8001
+2024/04/10 11:13:27 Soy un log
+2024/04/10 11:13:27 Escuchando en puerto: :8001
+2024/04/10 11:13:41 http: panic serving [::1]:57670: assignment to entry in nil map
+goroutine 5 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x125ce60, 0x130a8c0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CambioEstadoProceso(...)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:54
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0x0)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:66 +0xd7
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130ce50, 0xc000180000}, 0xc000072000)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130ce50?, 0xc000180000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc000180000?, {0x130ce50?, 0xc000180000?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130ce50, 0xc000180000}, 0xc000072000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c250?}, {0x130ce50, 0xc000180000}, 0xc000072000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc000064000, {0x130d018, 0xc000098de0})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:16:41 Soy un log
+2024/04/10 11:16:41 Escuchando en puerto: :8001
+2024/04/10 11:16:42 Se crea el Pid 0 en NEW
+2024/04/10 11:17:08 Soy un log
+2024/04/10 11:17:08 Escuchando en puerto: :8001
+2024/04/10 11:17:10 http: panic serving [::1]:57694: assignment to entry in nil map
+goroutine 4 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x125cde0, 0x130a800})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CambioEstadoProceso(...)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:76
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0x0)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:61 +0xd2
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130cd90, 0xc000184000}, 0xc000066000)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130cd90?, 0xc000184000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc000184000?, {0x130cd90?, 0xc000184000?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130cd90, 0xc000184000}, 0xc000066000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c190?}, {0x130cd90, 0xc000184000}, 0xc000066000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc000062000, {0x130cf58, 0xc00010ede0})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:17:18 Soy un log
+2024/04/10 11:17:18 Escuchando en puerto: :8001
+2024/04/10 11:17:20 http: panic serving [::1]:57700: assignment to entry in nil map
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x125cde0, 0x130a800})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CambioEstadoProceso(...)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:76
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0x0)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:61 +0xd2
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130cd90, 0xc00017e000}, 0xc000178100)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130cd90?, 0xc00017e000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc00017e000?, {0x130cd90?, 0xc00017e000?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130cd90, 0xc00017e000}, 0xc000178100)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c190?}, {0x130cd90, 0xc00017e000}, 0xc000178100)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc00016a240, {0x130cf58, 0xc00010cde0})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:19:42 Soy un log
+2024/04/10 11:19:42 Escuchando en puerto: :8001
+2024/04/10 11:19:45 Se crea el Pid 0 en NEW
+2024/04/10 11:20:03 Soy un log
+2024/04/10 11:20:03 Escuchando en puerto: :8001
+2024/04/10 11:20:04 Se crea el Pid 0 en NEW
+2024/04/10 11:20:08 Se crea el Pid 1 en NEW
+2024/04/10 11:20:10 Se crea el Pid 2 en NEW
+2024/04/10 11:20:13 Se crea el Pid 3 en NEW
+2024/04/10 11:20:15 Se crea el Pid 4 en NEW
+2024/04/10 11:20:18 Se crea el Pid 5 en NEW
+2024/04/10 11:21:39 Soy un log
+2024/04/10 11:21:39 Escuchando en puerto: :8001
+2024/04/10 11:21:42 Se crea el Pid 0 en NEW
+2024/04/10 11:21:56 Se crea el Pid 1 en NEW
+2024/04/10 11:22:35 Soy un log
+2024/04/10 11:22:35 Escuchando en puerto: :8001
+2024/04/10 11:22:37 Se crea el Pid 0 en NEW
+2024/04/10 11:22:41 Se crea el Pid 1 en NEW
+2024/04/10 11:22:45 Se crea el Pid 2 en NEW
+2024/04/10 11:22:50 Se crea el Pid 3 en NEW
+2024/04/10 11:22:53 Se crea el Pid 4 en NEW
+2024/04/10 11:22:56 Se crea el Pid 5 en NEW
+2024/04/10 11:22:57 Se crea el Pid 6 en NEW
+2024/04/10 11:22:58 Se crea el Pid 7 en NEW
+2024/04/10 11:22:59 Se crea el Pid 8 en NEW
+2024/04/10 11:23:04 Se crea el Pid 9 en NEW
+2024/04/10 11:23:06 Se crea el Pid 10 en NEW
+2024/04/10 11:23:08 Se crea el Pid 11 en NEW
+2024/04/10 11:23:13 Se crea el Pid 12 en NEW
+2024/04/10 11:35:11 Soy un log
+2024/04/10 11:35:11 Escuchando en puerto: :8001
+2024/04/10 11:35:15 Se crea el Pid 0 en NEW
+2024/04/10 11:35:19 Se crea el Pid 1 en NEW
+2024/04/10 11:35:23 Se crea el Pid 2 en NEW
+2024/04/10 11:35:24 Se crea el Pid 3 en NEW
+2024/04/10 11:35:24 Se crea el Pid 4 en NEW
+2024/04/10 11:35:25 Se crea el Pid 5 en NEW
+2024/04/10 11:35:25 Se crea el Pid 6 en NEW
+2024/04/10 11:35:29 Se crea el Pid 7 en NEW
+2024/04/10 11:35:30 Se crea el Pid 8 en NEW
+2024/04/10 11:35:33 Se crea el Pid 9 en NEW
+2024/04/10 11:35:34 Se crea el Pid 10 en NEW
+2024/04/10 11:35:38 Se crea el Pid 11 en NEW
+2024/04/10 11:35:38 Se crea el Pid 12 en NEW
+2024/04/10 11:35:38 http: panic serving [::1]:57793: sync: negative WaitGroup counter
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124ed20, 0x130aa80})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0x0?, 0x0?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(0x130b2e0?)
+	/usr/local/go/src/sync/waitgroup.go:87 +0x25
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0xc)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:74 +0x233
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130cf30, 0xc000224540}, 0xc000210400)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130cf30?, 0xc000224540?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc000224540?, {0x130cf30?, 0xc000224540?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130cf30, 0xc000224540}, 0xc000210400)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c330?}, {0x130cf30, 0xc000224540}, 0xc000210400)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f2240, {0x130d0f8, 0xc000098e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:35:39 Se crea el Pid 12 en NEW
+2024/04/10 11:35:39 http: panic serving [::1]:57811: sync: negative WaitGroup counter
+goroutine 54 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124ed20, 0x130aa80})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0x0?, 0x0?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(0x130b2e0?)
+	/usr/local/go/src/sync/waitgroup.go:87 +0x25
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0xc)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:74 +0x233
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130cf30, 0xc000224620}, 0xc000210500)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130cf30?, 0xc000224620?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc000224620?, {0x130cf30?, 0xc000224620?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130cf30, 0xc000224620}, 0xc000210500)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c330?}, {0x130cf30, 0xc000224620}, 0xc000210500)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0002142d0, {0x130d0f8, 0xc000098e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:39:11 Soy un log
+2024/04/10 11:39:11 Escuchando en puerto: :8001
+2024/04/10 11:39:14 Se crea el Pid 0 en NEW
+2024/04/10 11:39:15 Se crea el Pid 1 en NEW
+2024/04/10 11:39:16 Se crea el Pid 2 en NEW
+2024/04/10 11:39:18 Se crea el Pid 3 en NEW
+2024/04/10 11:39:19 Se crea el Pid 4 en NEW
+2024/04/10 11:39:21 Se crea el Pid 5 en NEW
+2024/04/10 11:39:22 Se crea el Pid 6 en NEW
+2024/04/10 11:39:23 Se crea el Pid 7 en NEW
+2024/04/10 11:39:24 Se crea el Pid 8 en NEW
+2024/04/10 11:39:25 Se crea el Pid 9 en NEW
+2024/04/10 11:39:27 Se crea el Pid 10 en NEW
+2024/04/10 11:39:28 Se crea el Pid 11 en NEW
+2024/04/10 11:39:29 Se crea el Pid 12 en NEW
+2024/04/10 11:39:29 http: panic serving [::1]:57825: sync: negative WaitGroup counter
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124ece0, 0x130a9e0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0x0?, 0x0?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(0x130b240?)
+	/usr/local/go/src/sync/waitgroup.go:87 +0x25
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0xc)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:73 +0x233
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130ce90, 0xc0001a4460}, 0xc0001cc400)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130ce90?, 0xc0001a4460?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc0001a4460?, {0x130ce90?, 0xc0001a4460?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130ce90, 0xc0001a4460}, 0xc0001cc400)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c290?}, {0x130ce90, 0xc0001a4460}, 0xc0001cc400)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f2240, {0x130d058, 0xc000098e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 11:44:40 Soy un log
+2024/04/10 11:44:40 Escuchando en puerto: :8001
+2024/04/10 11:45:35 Soy un log
+2024/04/10 11:45:35 Escuchando en puerto: :8001
+2024/04/10 11:45:38 Se crea el Pid 0 en NEW
+2024/04/10 11:45:40 Se crea el Pid 1 en NEW
+2024/04/10 11:45:43 Se crea el Pid 2 en NEW
+2024/04/10 11:45:46 Se crea el Pid 3 en NEW
+2024/04/10 11:45:47 Se crea el Pid 4 en NEW
+2024/04/10 11:45:48 Se crea el Pid 5 en NEW
+2024/04/10 11:45:51 Se crea el Pid 6 en NEW
+2024/04/10 11:45:51 Se crea el Pid 7 en NEW
+2024/04/10 11:45:54 Se crea el Pid 8 en NEW
+2024/04/10 11:45:56 Se crea el Pid 9 en NEW
+2024/04/10 11:46:03 Se crea el Pid 10 en NEW
+2024/04/10 11:46:17 Se crea el Pid 11 en NEW
+2024/04/10 11:46:28 Se crea el Pid 12 en NEW
+2024/04/10 11:46:31 Se crea el Pid 13 en NEW
+2024/04/10 11:48:08 Se crea el Pid 13 en NEW
+2024/04/10 11:49:41 Soy un log
+2024/04/10 11:49:41 Escuchando en puerto: :8001
+2024/04/10 11:49:44 Se crea el Pid 0 en NEW
+2024/04/10 11:49:45 Se crea el Pid 1 en NEW
+2024/04/10 11:49:46 Se crea el Pid 2 en NEW
+2024/04/10 11:49:47 Se crea el Pid 3 en NEW
+2024/04/10 11:49:48 Se crea el Pid 4 en NEW
+2024/04/10 11:49:48 Se crea el Pid 5 en NEW
+2024/04/10 11:49:49 Se crea el Pid 6 en NEW
+2024/04/10 11:49:50 Se crea el Pid 7 en NEW
+2024/04/10 11:49:51 Se crea el Pid 8 en NEW
+2024/04/10 11:52:56 Soy un log
+2024/04/10 11:52:56 Escuchando en puerto: :8001
+2024/04/10 11:52:58 Se crea el Pid 0 en NEW
+2024/04/10 11:52:59 Se crea el Pid 1 en NEW
+2024/04/10 11:53:00 Se crea el Pid 2 en NEW
+2024/04/10 11:53:01 Se crea el Pid 3 en NEW
+2024/04/10 11:53:02 Se crea el Pid 4 en NEW
+2024/04/10 11:53:03 Se crea el Pid 5 en NEW
+2024/04/10 11:53:04 Se crea el Pid 6 en NEW
+2024/04/10 11:53:05 Se crea el Pid 7 en NEW
+2024/04/10 11:53:37 Soy un log
+2024/04/10 11:53:37 Escuchando en puerto: :8001
+2024/04/10 11:53:39 Se crea el Pid 0 en NEW
+2024/04/10 11:53:42 Se crea el Pid 1 en NEW
+2024/04/10 11:53:42 Se crea el Pid 2 en NEW
+2024/04/10 11:53:43 Se crea el Pid 3 en NEW
+2024/04/10 11:53:44 Se crea el Pid 4 en NEW
+2024/04/10 11:53:44 Se crea el Pid 5 en NEW
+2024/04/10 11:53:45 Se crea el Pid 6 en NEW
+2024/04/10 11:53:46 Se crea el Pid 7 en NEW
+2024/04/10 11:53:47 Se crea el Pid 8 en NEW
+2024/04/10 11:53:47 Se crea el Pid 9 en NEW
+2024/04/10 11:53:48 Se crea el Pid 10 en NEW
+2024/04/10 11:53:49 Se crea el Pid 11 en NEW
+2024/04/10 11:53:49 Se crea el Pid 12 en NEW
+2024/04/10 11:53:50 Se crea el Pid 13 en NEW
+2024/04/10 11:55:54 Soy un log
+2024/04/10 11:55:54 Escuchando en puerto: :8001
+2024/04/10 11:56:01 Se crea el Pid 0 en NEW
+2024/04/10 11:56:02 Se crea el Pid 1 en NEW
+2024/04/10 11:56:03 Se crea el Pid 2 en NEW
+2024/04/10 11:56:04 Se crea el Pid 3 en NEW
+2024/04/10 11:56:04 Se crea el Pid 4 en NEW
+2024/04/10 11:56:05 Se crea el Pid 5 en NEW
+2024/04/10 11:56:06 Se crea el Pid 6 en NEW
+2024/04/10 11:56:07 Se crea el Pid 7 en NEW
+2024/04/10 12:00:15 Soy un log
+2024/04/10 12:00:15 Escuchando en puerto: :8001
+2024/04/10 12:00:19 Se crea el Pid 0 en NEW
+2024/04/10 12:00:20 Se crea el Pid 1 en NEW
+2024/04/10 12:00:20 Se crea el Pid 2 en NEW
+2024/04/10 12:00:21 Se crea el Pid 3 en NEW
+2024/04/10 12:00:22 Se crea el Pid 4 en NEW
+2024/04/10 12:00:23 Se crea el Pid 5 en NEW
+2024/04/10 12:00:24 Se crea el Pid 6 en NEW
+2024/04/10 12:00:24 Se crea el Pid 7 en NEW
+2024/04/10 12:00:25 Se crea el Pid 8 en NEW
+2024/04/10 12:00:26 Se crea el Pid 9 en NEW
+2024/04/10 12:00:27 Se crea el Pid 10 en NEW
+2024/04/10 12:00:28 Se crea el Pid 11 en NEW
+2024/04/10 12:00:28 Se crea el Pid 12 en NEW
+2024/04/10 12:38:52 Soy un log
+2024/04/10 12:38:52 Escuchando en puerto: :8001
+2024/04/10 12:38:54 Se crea el Pid 0 en NEW
+2024/04/10 12:38:58 Se crea el Pid 1 en NEW
+2024/04/10 12:39:05 Se crea el Pid 2 en NEW
+2024/04/10 12:39:07 Se crea el Pid 3 en NEW
+2024/04/10 12:39:08 Se crea el Pid 4 en NEW
+2024/04/10 12:39:11 Se crea el Pid 5 en NEW
+2024/04/10 12:39:14 Se crea el Pid 6 en NEW
+2024/04/10 12:39:21 Se crea el Pid 7 en NEW
+2024/04/10 12:39:21 Se crea el Pid 8 en NEW
+2024/04/10 12:39:22 Se crea el Pid 9 en NEW
+2024/04/10 12:39:32 Se crea el Pid 10 en NEW
+2024/04/10 12:48:55 Soy un log
+2024/04/10 12:48:55 Escuchando en puerto: :8001
+2024/04/10 12:48:58 Se crea el Pid 0 en NEW
+2024/04/10 12:48:59 Se crea el Pid 1 en NEW
+2024/04/10 12:48:59 Se crea el Pid 2 en NEW
+2024/04/10 12:49:00 Se crea el Pid 3 en NEW
+2024/04/10 12:49:01 Se crea el Pid 4 en NEW
+2024/04/10 12:49:02 Se crea el Pid 5 en NEW
+2024/04/10 12:49:03 Se crea el Pid 6 en NEW
+2024/04/10 12:49:04 Se crea el Pid 6 en NEW
+2024/04/10 12:51:14 Soy un log
+2024/04/10 12:51:14 Escuchando en puerto: :8001
+2024/04/10 12:51:16 Se crea el Pid 0 en NEW
+2024/04/10 12:51:17 Se crea el Pid 1 en NEW
+2024/04/10 12:51:18 Se crea el Pid 2 en NEW
+2024/04/10 12:51:18 Se crea el Pid 3 en NEW
+2024/04/10 12:51:19 Se crea el Pid 4 en NEW
+2024/04/10 12:51:19 Se crea el Pid 5 en NEW
+2024/04/10 12:51:20 Se crea el Pid 6 en NEW
+2024/04/10 12:51:21 Se crea el Pid 7 en NEW
+2024/04/10 12:51:21 Se crea el Pid 8 en NEW
+2024/04/10 12:51:22 Se crea el Pid 9 en NEW
+2024/04/10 17:03:46 Soy un log
+2024/04/10 17:03:46 Escuchando en puerto: :8001
+2024/04/10 17:04:20 Se crea el Pid 0 en NEW
+2024/04/10 17:04:22 Se crea el Pid 1 en NEW
+2024/04/10 17:04:23 Se crea el Pid 2 en NEW
+2024/04/10 17:04:25 Se crea el Pid 3 en NEW
+2024/04/10 17:04:26 Se crea el Pid 4 en NEW
+2024/04/10 17:04:27 Se crea el Pid 5 en NEW
+2024/04/10 17:04:30 Se crea el Pid 6 en NEW
+2024/04/10 17:04:36 Se crea el Pid 6 en NEW
+2024/04/10 17:06:57 Soy un log
+2024/04/10 17:06:57 Escuchando en puerto: :8001
+2024/04/10 17:06:58 Se crea el Pid 0 en NEW
+2024/04/10 17:06:59 Se crea el Pid 1 en NEW
+2024/04/10 17:07:02 Se crea el Pid 2 en NEW
+2024/04/10 17:07:03 Se crea el Pid 3 en NEW
+2024/04/10 17:07:04 Se crea el Pid 4 en NEW
+2024/04/10 17:07:05 Se crea el Pid 5 en NEW
+2024/04/10 17:07:06 Se crea el Pid 6 en NEW
+2024/04/10 17:20:14 Soy un log
+2024/04/10 17:20:14 Escuchando en puerto: :8001
+2024/04/10 17:20:17 Se crea el Pid 0 en NEW
+2024/04/10 17:20:32 Se crea el Pid 1 en NEW
+2024/04/10 17:21:01 Soy un log
+2024/04/10 17:21:01 Escuchando en puerto: :8001
+2024/04/10 17:21:06 Se crea el Pid 0 en NEW
+2024/04/10 17:21:16 Se crea el Pid 1 en NEW
+2024/04/10 17:21:18 Se crea el Pid 2 en NEW
+2024/04/10 17:21:19 Se crea el Pid 3 en NEW
+2024/04/10 17:21:20 Se crea el Pid 4 en NEW
+2024/04/10 17:21:21 Se crea el Pid 5 en NEW
+2024/04/10 17:21:31 Se crea el Pid 6 en NEW
+2024/04/10 17:21:33 Se crea el Pid 7 en NEW
+2024/04/10 17:21:34 Se crea el Pid 8 en NEW
+2024/04/10 17:21:34 Se crea el Pid 9 en NEW
+2024/04/10 17:21:35 Se crea el Pid 10 en NEW
+2024/04/10 17:21:36 Se crea el Pid 11 en NEW
+2024/04/10 17:21:37 Se crea el Pid 12 en NEW
+2024/04/10 17:21:50 Se crea el Pid 13 en NEW
+2024/04/10 17:23:34 Soy un log
+2024/04/10 17:23:34 Escuchando en puerto: :8001
+2024/04/10 17:23:40 Se crea el Pid 0 en NEW
+2024/04/10 17:23:41 Se crea el Pid 1 en NEW
+2024/04/10 17:23:42 Se crea el Pid 2 en NEW
+2024/04/10 17:23:43 Se crea el Pid 3 en NEW
+2024/04/10 17:23:44 Se crea el Pid 4 en NEW
+2024/04/10 17:23:45 Se crea el Pid 5 en NEW
+2024/04/10 17:24:00 Se crea el Pid 6 en NEW
+2024/04/10 17:24:03 Se crea el Pid 7 en NEW
+2024/04/10 17:24:17 Se crea el Pid 8 en NEW
+2024/04/10 17:24:26 Se crea el Pid 9 en NEW
+2024/04/10 17:24:28 Se crea el Pid 10 en NEW
+2024/04/10 17:25:55 Soy un log
+2024/04/10 17:25:55 Escuchando en puerto: :8001
+2024/04/10 17:25:59 Se crea el Pid 0 en NEW
+2024/04/10 17:26:01 Se crea el Pid 1 en NEW
+2024/04/10 17:26:03 Se crea el Pid 2 en NEW
+2024/04/10 17:26:04 Se crea el Pid 3 en NEW
+2024/04/10 17:26:05 Se crea el Pid 4 en NEW
+2024/04/10 17:26:08 Se crea el Pid 5 en NEW
+2024/04/10 17:26:24 Se crea el Pid 6 en NEW
+2024/04/10 17:26:27 Se crea el Pid 7 en NEW
+2024/04/10 17:26:31 Se crea el Pid 8 en NEW
+2024/04/10 17:28:12 Se crea el Pid 9 en NEW
+2024/04/10 17:28:16 Se crea el Pid 10 en NEW
+2024/04/10 17:28:20 Se crea el Pid 11 en NEW
+2024/04/10 17:28:24 Se crea el Pid 12 en NEW
+2024/04/10 17:28:32 Se crea el Pid 13 en NEW
+2024/04/10 17:28:36 Se crea el Pid 14 en NEW
+2024/04/10 17:29:00 Soy un log
+2024/04/10 17:29:00 Escuchando en puerto: :8001
+2024/04/10 17:29:05 http: panic serving [::1]:58981: sync: negative WaitGroup counter
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124ec60, 0x130a970})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0xc000107b70?, 0x1208cc5?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(...)
+	/usr/local/go/src/sync/waitgroup.go:87
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarPlanificacion({0x130ce10, 0xc000216000}, 0xc000107aa8?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:207 +0x77
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciar_Pausar_Planificacion({0x130ce10?, 0xc000216000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:187 +0x3d
+net/http.HandlerFunc.ServeHTTP(0xc000132100?, {0x130ce10?, 0xc000216000?}, 0x100cd88?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130ce10, 0xc000216000}, 0xc000200000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0xc00006aff0?}, {0x130ce10, 0xc000216000}, 0xc000200000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc000128240, {0x130cfd8, 0xc00006ae10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 17:29:06 http: panic serving [::1]:58987: sync: negative WaitGroup counter
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x124ec60, 0x130a970})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0xc000063b70?, 0x1208cc5?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(...)
+	/usr/local/go/src/sync/waitgroup.go:87
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarPlanificacion({0x130ce10, 0xc0001aa000}, 0xc000063aa8?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:207 +0x77
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciar_Pausar_Planificacion({0x130ce10?, 0xc0001aa000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:187 +0x3d
+net/http.HandlerFunc.ServeHTTP(0xc00018a080?, {0x130ce10?, 0xc0001aa000?}, 0x100cd88?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130ce10, 0xc0001aa000}, 0xc00019e100)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0xc00018c180?}, {0x130ce10, 0xc0001aa000}, 0xc00019e100)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc00018e090, {0x130cfd8, 0xc00006ae10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 17:29:21 Soy un log
+2024/04/10 17:29:21 Escuchando en puerto: :8001
+2024/04/10 17:29:40 Soy un log
+2024/04/10 17:29:40 Escuchando en puerto: :8001
+2024/04/10 17:29:42 Se crea el Pid 0 en NEW
+2024/04/10 17:29:44 Se crea el Pid 1 en NEW
+2024/04/10 17:29:46 Se crea el Pid 2 en NEW
+2024/04/10 17:29:46 Se crea el Pid 3 en NEW
+2024/04/10 17:29:47 Se crea el Pid 4 en NEW
+2024/04/10 17:29:48 Se crea el Pid 5 en NEW
+2024/04/10 17:29:49 Se crea el Pid 6 en NEW
+2024/04/10 17:30:01 Se crea el Pid 7 en NEW
+2024/04/10 17:36:19 Soy un log
+2024/04/10 17:36:19 Escuchando en puerto: :8001
+2024/04/10 17:36:23 Se crea el Pid 0 en NEW
+2024/04/10 17:36:33 Se crea el Pid 1 en NEW
+2024/04/10 17:36:36 Se crea el Pid 2 en NEW
+2024/04/10 17:36:56 Soy un log
+2024/04/10 17:36:56 Escuchando en puerto: :8001
+2024/04/10 17:36:59 Se crea el Pid 0 en NEW
+2024/04/10 17:37:01 Se crea el Pid 1 en NEW
+2024/04/10 17:37:02 Se crea el Pid 2 en NEW
+2024/04/10 17:37:03 Se crea el Pid 3 en NEW
+2024/04/10 17:37:06 Se crea el Pid 4 en NEW
+2024/04/10 17:37:08 Se crea el Pid 5 en NEW
+2024/04/10 17:37:15 Se crea el Pid 6 en NEW
+2024/04/10 17:38:25 Soy un log
+2024/04/10 17:38:25 Escuchando en puerto: :8001
+2024/04/10 17:38:28 Se crea el Pid 0 en NEW
+2024/04/10 17:38:34 Se crea el Pid 1 en NEW
+2024/04/10 17:38:36 Se crea el Pid 2 en NEW
+2024/04/10 17:38:38 Se crea el Pid 3 en NEW
+2024/04/10 17:38:40 Se crea el Pid 4 en NEW
+2024/04/10 17:38:43 Se crea el Pid 5 en NEW
+2024/04/10 17:38:47 Se crea el Pid 6 en NEW
+2024/04/10 17:38:59 Se crea el Pid 6 en NEW
+2024/04/10 17:40:36 Soy un log
+2024/04/10 17:40:36 Escuchando en puerto: :8001
+2024/04/10 17:40:39 Se crea el Pid 0 en NEW
+2024/04/10 17:41:11 Soy un log
+2024/04/10 17:41:11 Escuchando en puerto: :8001
+2024/04/10 17:41:13 Se crea el Pid 0 en NEW
+2024/04/10 17:46:08 Soy un log
+2024/04/10 17:46:08 Escuchando en puerto: :8001
+2024/04/10 17:46:11 Se crea el Pid 0 en NEW
+2024/04/10 17:46:15 Se crea el Pid 1 en NEW
+2024/04/10 17:48:06 Soy un log
+2024/04/10 17:48:06 Escuchando en puerto: :8001
+2024/04/10 17:48:11 Se crea el Pid 0 en NEW
+2024/04/10 17:48:14 Se crea el Pid 1 en NEW
+2024/04/10 17:48:15 Se crea el Pid 2 en NEW
+2024/04/10 17:48:18 Se crea el Pid 3 en NEW
+2024/04/10 17:48:20 Se crea el Pid 4 en NEW
+2024/04/10 17:48:22 Se crea el Pid 5 en NEW
+2024/04/10 17:48:26 Se crea el Pid 6 en NEW
+2024/04/10 17:52:10 Soy un log
+2024/04/10 17:52:10 Escuchando en puerto: :8001
+2024/04/10 17:52:12 Se crea el Pid 0 en NEW
+2024/04/10 17:52:14 Se crea el Pid 1 en NEW
+2024/04/10 17:52:15 Se crea el Pid 2 en NEW
+2024/04/10 17:52:16 Se crea el Pid 3 en NEW
+2024/04/10 17:52:17 Se crea el Pid 4 en NEW
+2024/04/10 17:52:18 Se crea el Pid 5 en NEW
+2024/04/10 17:52:19 Se crea el Pid 6 en NEW
+2024/04/10 17:52:19 Se crea el Pid 7 en NEW
+2024/04/10 17:53:29 Soy un log
+2024/04/10 17:53:29 Escuchando en puerto: :8001
+2024/04/10 17:53:31 Se crea el Pid 0 en NEW
+2024/04/10 17:53:32 Se crea el Pid 1 en NEW
+2024/04/10 17:53:32 Se crea el Pid 2 en NEW
+2024/04/10 17:53:34 Se crea el Pid 3 en NEW
+2024/04/10 17:53:35 Se crea el Pid 4 en NEW
+2024/04/10 17:53:36 Se crea el Pid 5 en NEW
+2024/04/10 17:53:37 Se crea el Pid 6 en NEW
+2024/04/10 17:53:38 Se crea el Pid 7 en NEW
+2024/04/10 17:53:39 Se crea el Pid 8 en NEW
+2024/04/10 17:53:39 Se crea el Pid 9 en NEW
+2024/04/10 17:53:40 Se crea el Pid 10 en NEW
+2024/04/10 17:53:41 Se crea el Pid 11 en NEW
+2024/04/10 17:53:42 Se crea el Pid 12 en NEW
+2024/04/10 17:53:42 Se crea el Pid 13 en NEW
+2024/04/10 17:53:43 Se crea el Pid 14 en NEW
+2024/04/10 17:53:44 Se crea el Pid 15 en NEW
+2024/04/10 17:53:45 Se crea el Pid 16 en NEW
+2024/04/10 17:53:45 Se crea el Pid 17 en NEW
+2024/04/10 17:53:46 Se crea el Pid 18 en NEW
+2024/04/10 17:53:47 Se crea el Pid 19 en NEW
+2024/04/10 17:53:48 Se crea el Pid 20 en NEW
+2024/04/10 17:53:49 Se crea el Pid 21 en NEW
+2024/04/10 17:53:50 Se crea el Pid 22 en NEW
+2024/04/10 18:13:09 Soy un log
+2024/04/10 18:13:09 Escuchando en puerto: :8001
+2024/04/10 18:13:12 Se crea el Pid 0 en NEW
+2024/04/10 18:13:22 Se crea el Pid 1 en NEW
+2024/04/10 18:13:22 http: panic serving [::1]:59356: send on closed channel
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x125cce0, 0x130a6b0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/planificador.CrearProceso(0x1)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/planificador/planificador.go:92 +0x23a
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarProceso({0x130cc70, 0xc0000760e0}, 0xc000286000)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:50 +0x12b
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleRequestIniciar_Listar({0x130cc70?, 0xc0000760e0?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:25 +0x4e
+net/http.HandlerFunc.ServeHTTP(0xc0000760e0?, {0x130cc70?, 0xc0000760e0?}, 0x1066360?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x130cc70, 0xc0000760e0}, 0xc000286000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x130c070?}, {0x130cc70, 0xc0000760e0}, 0xc000286000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f2240, {0x130ce38, 0xc00009ae10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/10 19:28:32 Soy un log
+2024/04/10 19:28:32 Escuchando en puerto: :8001
+2024/04/10 19:29:49 Soy un log
+2024/04/10 19:29:49 Escuchando en puerto: :8001
+2024/04/10 19:30:53 Soy un log
+2024/04/10 19:30:53 Escuchando en puerto: :8001
+2024/04/10 19:31:06 Soy un log
+2024/04/10 19:31:06 Escuchando en puerto: :8001
+2024/04/10 19:33:31 Soy un log
+2024/04/10 19:33:31 Escuchando en puerto: :8001
+2024/04/11 13:29:48 Soy un log
+2024/04/11 13:29:48 Escuchando en puerto: :8001
+2024/04/11 13:31:31 Soy un log
+2024/04/11 13:31:31 Escuchando en puerto: :8001
+2024/04/11 13:34:57 Soy un log
+2024/04/11 13:34:57 Escuchando en puerto: :8001
+2024/04/11 13:41:42 Soy un log
+2024/04/11 13:41:42 Escuchando en puerto: :8001
+2024/04/11 13:49:19 Soy un log
+2024/04/11 13:49:19 Escuchando en puerto: :8001
+2024/04/11 14:03:43 Soy un log
+2024/04/11 14:03:43 Escuchando en puerto: :8001
+2024/04/11 14:16:42 Soy un log
+2024/04/11 14:16:42 Escuchando en puerto: :8001
+2024/04/11 14:48:31 Soy un log
+2024/04/11 14:48:31 Escuchando en puerto: :8001
+2024/04/11 14:50:33 Soy un log
+2024/04/11 14:50:33 Escuchando en puerto: :8001
+2024/04/11 14:50:36 Proceso en NEW:  0
+2024/04/11 14:50:36 Proceso en Ready:  0
+2024/04/11 14:50:39 Proceso en NEW:  0
+2024/04/11 14:50:39 Proceso en Ready:  0
+2024/04/11 14:50:49 Proceso en NEW:  0
+2024/04/11 14:50:49 Proceso en Ready:  0
+2024/04/11 14:50:51 Proceso en NEW:  0
+2024/04/11 14:50:51 Proceso en Ready:  0
+2024/04/11 14:50:53 Proceso en NEW:  0
+2024/04/11 14:50:53 Proceso en Ready:  0
+2024/04/11 14:50:55 Proceso en NEW:  0
+2024/04/11 14:54:16 Soy un log
+2024/04/11 14:54:16 Escuchando en puerto: :8001
+2024/04/11 14:54:19 Lista New [0xc000180000]
+2024/04/11 14:54:19 Proceso en NEW:  0
+2024/04/11 14:54:19 Proceso en Ready:  0
+2024/04/11 14:54:24 Lista New [0xc000180000 0xc000069320]
+2024/04/11 14:54:24 Proceso en NEW:  0
+2024/04/11 14:54:24 Proceso en Ready:  0
+2024/04/11 14:56:16 Soy un log
+2024/04/11 14:56:16 Escuchando en puerto: :8001
+2024/04/11 14:56:20 Proceso en NEW:  0
+2024/04/11 14:56:20 Proceso en Ready:  0
+2024/04/11 14:56:27 Proceso en NEW:  0
+2024/04/11 14:56:27 Proceso en Ready:  0
+2024/04/11 14:56:32 Proceso en NEW:  0
+2024/04/11 14:56:32 Proceso en Ready:  0
+2024/04/11 14:56:38 Proceso en NEW:  0
+2024/04/11 14:56:38 Proceso en Ready:  0
+2024/04/11 14:57:03 Proceso en NEW:  0
+2024/04/11 14:57:03 Proceso en Ready:  0
+2024/04/11 14:57:05 Proceso en NEW:  0
+2024/04/11 14:58:22 Soy un log
+2024/04/11 14:58:22 Escuchando en puerto: :8001
+2024/04/11 14:58:24 Proceso en NEW:  0
+2024/04/11 14:58:24 Proceso en Ready:  0
+2024/04/11 14:58:27 Proceso en NEW:  1
+2024/04/11 14:58:27 Proceso en Ready:  1
+2024/04/11 14:58:29 Proceso en NEW:  2
+2024/04/11 14:58:29 Proceso en Ready:  2
+2024/04/11 14:58:31 Proceso en NEW:  3
+2024/04/11 14:58:31 Proceso en Ready:  3
+2024/04/11 14:58:33 Proceso en NEW:  4
+2024/04/11 14:58:33 Proceso en Ready:  4
+2024/04/11 14:58:35 Proceso en NEW:  5
+2024/04/11 15:05:17 Soy un log
+2024/04/11 15:05:17 Escuchando en puerto: :8001
+2024/04/11 15:05:21 Proceso en NEW:  0
+2024/04/11 15:05:21 Proceso en Ready:  0
+2024/04/11 15:05:22 Proceso en NEW:  1
+2024/04/11 15:05:22 Proceso en Ready:  1
+2024/04/11 15:05:22 Proceso en NEW:  2
+2024/04/11 15:05:22 Proceso en Ready:  2
+2024/04/11 15:05:23 Proceso en NEW:  3
+2024/04/11 15:05:23 Proceso en Ready:  3
+2024/04/11 15:05:24 Proceso en NEW:  4
+2024/04/11 15:05:24 Proceso en Ready:  4
+2024/04/11 15:05:25 Proceso en NEW:  5
+2024/04/11 15:05:25 Proceso en Ready:  5
+2024/04/11 15:05:25 Proceso en NEW:  6
+2024/04/11 15:05:27 Proceso en Ready:  6
+2024/04/11 15:05:27 Proceso en NEW:  7
+2024/04/11 15:05:32 Proceso en Ready:  7
+2024/04/11 15:05:32 Proceso en NEW:  8
+2024/04/11 15:05:37 Proceso en Ready:  8
+2024/04/11 15:05:37 Proceso en NEW:  9
+2024/04/11 15:05:42 Proceso en Ready:  9
+2024/04/11 15:05:42 Proceso en NEW:  10
+2024/04/11 15:05:47 Proceso en Ready:  10
+2024/04/11 15:05:47 Proceso en NEW:  11
+2024/04/11 15:05:52 Proceso en Ready:  11
+2024/04/11 15:05:52 Proceso en NEW:  12
+2024/04/11 15:05:57 Proceso en Ready:  12
+2024/04/11 15:22:50 Soy un log
+2024/04/11 15:22:50 Escuchando en puerto: :8001
+2024/04/11 15:22:53 Proceso en NEW:  0
+2024/04/11 15:22:53 Proceso en Ready:  0
+2024/04/11 15:23:13 Proceso en NEW:  1
+2024/04/11 15:23:13 Proceso en Ready:  1
+2024/04/11 15:23:56 Soy un log
+2024/04/11 15:23:56 Escuchando en puerto: :8001
+2024/04/11 15:24:00 Proceso en NEW:  0
+2024/04/11 15:24:00 Proceso en Ready:  0
+2024/04/11 15:24:04 Proceso en NEW:  1
+2024/04/11 15:24:04 Proceso en Ready:  1
+2024/04/11 15:24:06 Proceso en NEW:  2
+2024/04/11 15:24:06 Proceso en Ready:  2
+2024/04/11 15:24:08 Proceso en NEW:  3
+2024/04/11 15:24:08 Proceso en Ready:  3
+2024/04/11 15:24:53 Soy un log
+2024/04/11 15:24:53 Escuchando en puerto: :8001
+2024/04/11 15:24:55 Proceso en NEW:  0
+2024/04/11 15:24:55 Proceso en Ready:  0
+2024/04/11 15:24:55 Pase por aca
+2024/04/11 15:24:58 Proceso en NEW:  1
+2024/04/11 15:24:58 Proceso en Ready:  1
+2024/04/11 15:25:01 Proceso en NEW:  2
+2024/04/11 15:25:01 Proceso en Ready:  2
+2024/04/11 15:25:04 Proceso en NEW:  3
+2024/04/11 15:25:04 Proceso en Ready:  3
+2024/04/11 15:25:56 Soy un log
+2024/04/11 15:25:56 Escuchando en puerto: :8001
+2024/04/11 15:25:59 Proceso en NEW:  0
+2024/04/11 15:25:59 Proceso en Ready:  0
+2024/04/11 15:25:59 Pase por aca
+2024/04/11 15:26:00 Proceso en NEW:  1
+2024/04/11 15:26:00 Proceso en Ready:  1
+2024/04/11 15:26:01 Proceso en NEW:  2
+2024/04/11 15:26:01 Proceso en Ready:  2
+2024/04/11 15:26:04 Pase por aca
+2024/04/11 15:26:09 Pase por aca
+2024/04/11 15:43:51 Soy un log
+2024/04/11 15:43:51 Escuchando en puerto: :8001
+2024/04/11 15:43:56 Se crea el Pid 0 en NEW
+2024/04/11 15:43:56 Proceso en Ready:  0
+2024/04/11 15:43:56 Pase por aca
+2024/04/11 15:45:35 Soy un log
+2024/04/11 15:45:35 Escuchando en puerto: :8001
+2024/04/11 15:45:37 Se crea el Pid 0 en NEW
+2024/04/11 15:45:37 Proceso en Ready:  0
+2024/04/11 15:45:37 Proceso en ejecucion:  0
+2024/04/11 15:45:37 Pase por aca
+2024/04/11 15:45:46 Se crea el Pid 1 en NEW
+2024/04/11 15:45:46 Proceso en Ready:  1
+2024/04/11 15:45:46 Proceso en ejecucion:  1
+2024/04/11 15:45:46 Pase por aca
+2024/04/11 15:45:47 Se crea el Pid 2 en NEW
+2024/04/11 15:45:47 Proceso en Ready:  2
+2024/04/11 15:45:48 Se crea el Pid 3 en NEW
+2024/04/11 15:45:48 Proceso en Ready:  3
+2024/04/11 15:45:49 Se crea el Pid 4 en NEW
+2024/04/11 15:45:49 Proceso en Ready:  4
+2024/04/11 15:45:51 Proceso en ejecucion:  2
+2024/04/11 15:45:51 Pase por aca
+2024/04/11 15:45:56 Proceso en ejecucion:  3
+2024/04/11 15:45:56 Pase por aca

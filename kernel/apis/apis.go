@@ -2,6 +2,7 @@ package apis
 
 import (
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"strconv"
 	"strings"
@@ -47,7 +48,7 @@ func HandleIniciarProceso(w http.ResponseWriter, r *http.Request) {
 
 	//fmt.Print("Iniciando proceso con path: ", req.Path)
 
-	planificador.CrearProceso(globales.Pid) //Sumar el envio del path de instrucciones
+	go planificador.CrearProceso(globales.Pid) //Sumar el envio del path de instrucciones
 
 	//cliente.EnviarMensaje(config.Kernel.Ip_memory, config.Kernel.Port_memory, req.Path)
 
@@ -77,6 +78,8 @@ func ListProcesses() ([]ProcessInfo, error) {
 }
 
 func HandleListarProcesos(w http.ResponseWriter, r *http.Request) {
+
+	fmt.Println("HOLA")
 	if r.Method != http.MethodGet {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return

@@ -27,8 +27,8 @@ func main() {
 	}
 
 	sem_multiprogramacion := make(chan estructuras.Pcb, config.Kernel.Multiprogramming)
+
 	go planificador.IniciarPlanificadorLargoPlazo(sem_multiprogramacion)
-	go planificador.PlanificadorCortoPlazo(sem_multiprogramacion)
 
 	//log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
 
