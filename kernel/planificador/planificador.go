@@ -1,8 +1,11 @@
 package planificador
 
 import (
+	"bytes"
+	"encoding/json"
 	"fmt"
 	"log"
+	"net/http"
 	"time"
 
 	"github.com/sisoputnfrba/tp-golang/kernel/config"
@@ -23,6 +26,10 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 		globales.ListaReady = append(globales.ListaReady, pcb)
 
+		CambiarEstadoPcb(pcb, "READY")
+
+		CambioEstadoProceso(pcb.Pid, "READY")
+
 		go PlanificadorCortoPlazo(chanMultiprogramacion)
 
 		log.Println("Proceso en Ready: ", pcb.Pid)
@@ -35,24 +42,53 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 	globales.CanalExecute <- 1
 
-	switch config.Kernel.Planning_algorithm {
-	case "FIFO":
-		// FIFO
-		pcb := globales.ListaReady[0]
+	var pcb *estructuras.Pcb
+
+	//Se fija cual proceso mandar a execute
+	if config.Kernel.Planning_algorithm == "VRR" {
+		// Virtual Round Robin
+		//logica de VRR
+		//Hacer una lista de ready aux
+	} else { //FIFO o RR
+		pcb = globales.ListaReady[0]
 		globales.ListaReady = globales.ListaReady[1:]
 		CambiarEstadoPcb(pcb, "EXECUTE")
 		log.Println("Proceso en ejecucion: ", pcb.Pid)
+
+	}
+
+	enviar_pcb_a_cpu(pcb)
+
+	switch config.Kernel.Planning_algorithm {
+	case "FIFO":
+		// FIFO
+		//recibir_contexto()
+
 	case "RR":
 		// Round Robin
-		pcb := globales.ListaReady[0]
-		globales.ListaReady = globales.ListaReady[1:]
-		CambiarEstadoPcb(pcb, "EXECUTE")
+		//esperar cieto quantum = 2s
+
+		//esperar 2 segundos
+
+		//recibo_contexto()
+
 	case "VRR":
 		// Virtual Round Robin
 		//Hacer una lista de ready aux
-	default:
 
+		//esperar 2 segundos
+
+		//pero se ejecuto 1
+
+		// if q - q* = 0
+		//else pcb->aux
+
+		//recibo_contexto()
+
+	default:
 	}
+
+	time.Sleep(5 * time.Second)
 
 	log.Print("Pase por aca")
 
@@ -61,7 +97,24 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 	<-globales.CanalExecute
 
 	// finalizar_proceso() <-chanMultiprogramacio
+}
 
+func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
+	contexto := estructuras.Pcb{Pid: pcb.Pid, Program_counter: pcb.Program_counter,
+		Quantum: pcb.Quantum, Registros: pcb.Registros, Estado: pcb.Estado}
+
+	body, err := json.Marshal(contexto)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/contexto", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
+	}
+
+	log.Printf("respuesta del servidor: %s", resp.Status)
 }
 
 func CambiarEstadoPcb(pcb *estructuras.Pcb, estado string) {
@@ -85,7 +138,9 @@ func CrearProceso(pid int) {
 	globales.ListaNew = append(globales.ListaNew, Pcb)
 	//mutex.Unlock()
 
-	ListarNew()
+	//ListarNew()
+
+	//enviar_pcb_a_cpu(Pcb) //para probar
 
 	globales.HayPCBsEnNew <- 1
 

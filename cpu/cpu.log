@@ -1,0 +1,28 @@
+2024/04/11 19:28:21 Soy un log
+2024/04/11 19:28:21 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/11 19:28:21 Escuchando en puerto: :8003
+2024/04/11 19:38:40 Soy un log
+2024/04/11 19:38:40 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/11 19:38:40 Escuchando en puerto: :8003
+2024/04/11 19:38:59 Soy un log
+2024/04/11 19:38:59 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/11 19:38:59 Escuchando en puerto: :8003
+2024/04/11 19:39:01 Me llego un proceso desde kernel
+2024/04/11 19:41:18 Soy un log
+2024/04/11 19:41:18 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/11 19:41:18 Escuchando en puerto: :8003
+2024/04/11 19:41:19 Me llego un proceso desde kernel
+2024/04/11 19:41:19 Pid: 1
+2024/04/11 19:43:03 Soy un log
+2024/04/11 19:43:03 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/11 19:43:03 Escuchando en puerto: :8003
+2024/04/11 19:43:11 Me llego un proceso desde kernel
+2024/04/11 19:43:11 Pid: 0
+2024/04/11 19:43:16 Me llego un proceso desde kernel
+2024/04/11 19:43:16 Pid: 1
+2024/04/11 19:43:21 Me llego un proceso desde kernel
+2024/04/11 19:43:21 Pid: 2
+2024/04/11 19:43:26 Me llego un proceso desde kernel
+2024/04/11 19:43:26 Pid: 3
+2024/04/11 19:43:31 Me llego un proceso desde kernel
+2024/04/11 19:43:31 Pid: 4

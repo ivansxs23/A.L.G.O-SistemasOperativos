@@ -8,6 +8,14 @@ type Pcb struct {
 	Estado          string
 }
 
+type Pcb_contexto struct {
+	Pid             int        `json:"Pid"`
+	Program_counter int        `json:"Program_counter"`
+	Quantum         int        `json:"Quantum"`
+	Registros       *Registros `json:"Registros"`
+	Estado          string     `json:"Estado"`
+}
+
 type Registros struct {
 	Program_counter int
 	Ax              uint8

@@ -30,10 +30,7 @@ func main() {
 
 	go planificador.IniciarPlanificadorLargoPlazo(sem_multiprogramacion)
 
-	//log.Printf("Configuracion cargada: %+v\n", utils.Kernel)
-
-	//cliente.EnviarMensaje(utils.Kernel.Ip_memory, utils.Kernel.Port_memory, "Hola memoria")
-	//cliente.EnviarMensaje(utils.Kernel.Ip_cpu, utils.Kernel.Port_cpu, "Hola Cpu")
+	//planificador.CrearProceso(1)
 
 	mux := http.NewServeMux()
 

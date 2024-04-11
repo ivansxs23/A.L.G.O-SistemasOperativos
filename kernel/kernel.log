@@ -838,3 +838,82 @@ created by net/http.(*Server).Serve
 2024/04/11 15:45:51 Pase por aca
 2024/04/11 15:45:56 Proceso en ejecucion:  3
 2024/04/11 15:45:56 Pase por aca
+2024/04/11 16:35:19 Soy un log
+2024/04/11 16:35:19 Escuchando en puerto: :8001
+2024/04/11 16:35:22 Se crea el Pid 0 en NEW
+2024/04/11 16:35:22 Proceso en Ready:  0
+2024/04/11 16:35:22 Proceso en ejecucion:  0
+2024/04/11 16:35:22 Pase por aca
+2024/04/11 16:35:23 Se crea el Pid 1 en NEW
+2024/04/11 16:35:23 Proceso en Ready:  1
+2024/04/11 16:35:23 Se crea el Pid 2 en NEW
+2024/04/11 16:35:23 Proceso en Ready:  2
+2024/04/11 16:35:24 Se crea el Pid 3 en NEW
+2024/04/11 16:35:24 Proceso en Ready:  3
+2024/04/11 16:35:25 Se crea el Pid 4 en NEW
+2024/04/11 16:35:25 Proceso en Ready:  4
+2024/04/11 16:35:27 Proceso en ejecucion:  1
+2024/04/11 16:35:27 Pase por aca
+2024/04/11 16:35:32 Proceso en ejecucion:  2
+2024/04/11 16:35:32 Pase por aca
+2024/04/11 16:37:00 Soy un log
+2024/04/11 16:37:00 Escuchando en puerto: :8001
+2024/04/11 16:37:03 Se crea el Pid 0 en NEW
+2024/04/11 16:37:03 Proceso en Ready:  0
+2024/04/11 16:37:03 Proceso en ejecucion:  0
+2024/04/11 16:37:03 Pase por aca
+2024/04/11 16:37:04 Se crea el Pid 1 en NEW
+2024/04/11 16:37:04 Proceso en Ready:  1
+2024/04/11 16:37:05 Se crea el Pid 2 en NEW
+2024/04/11 16:37:05 Proceso en Ready:  2
+2024/04/11 16:37:06 Se crea el Pid 3 en NEW
+2024/04/11 16:37:06 Proceso en Ready:  3
+2024/04/11 16:37:07 Se crea el Pid 4 en NEW
+2024/04/11 16:37:07 Proceso en Ready:  4
+2024/04/11 16:37:08 Se crea el Pid 5 en NEW
+2024/04/11 16:37:08 Proceso en ejecucion:  1
+2024/04/11 16:37:08 Pase por aca
+2024/04/11 16:37:13 Proceso en ejecucion:  2
+2024/04/11 16:37:13 Pase por aca
+2024/04/11 16:40:35 Soy un log
+2024/04/11 16:40:35 Escuchando en puerto: :8001
+2024/04/11 16:40:46 Se crea el Pid 0 en NEW
+2024/04/11 16:40:46 Proceso en Ready:  0
+2024/04/11 16:40:46 Proceso en ejecucion:  0
+2024/04/11 16:40:46 Pase por aca
+2024/04/11 16:40:47 Se crea el Pid 1 en NEW
+2024/04/11 16:40:47 Proceso en Ready:  1
+2024/04/11 16:40:48 Se crea el Pid 2 en NEW
+2024/04/11 16:40:48 Proceso en Ready:  2
+2024/04/11 16:40:49 Se crea el Pid 3 en NEW
+2024/04/11 16:40:49 Proceso en Ready:  3
+2024/04/11 16:40:49 Se crea el Pid 4 en NEW
+2024/04/11 16:40:49 Proceso en Ready:  4
+2024/04/11 16:40:50 Se crea el Pid 5 en NEW
+2024/04/11 16:40:51 Proceso en ejecucion:  1
+2024/04/11 16:40:51 Pase por aca
+2024/04/11 18:40:25 Soy un log
+2024/04/11 18:40:25 Escuchando en puerto: :8001
+2024/04/11 18:59:40 Soy un log
+2024/04/11 18:59:40 Escuchando en puerto: :8001
+2024/04/11 18:59:46 Se crea el Pid 0 en NEW
+2024/04/11 18:59:46 Proceso en Ready:  0
+2024/04/11 18:59:46 Proceso en ejecucion:  0
+2024/04/11 18:59:46 Pase por aca
+2024/04/11 18:59:47 Se crea el Pid 1 en NEW
+2024/04/11 18:59:47 Proceso en Ready:  1
+2024/04/11 18:59:48 Se crea el Pid 2 en NEW
+2024/04/11 18:59:48 Proceso en Ready:  2
+2024/04/11 18:59:49 Se crea el Pid 3 en NEW
+2024/04/11 18:59:49 Proceso en Ready:  3
+2024/04/11 18:59:49 Se crea el Pid 4 en NEW
+2024/04/11 18:59:49 Proceso en Ready:  4
+2024/04/11 18:59:50 Se crea el Pid 5 en NEW
+2024/04/11 18:59:51 Proceso en ejecucion:  1
+2024/04/11 18:59:51 Pase por aca
+2024/04/11 18:59:56 Proceso en ejecucion:  2
+2024/04/11 18:59:56 Pase por aca
+2024/04/11 19:00:01 Proceso en ejecucion:  3
+2024/04/11 19:00:01 Pase por aca
+2024/04/11 19:00:06 Proceso en ejecucion:  4
+2024/04/11 19:00:06 Pase por aca

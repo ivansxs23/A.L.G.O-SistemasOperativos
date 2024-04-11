@@ -2,7 +2,6 @@ package apis
 
 import (
 	"encoding/json"
-	"fmt"
 	"net/http"
 	"strconv"
 	"strings"
@@ -72,14 +71,22 @@ type ProcessInfo struct {
 
 func ListProcesses() ([]ProcessInfo, error) {
 
-	return []ProcessInfo{
-		{PID: 1, State: "Running"},
-	}, nil
+	cant := len(globales.EstadoProceso)
+	listaStruct := []ProcessInfo{}
+
+	for i := 0; i < cant; i++ {
+		estado := globales.EstadoProceso[i]
+		if estado != "NEW" {
+			listaStruct = append(listaStruct, ProcessInfo{PID: i, State: estado})
+		}
+	}
+
+	return listaStruct, nil
+
 }
 
 func HandleListarProcesos(w http.ResponseWriter, r *http.Request) {
 
-	fmt.Println("HOLA")
 	if r.Method != http.MethodGet {
 		http.Error(w, "Método no permitido", http.StatusMethodNotAllowed)
 		return
