@@ -4,33 +4,59 @@ type Pcb struct {
 	Pid             int
 	Program_counter int
 	Quantum         int
-	Registros       *Registros
+	AX              uint8
+	BX              uint8
+	CX              uint8
+	DX              uint8
+	EAX             uint32
+	EBX             uint32
+	ECX             uint32
+	EDX             uint32
+	SI              uint32
+	DI              uint32
 	Estado          string
 }
 
 type Pcb_contexto struct {
-	Pid             int        `json:"Pid"`
-	Program_counter int        `json:"Program_counter"`
-	Quantum         int        `json:"Quantum"`
-	Registros       *Registros `json:"Registros"`
-	Estado          string     `json:"Estado"`
+	Pid             int    `json:"Pid"`
+	Program_counter int    `json:"Program_counter"`
+	AX              uint8  `json:"AX"`
+	BX              uint8  `json:"BX"`
+	CX              uint8  `json:"CX"`
+	DX              uint8  `json:"DX"`
+	EAX             uint32 `json:"EAX"`
+	EBX             uint32 `json:"EBX"`
+	ECX             uint32 `json:"ECX"`
+	EDX             uint32 `json:"EDX"`
+	SI              uint32 `json:"SI"`
+	DI              uint32 `json:"DI"`
+	Estado          string `json:"Estado"`
+}
+
+type Pedir_instruccion_memoria struct {
+	Pid             int `json:"Pid"`
+	Program_counter int `json:"Program_counter"`
+}
+
+type Path_proceso struct {
+	Pid          int    `json:"Pid"`
+	Path_proceso string `json:"Path_proceso"`
+}
+
+type Instruccion_memoria struct {
+	Instruccion string `json:"Instruccion"`
 }
 
 type Registros struct {
 	Program_counter int
-	Ax              uint8
-	Bx              uint8
-	Cx              uint8
-	Dx              uint8
-	Eax             uint32
-	Ebx             uint32
-	Ecx             uint32
-	Edx             uint32
-	Si              uint32
-	Di              uint32
-}
-
-type Instruccion struct {
-	Operacion string
-	Operando  []string
+	AX              uint8
+	BX              uint8
+	CX              uint8
+	DX              uint8
+	EAX             uint32
+	EBX             uint32
+	ECX             uint32
+	EDX             uint32
+	SI              uint32
+	DI              uint32
 }

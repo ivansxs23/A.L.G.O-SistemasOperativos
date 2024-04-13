@@ -10,7 +10,7 @@ type Config_memoria struct {
 	Port             int    `json:"port"`
 	Memory_size      int    `json:"memory_size"`
 	Page_size        int    `json:"page_size"`
-	Instruction_path string `json:"instruction_path"`
+	Instruction_path string `json:"instructions_path"`
 	Delay_response   int    `json:"delay_response"`
 }
 

@@ -2,6 +2,6 @@
     "port": 8002,
     "memory_size": 4096,
     "page_size": 16,
-    "instructions_path": "./utils/mappa-pruebas",
+    "instructions_path": "/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas",
     "delay_response": 1000
 }

@@ -917,3 +917,273 @@ created by net/http.(*Server).Serve
 2024/04/11 19:00:01 Pase por aca
 2024/04/11 19:00:06 Proceso en ejecucion:  4
 2024/04/11 19:00:06 Pase por aca
+2024/04/12 13:15:29 Soy un log
+2024/04/12 13:15:29 Escuchando en puerto: :8001
+2024/04/12 13:21:25 Soy un log
+2024/04/12 13:21:25 Escuchando en puerto: :8001
+2024/04/12 13:30:01 Soy un log
+2024/04/12 13:30:01 Escuchando en puerto: :8001
+2024/04/12 13:30:44 Soy un log
+2024/04/12 13:30:44 Escuchando en puerto: :8001
+2024/04/12 13:30:53 Se crea el Pid 0 en NEW
+2024/04/12 13:30:53 Proceso en Ready:  0
+2024/04/12 13:30:53 Proceso en ejecucion:  0
+2024/04/12 13:30:53 respuesta del servidor: 200 OK
+2024/04/12 13:30:58 Pase por aca
+2024/04/12 17:36:40 Soy un log
+2024/04/12 17:36:40 Escuchando en puerto: :8001
+2024/04/12 17:36:54 Se crea el Pid 0 en NEW
+2024/04/12 17:36:54 Proceso en Ready:  0
+2024/04/12 17:36:54 Proceso en ejecucion:  0
+2024/04/12 17:36:54 respuesta del servidor: 200 OK
+2024/04/12 17:36:59 Pase por aca
+2024/04/12 17:42:56 Soy un log
+2024/04/12 17:42:56 Escuchando en puerto: :8001
+2024/04/12 17:42:59 Se crea el Pid 0 en NEW
+2024/04/12 17:42:59 Proceso en Ready:  0
+2024/04/12 17:42:59 Proceso en ejecucion:  0
+2024/04/12 17:42:59 respuesta del servidor: 200 OK
+2024/04/12 17:42:59 respuesta del servidor: 200 OK
+2024/04/12 17:43:04 Pase por aca
+2024/04/12 17:45:38 Soy un log
+2024/04/12 17:45:38 Escuchando en puerto: :8001
+2024/04/12 17:45:44 Se crea el Pid 0 en NEW
+2024/04/12 17:45:44 Proceso en Ready:  0
+2024/04/12 17:45:44 Proceso en ejecucion:  0
+2024/04/12 17:45:44 respuesta del servidor: 200 OK
+2024/04/12 17:45:44 respuesta del servidor: 200 OK
+2024/04/12 17:45:49 Pase por aca
+2024/04/12 17:47:24 Soy un log
+2024/04/12 17:47:24 Escuchando en puerto: :8001
+2024/04/12 17:47:28 Se crea el Pid 0 en NEW
+2024/04/12 17:47:28 Proceso en ejecucion:  0
+2024/04/12 17:47:28 Proceso en Ready:  0
+2024/04/12 17:47:28 respuesta del servidor: 200 OK
+2024/04/12 17:47:28 respuesta del servidor: 200 OK
+2024/04/12 17:47:33 Pase por aca
+2024/04/12 17:49:29 Soy un log
+2024/04/12 17:49:29 Escuchando en puerto: :8001
+2024/04/12 17:49:33 Se crea el Pid 0 en NEW
+2024/04/12 17:49:33 Proceso en Ready:  0
+2024/04/12 17:49:33 Proceso en ejecucion:  0
+2024/04/12 17:49:33 respuesta del servidor: 200 OK
+2024/04/12 17:49:33 respuesta del servidor: 200 OK
+2024/04/12 17:49:38 Pase por aca
+2024/04/12 17:50:00 Soy un log
+2024/04/12 17:50:00 Escuchando en puerto: :8001
+2024/04/12 17:50:03 Se crea el Pid 0 en NEW
+2024/04/12 17:50:03 Proceso en Ready:  0
+2024/04/12 17:50:03 Proceso en ejecucion:  0
+2024/04/12 17:50:03 respuesta del servidor: 200 OK
+2024/04/12 17:50:03 respuesta del servidor: 200 OK
+2024/04/12 17:50:08 Pase por aca
+2024/04/12 17:53:12 Soy un log
+2024/04/12 17:53:12 Escuchando en puerto: :8001
+2024/04/12 17:53:15 Se crea el Pid 0 en NEW
+2024/04/12 17:53:15 Proceso en ejecucion:  0
+2024/04/12 17:53:15 Proceso en Ready:  0
+2024/04/12 17:53:15 respuesta del servidor: 200 OK
+2024/04/12 17:53:15 respuesta del servidor: 200 OK
+2024/04/12 17:53:20 Pase por aca
+2024/04/12 17:54:48 Soy un log
+2024/04/12 17:54:48 Escuchando en puerto: :8001
+2024/04/12 17:54:51 Se crea el Pid 0 en NEW
+2024/04/12 17:54:51 Proceso en Ready:  0
+2024/04/12 17:54:51 Proceso en ejecucion:  0
+2024/04/12 17:54:51 respuesta del servidor: 200 OK
+2024/04/12 17:54:51 respuesta del servidor: 200 OK
+2024/04/12 17:54:56 Pase por aca
+2024/04/12 17:56:46 Soy un log
+2024/04/12 17:56:46 Escuchando en puerto: :8001
+2024/04/12 17:56:53 Soy un log
+2024/04/12 17:56:53 Escuchando en puerto: :8001
+2024/04/12 17:56:55 Se crea el Pid 0 en NEW
+2024/04/12 17:56:55 Proceso en Ready:  0
+2024/04/12 17:56:55 Proceso en ejecucion:  0
+2024/04/12 17:56:55 respuesta del servidor: 200 OK
+2024/04/12 17:56:55 respuesta del servidor: 200 OK
+2024/04/12 17:57:00 Pase por aca
+2024/04/12 17:58:59 Soy un log
+2024/04/12 17:58:59 Escuchando en puerto: :8001
+2024/04/12 17:59:01 Se crea el Pid 0 en NEW
+2024/04/12 17:59:01 Proceso en Ready:  0
+2024/04/12 17:59:01 Proceso en ejecucion:  0
+2024/04/12 17:59:01 respuesta del servidor: 200 OK
+2024/04/12 17:59:01 respuesta del servidor: 200 OK
+2024/04/12 17:59:06 Pase por aca
+2024/04/12 18:02:19 Soy un log
+2024/04/12 18:02:19 Escuchando en puerto: :8001
+2024/04/12 18:02:22 Se crea el Pid 0 en NEW
+2024/04/12 18:02:22 Proceso en Ready:  0
+2024/04/12 18:02:22 Proceso en ejecucion:  0
+2024/04/12 18:02:22 respuesta del servidor: 200 OK
+2024/04/12 18:02:22 respuesta del servidor: 200 OK
+2024/04/12 18:02:27 Pase por aca
+2024/04/12 18:04:17 Soy un log
+2024/04/12 18:04:17 Escuchando en puerto: :8001
+2024/04/12 18:04:32 Se crea el Pid 0 en NEW
+2024/04/12 18:04:32 Proceso en Ready:  0
+2024/04/12 18:04:32 Proceso en ejecucion:  0
+2024/04/12 18:04:32 respuesta del servidor: 200 OK
+2024/04/12 18:04:32 respuesta del servidor: 200 OK
+2024/04/12 18:04:37 Pase por aca
+2024/04/12 18:06:09 Soy un log
+2024/04/12 18:06:09 Escuchando en puerto: :8001
+2024/04/12 18:06:11 Se crea el Pid 0 en NEW
+2024/04/12 18:06:11 Proceso en Ready:  0
+2024/04/12 18:06:11 Proceso en ejecucion:  0
+2024/04/12 18:06:11 respuesta del servidor: 200 OK
+2024/04/12 18:06:11 respuesta del servidor: 200 OK
+2024/04/12 18:06:16 Pase por aca
+2024/04/12 18:48:04 Soy un log
+2024/04/12 18:48:04 Escuchando en puerto: :8001
+2024/04/12 18:48:11 Se crea el Pid 0 en NEW
+2024/04/12 18:48:11 Proceso en Ready:  0
+2024/04/12 18:48:11 Proceso en ejecucion:  0
+2024/04/12 18:48:11 respuesta del servidor: 200 OK
+2024/04/12 18:48:11 respuesta del servidor: 200 OK
+2024/04/12 18:48:16 Pase por aca
+2024/04/12 18:50:44 Soy un log
+2024/04/12 18:50:44 Escuchando en puerto: :8001
+2024/04/12 18:50:47 Se crea el Pid 0 en NEW
+2024/04/12 18:50:47 Proceso en Ready:  0
+2024/04/12 18:50:47 Proceso en ejecucion:  0
+2024/04/12 18:50:47 respuesta del servidor: 200 OK
+2024/04/12 18:50:47 respuesta del servidor: 200 OK
+2024/04/12 18:50:52 Pase por aca
+2024/04/12 19:18:52 Soy un log
+2024/04/12 19:18:52 Escuchando en puerto: :8001
+2024/04/12 19:18:55 Se crea el Pid 0 en NEW
+2024/04/12 19:18:55 Proceso en Ready:  0
+2024/04/12 19:18:55 Proceso en ejecucion:  0
+2024/04/12 19:18:55 respuesta del servidor: 200 OK
+2024/04/12 19:18:55 respuesta del servidor: 200 OK
+2024/04/12 19:19:00 Pase por aca
+2024/04/12 19:23:55 Soy un log
+2024/04/12 19:23:55 Escuchando en puerto: :8001
+2024/04/12 19:23:58 Se crea el Pid 0 en NEW
+2024/04/12 19:23:58 Proceso en Ready:  0
+2024/04/12 19:23:58 Proceso en ejecucion:  0
+2024/04/12 19:23:58 respuesta del servidor: 200 OK
+2024/04/12 19:23:58 respuesta del servidor: 200 OK
+2024/04/12 19:24:03 Pase por aca
+2024/04/12 19:28:40 Soy un log
+2024/04/12 19:28:40 Escuchando en puerto: :8001
+2024/04/12 19:28:43 Se crea el Pid 0 en NEW
+2024/04/12 19:28:43 Proceso en Ready:  0
+2024/04/12 19:28:43 Proceso en ejecucion:  0
+2024/04/12 19:28:43 respuesta del servidor: 200 OK
+2024/04/12 19:28:43 respuesta del servidor: 200 OK
+2024/04/12 19:28:48 Pase por aca
+2024/04/12 19:30:05 Soy un log
+2024/04/12 19:30:05 Escuchando en puerto: :8001
+2024/04/12 19:30:09 Se crea el Pid 0 en NEW
+2024/04/12 19:30:09 Proceso en Ready:  0
+2024/04/12 19:30:09 Proceso en ejecucion:  0
+2024/04/12 19:30:09 respuesta del servidor: 200 OK
+2024/04/12 19:30:09 respuesta del servidor: 200 OK
+2024/04/12 19:30:14 Pase por aca
+2024/04/12 19:34:02 Soy un log
+2024/04/12 19:34:02 Escuchando en puerto: :8001
+2024/04/12 19:34:05 Se crea el Pid 0 en NEW
+2024/04/12 19:34:05 Proceso en Ready:  0
+2024/04/12 19:34:05 Proceso en ejecucion:  0
+2024/04/12 19:34:05 respuesta del servidor: 200 OK
+2024/04/12 19:34:05 respuesta del servidor: 200 OK
+2024/04/12 19:34:10 Pase por aca
+2024/04/12 19:35:24 Soy un log
+2024/04/12 19:35:24 Escuchando en puerto: :8001
+2024/04/12 19:35:27 Se crea el Pid 0 en NEW
+2024/04/12 19:35:27 Proceso en Ready:  0
+2024/04/12 19:35:27 Proceso en ejecucion:  0
+2024/04/12 19:35:27 respuesta del servidor: 200 OK
+2024/04/12 19:35:27 respuesta del servidor: 200 OK
+2024/04/12 19:35:32 Pase por aca
+2024/04/12 20:47:59 Soy un log
+2024/04/12 20:47:59 Escuchando en puerto: :8001
+2024/04/12 20:48:03 Se crea el Pid 0 en NEW
+2024/04/12 20:48:03 Proceso en Ready:  0
+2024/04/12 20:48:03 Proceso en ejecucion:  0
+2024/04/12 20:48:03 respuesta del servidor: 200 OK
+2024/04/12 20:48:03 respuesta del servidor: 200 OK
+2024/04/12 20:48:08 Pase por aca
+2024/04/12 20:50:23 Soy un log
+2024/04/12 20:50:23 Escuchando en puerto: :8001
+2024/04/12 20:50:26 Se crea el Pid 0 en NEW
+2024/04/12 20:50:26 Proceso en Ready:  0
+2024/04/12 20:50:26 Proceso en ejecucion:  0
+2024/04/12 20:50:26 respuesta del servidor: 200 OK
+2024/04/12 20:50:26 respuesta del servidor: 200 OK
+2024/04/12 20:50:31 Pase por aca
+2024/04/12 20:51:41 Soy un log
+2024/04/12 20:51:41 Escuchando en puerto: :8001
+2024/04/12 20:51:45 Se crea el Pid 0 en NEW
+2024/04/12 20:51:45 Proceso en Ready:  0
+2024/04/12 20:51:45 Proceso en ejecucion:  0
+2024/04/12 20:51:45 respuesta del servidor: 200 OK
+2024/04/12 20:51:45 respuesta del servidor: 200 OK
+2024/04/12 20:51:50 Pase por aca
+2024/04/12 20:54:46 Soy un log
+2024/04/12 20:54:46 Escuchando en puerto: :8001
+2024/04/12 20:54:48 Se crea el Pid 0 en NEW
+2024/04/12 20:54:48 Proceso en Ready:  0
+2024/04/12 20:54:48 Proceso en ejecucion:  0
+2024/04/12 20:54:48 respuesta del servidor: 200 OK
+2024/04/12 20:54:48 respuesta del servidor: 200 OK
+2024/04/12 20:54:53 Pase por aca
+2024/04/12 21:10:49 Soy un log
+2024/04/12 21:10:49 Escuchando en puerto: :8001
+2024/04/12 21:10:55 Se crea el Pid 0 en NEW
+2024/04/12 21:10:55 Proceso en Ready:  0
+2024/04/12 21:10:55 Proceso en ejecucion:  0
+2024/04/12 21:10:55 respuesta del servidor: 200 OK
+2024/04/12 21:10:55 respuesta del servidor: 200 OK
+2024/04/12 21:11:00 Pase por aca
+2024/04/12 21:13:35 Soy un log
+2024/04/12 21:13:35 Escuchando en puerto: :8001
+2024/04/12 21:13:38 Se crea el Pid 0 en NEW
+2024/04/12 21:13:38 Proceso en Ready:  0
+2024/04/12 21:13:38 Proceso en ejecucion:  0
+2024/04/12 21:13:38 respuesta del servidor: 200 OK
+2024/04/12 21:13:38 respuesta del servidor: 200 OK
+2024/04/12 21:13:43 Pase por aca
+2024/04/12 21:18:38 Soy un log
+2024/04/12 21:18:38 Escuchando en puerto: :8001
+2024/04/12 21:18:41 Se crea el Pid 0 en NEW
+2024/04/12 21:18:41 Proceso en Ready:  0
+2024/04/12 21:18:41 Proceso en ejecucion:  0
+2024/04/12 21:18:41 respuesta del servidor: 200 OK
+2024/04/12 21:18:41 respuesta del servidor: 200 OK
+2024/04/12 21:18:46 Pase por aca
+2024/04/12 21:23:18 Soy un log
+2024/04/12 21:23:18 Escuchando en puerto: :8001
+2024/04/12 21:23:21 Se crea el Pid 0 en NEW
+2024/04/12 21:23:21 Proceso en Ready:  0
+2024/04/12 21:23:21 Proceso en ejecucion:  0
+2024/04/12 21:23:21 respuesta del servidor: 200 OK
+2024/04/12 21:23:21 respuesta del servidor: 200 OK
+2024/04/12 21:23:26 Pase por aca
+2024/04/12 21:24:57 Soy un log
+2024/04/12 21:24:57 Escuchando en puerto: :8001
+2024/04/12 21:25:00 Se crea el Pid 0 en NEW
+2024/04/12 21:25:00 Proceso en Ready:  0
+2024/04/12 21:25:00 Proceso en ejecucion:  0
+2024/04/12 21:25:00 respuesta del servidor: 200 OK
+2024/04/12 21:25:00 respuesta del servidor: 200 OK
+2024/04/12 21:25:05 Pase por aca
+2024/04/12 21:27:03 Soy un log
+2024/04/12 21:27:03 Escuchando en puerto: :8001
+2024/04/12 21:27:07 Se crea el Pid 0 en NEW
+2024/04/12 21:27:07 Proceso en Ready:  0
+2024/04/12 21:27:07 Proceso en ejecucion:  0
+2024/04/12 21:27:07 respuesta del servidor: 200 OK
+2024/04/12 21:27:07 respuesta del servidor: 200 OK
+2024/04/12 21:27:12 Pase por aca
+2024/04/12 21:32:17 Soy un log
+2024/04/12 21:32:17 Escuchando en puerto: :8001
+2024/04/12 21:32:19 Se crea el Pid 0 en NEW
+2024/04/12 21:32:19 Proceso en Ready:  0
+2024/04/12 21:32:19 Proceso en ejecucion:  0
+2024/04/12 21:32:19 respuesta del servidor: 200 OK
+2024/04/12 21:32:19 respuesta del servidor: 200 OK
+2024/04/12 21:32:24 Pase por aca

@@ -97,11 +97,14 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 	<-globales.CanalExecute
 
 	// finalizar_proceso() <-chanMultiprogramacio
+
+	//lista_Io_generica = [["teclado"],["valor"],["nombre"],["valor"]]
 }
 
 func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
 	contexto := estructuras.Pcb{Pid: pcb.Pid, Program_counter: pcb.Program_counter,
-		Quantum: pcb.Quantum, Registros: pcb.Registros, Estado: pcb.Estado}
+		Quantum: pcb.Quantum, AX: pcb.AX, BX: pcb.BX, CX: pcb.CX, DX: pcb.DX,
+		EAX: pcb.EAX, EBX: pcb.EBX, ECX: pcb.ECX, EDX: pcb.EDX, SI: pcb.SI, DI: pcb.DI, Estado: pcb.Estado}
 
 	body, err := json.Marshal(contexto)
 	if err != nil {
@@ -128,7 +131,6 @@ func CrearProceso(pid int) {
 	Pcb.Pid = pid
 	Pcb.Program_counter = 0
 	Pcb.Quantum = config.Kernel.Quantum
-	Pcb.Registros = new(estructuras.Registros)
 	Pcb.Estado = "NEW"
 
 	CambioEstadoProceso(pid, "NEW")

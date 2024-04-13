@@ -26,3 +26,1113 @@
 2024/04/11 19:43:26 Pid: 3
 2024/04/11 19:43:31 Me llego un proceso desde kernel
 2024/04/11 19:43:31 Pid: 4
+2024/04/12 13:30:37 Soy un log
+2024/04/12 13:30:37 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 13:30:37 Escuchando en puerto: :8003
+2024/04/12 13:30:53 Me llego un proceso desde kernel
+2024/04/12 13:30:53 Pid: 0
+2024/04/12 17:36:36 Soy un log
+2024/04/12 17:36:36 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:36:36 Escuchando en puerto: :8003
+2024/04/12 17:36:54 Me llego un proceso desde kernel
+2024/04/12 17:36:54 Pid: 0
+2024/04/12 17:36:54 Fetch
+2024/04/12 17:36:54 respuesta del servidor: 200 OK
+2024/04/12 17:42:54 Soy un log
+2024/04/12 17:42:54 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:42:54 Escuchando en puerto: :8003
+2024/04/12 17:42:59 Me llego un proceso desde kernel
+2024/04/12 17:42:59 Pid: 0
+2024/04/12 17:42:59 Fetch
+2024/04/12 17:42:59 respuesta del servidor: 200 OK
+2024/04/12 17:45:36 Soy un log
+2024/04/12 17:45:36 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:45:36 Escuchando en puerto: :8003
+2024/04/12 17:45:44 Me llego un proceso desde kernel
+2024/04/12 17:45:44 Pid: 0
+2024/04/12 17:45:44 Fetch
+2024/04/12 17:45:44 respuesta del servidor: 200 OK
+2024/04/12 17:47:22 Soy un log
+2024/04/12 17:47:22 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:47:22 Escuchando en puerto: :8003
+2024/04/12 17:47:28 Me llego un proceso desde kernel
+2024/04/12 17:47:28 Pid: 0
+2024/04/12 17:47:28 Fetch
+2024/04/12 17:47:28 respuesta del servidor: 200 OK
+2024/04/12 17:49:26 Soy un log
+2024/04/12 17:49:26 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:49:26 Escuchando en puerto: :8003
+2024/04/12 17:49:33 Me llego un proceso desde kernel
+2024/04/12 17:49:33 Pid: 0
+2024/04/12 17:49:33 Fetch
+2024/04/12 17:49:33 respuesta del servidor: 200 OK
+2024/04/12 17:49:59 Soy un log
+2024/04/12 17:49:59 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:49:59 Escuchando en puerto: :8003
+2024/04/12 17:50:03 Me llego un proceso desde kernel
+2024/04/12 17:50:03 Pid: 0
+2024/04/12 17:50:03 Fetch
+2024/04/12 17:50:03 respuesta del servidor: 200 OK
+2024/04/12 17:53:10 Soy un log
+2024/04/12 17:53:10 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:53:10 Escuchando en puerto: :8003
+2024/04/12 17:53:15 Me llego un proceso desde kernel
+2024/04/12 17:53:15 Pid: 0
+2024/04/12 17:53:15 Fetch
+2024/04/12 17:53:15 respuesta del servidor: 200 OK
+2024/04/12 17:54:47 Soy un log
+2024/04/12 17:54:47 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:54:47 Escuchando en puerto: :8003
+2024/04/12 17:54:51 Me llego un proceso desde kernel
+2024/04/12 17:54:51 Pid: 0
+2024/04/12 17:54:51 Fetch
+2024/04/12 17:54:51 respuesta del servidor: 200 OK
+2024/04/12 17:56:51 Soy un log
+2024/04/12 17:56:51 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:56:51 Escuchando en puerto: :8003
+2024/04/12 17:56:55 Me llego un proceso desde kernel
+2024/04/12 17:56:55 Pid: 0
+2024/04/12 17:56:55 Fetch
+2024/04/12 17:56:55 respuesta del servidor: 200 OK
+2024/04/12 17:58:57 Soy un log
+2024/04/12 17:58:57 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 17:58:57 Escuchando en puerto: :8003
+2024/04/12 17:59:01 Me llego un proceso desde kernel
+2024/04/12 17:59:01 Pid: 0
+2024/04/12 17:59:01 Fetch
+2024/04/12 17:59:01 respuesta del servidor: 200 OK
+2024/04/12 18:02:18 Soy un log
+2024/04/12 18:02:18 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 18:02:18 Escuchando en puerto: :8003
+2024/04/12 18:02:22 Me llego un proceso desde kernel
+2024/04/12 18:02:22 Pid: 0
+2024/04/12 18:02:22 Fetch
+2024/04/12 18:02:22 respuesta del servidor: 200 OK
+2024/04/12 18:04:15 Soy un log
+2024/04/12 18:04:15 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 18:04:15 Escuchando en puerto: :8003
+2024/04/12 18:04:32 Me llego un proceso desde kernel
+2024/04/12 18:04:32 Pid: 0
+2024/04/12 18:04:32 Fetch
+2024/04/12 18:04:32 respuesta del servidor: 200 OK
+2024/04/12 18:04:34 Recibir instruccion
+2024/04/12 18:06:07 Soy un log
+2024/04/12 18:06:07 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 18:06:07 Escuchando en puerto: :8003
+2024/04/12 18:06:11 Me llego un proceso desde kernel
+2024/04/12 18:06:11 Pid: 0
+2024/04/12 18:06:11 Fetch
+2024/04/12 18:06:11 respuesta del servidor: 200 OK
+2024/04/12 18:06:13 Recibir instruccion
+2024/04/12 18:06:13 Me llego una instruccion desde memoria
+2024/04/12 18:06:13 Instruccion: SET AX 1
+2024/04/12 18:06:13 Instruccion:  SET AX 1
+
+2024/04/12 18:48:02 Soy un log
+2024/04/12 18:48:02 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 18:48:02 Escuchando en puerto: :8003
+2024/04/12 18:48:11 Me llego un proceso desde kernel
+2024/04/12 18:48:11 Pid: 0
+2024/04/12 18:48:11 Fetch
+2024/04/12 18:48:11 respuesta del servidor: 200 OK
+2024/04/12 18:48:13 Recibir instruccion
+2024/04/12 18:48:13 Me llego una instruccion desde memoria
+2024/04/12 18:48:13 Instruccion: SET AX 1
+2024/04/12 18:48:13 Instruccion:  SET AX 1
+
+2024/04/12 18:48:13 Ejecutando: SET AX 1
+
+2024/04/12 18:48:13 Fetch
+2024/04/12 18:48:13 respuesta del servidor: 200 OK
+2024/04/12 18:48:15 Recibir instruccion
+2024/04/12 18:48:15 Me llego una instruccion desde memoria
+2024/04/12 18:48:15 Instruccion: WAIT REC1
+2024/04/12 18:48:15 Instruccion:  WAIT REC1
+
+2024/04/12 18:48:15 Ejecutando: WAIT REC1
+
+2024/04/12 18:48:15 Fetch
+2024/04/12 18:48:15 respuesta del servidor: 200 OK
+2024/04/12 18:48:17 Recibir instruccion
+2024/04/12 18:48:17 Me llego una instruccion desde memoria
+2024/04/12 18:48:17 Instruccion: SLEEP 10
+2024/04/12 18:48:17 Instruccion:  SLEEP 10
+
+2024/04/12 18:48:17 Ejecutando: SLEEP 10
+
+2024/04/12 18:48:17 Fetch
+2024/04/12 18:48:17 respuesta del servidor: 200 OK
+2024/04/12 18:48:19 Recibir instruccion
+2024/04/12 18:48:19 Me llego una instruccion desde memoria
+2024/04/12 18:48:19 Instruccion: WAIT REC2
+2024/04/12 18:48:19 Instruccion:  WAIT REC2
+
+2024/04/12 18:48:19 Ejecutando: WAIT REC2
+
+2024/04/12 18:48:19 Fetch
+2024/04/12 18:48:19 respuesta del servidor: 200 OK
+2024/04/12 18:48:21 Recibir instruccion
+2024/04/12 18:48:21 Me llego una instruccion desde memoria
+2024/04/12 18:48:21 Instruccion: SET BX 1
+2024/04/12 18:48:21 Instruccion:  SET BX 1
+
+2024/04/12 18:48:21 Ejecutando: SET BX 1
+
+2024/04/12 18:48:21 Fetch
+2024/04/12 18:48:21 respuesta del servidor: 200 OK
+2024/04/12 18:48:23 Recibir instruccion
+2024/04/12 18:48:23 Me llego una instruccion desde memoria
+2024/04/12 18:48:23 Instruccion: SUM AX BX
+2024/04/12 18:48:23 Instruccion:  SUM AX BX
+
+2024/04/12 18:48:23 Ejecutando: SUM AX BX
+
+2024/04/12 18:48:23 Fetch
+2024/04/12 18:48:23 respuesta del servidor: 200 OK
+2024/04/12 18:48:25 Recibir instruccion
+2024/04/12 18:48:25 Me llego una instruccion desde memoria
+2024/04/12 18:48:25 Instruccion: SLEEP 1
+2024/04/12 18:48:25 Instruccion:  SLEEP 1
+
+2024/04/12 18:48:25 Ejecutando: SLEEP 1
+
+2024/04/12 18:48:25 Fetch
+2024/04/12 18:48:25 respuesta del servidor: 200 OK
+2024/04/12 18:48:27 Recibir instruccion
+2024/04/12 18:48:27 Me llego una instruccion desde memoria
+2024/04/12 18:48:27 Instruccion: SIGNAL REC2
+2024/04/12 18:48:27 Instruccion:  SIGNAL REC2
+
+2024/04/12 18:48:27 Ejecutando: SIGNAL REC2
+
+2024/04/12 18:48:27 Fetch
+2024/04/12 18:48:27 respuesta del servidor: 200 OK
+2024/04/12 18:48:29 Recibir instruccion
+2024/04/12 18:48:29 Me llego una instruccion desde memoria
+2024/04/12 18:48:29 Instruccion: SIGNAL REC1
+2024/04/12 18:48:29 Instruccion:  SIGNAL REC1
+
+2024/04/12 18:48:29 Ejecutando: SIGNAL REC1
+
+2024/04/12 18:48:29 Fetch
+2024/04/12 18:48:29 respuesta del servidor: 200 OK
+2024/04/12 18:50:43 Soy un log
+2024/04/12 18:50:43 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 18:50:43 Escuchando en puerto: :8003
+2024/04/12 18:50:47 Me llego un proceso desde kernel
+2024/04/12 18:50:47 Pid: 0
+2024/04/12 18:50:47 Fetch
+2024/04/12 18:50:47 respuesta del servidor: 200 OK
+2024/04/12 18:50:49 Recibir instruccion
+2024/04/12 18:50:49 Me llego una instruccion desde memoria
+2024/04/12 18:50:49 Instruccion: SET AX 1
+2024/04/12 18:50:49 Instruccion:  SET AX 1
+
+2024/04/12 18:50:49 Ejecutando: SET AX 1
+
+2024/04/12 18:50:49 Fetch
+2024/04/12 18:50:49 respuesta del servidor: 200 OK
+2024/04/12 18:50:51 Recibir instruccion
+2024/04/12 18:50:51 Me llego una instruccion desde memoria
+2024/04/12 18:50:51 Instruccion: WAIT REC1
+2024/04/12 18:50:51 Instruccion:  WAIT REC1
+
+2024/04/12 18:50:51 Ejecutando: WAIT REC1
+
+2024/04/12 18:50:51 Fetch
+2024/04/12 18:50:51 respuesta del servidor: 200 OK
+2024/04/12 18:50:53 Recibir instruccion
+2024/04/12 18:50:53 Me llego una instruccion desde memoria
+2024/04/12 18:50:53 Instruccion: SLEEP 10
+2024/04/12 18:50:53 Instruccion:  SLEEP 10
+
+2024/04/12 18:50:53 Ejecutando: SLEEP 10
+
+2024/04/12 18:50:53 Fetch
+2024/04/12 18:50:53 respuesta del servidor: 200 OK
+2024/04/12 18:50:55 Recibir instruccion
+2024/04/12 18:50:55 Me llego una instruccion desde memoria
+2024/04/12 18:50:55 Instruccion: WAIT REC2
+2024/04/12 18:50:55 Instruccion:  WAIT REC2
+
+2024/04/12 18:50:55 Ejecutando: WAIT REC2
+
+2024/04/12 18:50:55 Fetch
+2024/04/12 18:50:55 respuesta del servidor: 200 OK
+2024/04/12 18:50:57 Recibir instruccion
+2024/04/12 18:50:57 Me llego una instruccion desde memoria
+2024/04/12 18:50:57 Instruccion: SET BX 1
+2024/04/12 18:50:57 Instruccion:  SET BX 1
+
+2024/04/12 18:50:57 Ejecutando: SET BX 1
+
+2024/04/12 18:50:57 Fetch
+2024/04/12 18:50:57 respuesta del servidor: 200 OK
+2024/04/12 18:50:59 Recibir instruccion
+2024/04/12 18:50:59 Me llego una instruccion desde memoria
+2024/04/12 18:50:59 Instruccion: SUM AX BX
+2024/04/12 18:50:59 Instruccion:  SUM AX BX
+
+2024/04/12 18:50:59 Ejecutando: SUM AX BX
+
+2024/04/12 18:50:59 Fetch
+2024/04/12 18:50:59 respuesta del servidor: 200 OK
+2024/04/12 18:51:01 Recibir instruccion
+2024/04/12 18:51:01 Me llego una instruccion desde memoria
+2024/04/12 18:51:01 Instruccion: SLEEP 1
+2024/04/12 18:51:01 Instruccion:  SLEEP 1
+
+2024/04/12 18:51:01 Ejecutando: SLEEP 1
+
+2024/04/12 18:51:01 Fetch
+2024/04/12 18:51:01 respuesta del servidor: 200 OK
+2024/04/12 18:51:03 Recibir instruccion
+2024/04/12 18:51:03 Me llego una instruccion desde memoria
+2024/04/12 18:51:03 Instruccion: SIGNAL REC2
+2024/04/12 18:51:03 Instruccion:  SIGNAL REC2
+
+2024/04/12 18:51:03 Ejecutando: SIGNAL REC2
+
+2024/04/12 18:51:03 Fetch
+2024/04/12 18:51:03 respuesta del servidor: 200 OK
+2024/04/12 18:51:05 Recibir instruccion
+2024/04/12 18:51:05 Me llego una instruccion desde memoria
+2024/04/12 18:51:05 Instruccion: SIGNAL REC1
+2024/04/12 18:51:05 Instruccion:  SIGNAL REC1
+
+2024/04/12 18:51:05 Ejecutando: SIGNAL REC1
+
+2024/04/12 18:51:05 Fetch
+2024/04/12 18:51:05 respuesta del servidor: 200 OK
+2024/04/12 19:18:51 Soy un log
+2024/04/12 19:18:51 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:18:51 Escuchando en puerto: :8003
+2024/04/12 19:18:55 Me llego un proceso desde kernel
+2024/04/12 19:18:55 Pid: 0
+2024/04/12 19:18:55 Fetch
+2024/04/12 19:18:55 respuesta del servidor: 200 OK
+2024/04/12 19:18:57 Recibir instruccion
+2024/04/12 19:18:57 Me llego una instruccion desde memoria
+2024/04/12 19:18:57 Instruccion: SET AX 1
+2024/04/12 19:18:57 Instruccion:  SET AX 1
+
+2024/04/12 19:18:57 Ejecutando: SET AX 1
+
+2024/04/12 19:18:57 Fetch
+2024/04/12 19:18:57 respuesta del servidor: 200 OK
+2024/04/12 19:18:59 Recibir instruccion
+2024/04/12 19:18:59 Me llego una instruccion desde memoria
+2024/04/12 19:18:59 Instruccion: WAIT REC1
+2024/04/12 19:18:59 Instruccion:  WAIT REC1
+
+2024/04/12 19:18:59 Ejecutando: WAIT REC1
+
+2024/04/12 19:18:59 Fetch
+2024/04/12 19:18:59 respuesta del servidor: 200 OK
+2024/04/12 19:19:01 Recibir instruccion
+2024/04/12 19:19:01 Me llego una instruccion desde memoria
+2024/04/12 19:19:01 Instruccion: SLEEP 10
+2024/04/12 19:19:01 Instruccion:  SLEEP 10
+
+2024/04/12 19:19:01 Ejecutando: SLEEP 10
+
+2024/04/12 19:19:01 Fetch
+2024/04/12 19:19:01 respuesta del servidor: 200 OK
+2024/04/12 19:19:03 Recibir instruccion
+2024/04/12 19:19:03 Me llego una instruccion desde memoria
+2024/04/12 19:19:03 Instruccion: WAIT REC2
+2024/04/12 19:19:03 Instruccion:  WAIT REC2
+
+2024/04/12 19:19:03 Ejecutando: WAIT REC2
+
+2024/04/12 19:19:03 Fetch
+2024/04/12 19:19:03 respuesta del servidor: 200 OK
+2024/04/12 19:19:05 Recibir instruccion
+2024/04/12 19:19:05 Me llego una instruccion desde memoria
+2024/04/12 19:19:05 Instruccion: SET BX 1
+2024/04/12 19:19:05 Instruccion:  SET BX 1
+
+2024/04/12 19:19:05 Ejecutando: SET BX 1
+
+2024/04/12 19:19:05 Fetch
+2024/04/12 19:19:05 respuesta del servidor: 200 OK
+2024/04/12 19:19:07 Recibir instruccion
+2024/04/12 19:19:07 Me llego una instruccion desde memoria
+2024/04/12 19:19:07 Instruccion: SUM AX BX
+2024/04/12 19:19:07 Instruccion:  SUM AX BX
+
+2024/04/12 19:19:07 Ejecutando: SUM AX BX
+
+2024/04/12 19:19:07 Fetch
+2024/04/12 19:19:07 respuesta del servidor: 200 OK
+2024/04/12 19:19:09 Recibir instruccion
+2024/04/12 19:19:09 Me llego una instruccion desde memoria
+2024/04/12 19:19:09 Instruccion: SLEEP 1
+2024/04/12 19:19:09 Instruccion:  SLEEP 1
+
+2024/04/12 19:19:09 Ejecutando: SLEEP 1
+
+2024/04/12 19:19:09 Fetch
+2024/04/12 19:19:09 respuesta del servidor: 200 OK
+2024/04/12 19:19:11 Recibir instruccion
+2024/04/12 19:19:11 Me llego una instruccion desde memoria
+2024/04/12 19:19:11 Instruccion: SIGNAL REC2
+2024/04/12 19:19:11 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:19:11 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:19:11 Fetch
+2024/04/12 19:19:11 respuesta del servidor: 200 OK
+2024/04/12 19:19:13 Recibir instruccion
+2024/04/12 19:19:13 Me llego una instruccion desde memoria
+2024/04/12 19:19:13 Instruccion: SIGNAL REC1
+2024/04/12 19:19:13 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:19:13 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:19:13 Fetch
+2024/04/12 19:19:13 respuesta del servidor: 200 OK
+2024/04/12 19:23:53 Soy un log
+2024/04/12 19:23:53 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:23:53 Escuchando en puerto: :8003
+2024/04/12 19:23:58 Me llego un proceso desde kernel
+2024/04/12 19:23:58 Pid: 0
+2024/04/12 19:23:58 Fetch
+2024/04/12 19:23:58 respuesta del servidor: 200 OK
+2024/04/12 19:24:00 Recibir instruccion
+2024/04/12 19:24:00 Me llego una instruccion desde memoria
+2024/04/12 19:24:00 Instruccion: SET AX 1
+2024/04/12 19:24:00 Instruccion:  SET AX 1
+
+2024/04/12 19:24:00 Ejecutando: SET AX 1
+
+2024/04/12 19:24:00 Fetch
+2024/04/12 19:24:00 respuesta del servidor: 200 OK
+2024/04/12 19:24:02 Recibir instruccion
+2024/04/12 19:24:02 Me llego una instruccion desde memoria
+2024/04/12 19:24:02 Instruccion: WAIT REC1
+2024/04/12 19:24:02 Instruccion:  WAIT REC1
+
+2024/04/12 19:24:02 Ejecutando: WAIT REC1
+
+2024/04/12 19:24:02 Fetch
+2024/04/12 19:24:02 respuesta del servidor: 200 OK
+2024/04/12 19:24:04 Recibir instruccion
+2024/04/12 19:24:04 Me llego una instruccion desde memoria
+2024/04/12 19:24:04 Instruccion: SLEEP 10
+2024/04/12 19:24:04 Instruccion:  SLEEP 10
+
+2024/04/12 19:24:04 Ejecutando: SLEEP 10
+
+2024/04/12 19:24:04 Fetch
+2024/04/12 19:24:04 respuesta del servidor: 200 OK
+2024/04/12 19:24:06 Recibir instruccion
+2024/04/12 19:24:06 Me llego una instruccion desde memoria
+2024/04/12 19:24:06 Instruccion: WAIT REC2
+2024/04/12 19:24:06 Instruccion:  WAIT REC2
+
+2024/04/12 19:24:06 Ejecutando: WAIT REC2
+
+2024/04/12 19:24:06 Fetch
+2024/04/12 19:24:06 respuesta del servidor: 200 OK
+2024/04/12 19:24:08 Recibir instruccion
+2024/04/12 19:24:08 Me llego una instruccion desde memoria
+2024/04/12 19:24:08 Instruccion: SET BX 1
+2024/04/12 19:24:08 Instruccion:  SET BX 1
+
+2024/04/12 19:24:08 Ejecutando: SET BX 1
+
+2024/04/12 19:24:08 Fetch
+2024/04/12 19:24:08 respuesta del servidor: 200 OK
+2024/04/12 19:24:10 Recibir instruccion
+2024/04/12 19:24:10 Me llego una instruccion desde memoria
+2024/04/12 19:24:10 Instruccion: SUM AX BX
+2024/04/12 19:24:10 Instruccion:  SUM AX BX
+
+2024/04/12 19:24:10 Ejecutando: SUM AX BX
+
+2024/04/12 19:24:10 Fetch
+2024/04/12 19:24:10 respuesta del servidor: 200 OK
+2024/04/12 19:24:12 Recibir instruccion
+2024/04/12 19:24:12 Me llego una instruccion desde memoria
+2024/04/12 19:24:12 Instruccion: SLEEP 1
+2024/04/12 19:24:12 Instruccion:  SLEEP 1
+
+2024/04/12 19:24:12 Ejecutando: SLEEP 1
+
+2024/04/12 19:24:12 Fetch
+2024/04/12 19:24:12 respuesta del servidor: 200 OK
+2024/04/12 19:24:14 Recibir instruccion
+2024/04/12 19:24:14 Me llego una instruccion desde memoria
+2024/04/12 19:24:14 Instruccion: SIGNAL REC2
+2024/04/12 19:24:14 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:24:14 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:24:14 Fetch
+2024/04/12 19:24:14 respuesta del servidor: 200 OK
+2024/04/12 19:24:16 Recibir instruccion
+2024/04/12 19:24:16 Me llego una instruccion desde memoria
+2024/04/12 19:24:16 Instruccion: SIGNAL REC1
+2024/04/12 19:24:16 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:24:16 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:24:16 Fetch
+2024/04/12 19:24:16 respuesta del servidor: 200 OK
+2024/04/12 19:28:39 Soy un log
+2024/04/12 19:28:39 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:28:39 Escuchando en puerto: :8003
+2024/04/12 19:28:43 Me llego un proceso desde kernel
+2024/04/12 19:28:43 Pid: 0
+2024/04/12 19:28:43 Fetch
+2024/04/12 19:28:43 respuesta del servidor: 200 OK
+2024/04/12 19:28:45 Recibir instruccion
+2024/04/12 19:28:45 Me llego una instruccion desde memoria
+2024/04/12 19:28:45 Instruccion: SET AX 1
+2024/04/12 19:28:45 Instruccion:  SET AX 1
+
+2024/04/12 19:28:45 Ejecutando: SET AX 1
+
+2024/04/12 19:28:45 Fetch
+2024/04/12 19:28:45 respuesta del servidor: 200 OK
+2024/04/12 19:28:47 Recibir instruccion
+2024/04/12 19:28:47 Me llego una instruccion desde memoria
+2024/04/12 19:28:47 Instruccion: WAIT REC1
+2024/04/12 19:28:47 Instruccion:  WAIT REC1
+
+2024/04/12 19:28:47 Ejecutando: WAIT REC1
+
+2024/04/12 19:28:47 Fetch
+2024/04/12 19:28:47 respuesta del servidor: 200 OK
+2024/04/12 19:28:49 Recibir instruccion
+2024/04/12 19:28:49 Me llego una instruccion desde memoria
+2024/04/12 19:28:49 Instruccion: SLEEP 10
+2024/04/12 19:28:49 Instruccion:  SLEEP 10
+
+2024/04/12 19:28:49 Ejecutando: SLEEP 10
+
+2024/04/12 19:28:49 Fetch
+2024/04/12 19:28:49 respuesta del servidor: 200 OK
+2024/04/12 19:28:51 Recibir instruccion
+2024/04/12 19:28:51 Me llego una instruccion desde memoria
+2024/04/12 19:28:51 Instruccion: WAIT REC2
+2024/04/12 19:28:51 Instruccion:  WAIT REC2
+
+2024/04/12 19:28:51 Ejecutando: WAIT REC2
+
+2024/04/12 19:28:51 Fetch
+2024/04/12 19:28:51 respuesta del servidor: 200 OK
+2024/04/12 19:28:53 Recibir instruccion
+2024/04/12 19:28:53 Me llego una instruccion desde memoria
+2024/04/12 19:28:53 Instruccion: SET BX 1
+2024/04/12 19:28:53 Instruccion:  SET BX 1
+
+2024/04/12 19:28:53 Ejecutando: SET BX 1
+
+2024/04/12 19:28:53 Fetch
+2024/04/12 19:28:53 respuesta del servidor: 200 OK
+2024/04/12 19:28:55 Recibir instruccion
+2024/04/12 19:28:55 Me llego una instruccion desde memoria
+2024/04/12 19:28:55 Instruccion: SUM AX BX
+2024/04/12 19:28:55 Instruccion:  SUM AX BX
+
+2024/04/12 19:28:55 Ejecutando: SUM AX BX
+
+2024/04/12 19:28:55 Fetch
+2024/04/12 19:28:55 respuesta del servidor: 200 OK
+2024/04/12 19:28:57 Recibir instruccion
+2024/04/12 19:28:57 Me llego una instruccion desde memoria
+2024/04/12 19:28:57 Instruccion: SLEEP 1
+2024/04/12 19:28:57 Instruccion:  SLEEP 1
+
+2024/04/12 19:28:57 Ejecutando: SLEEP 1
+
+2024/04/12 19:28:57 Fetch
+2024/04/12 19:28:57 respuesta del servidor: 200 OK
+2024/04/12 19:28:59 Recibir instruccion
+2024/04/12 19:28:59 Me llego una instruccion desde memoria
+2024/04/12 19:28:59 Instruccion: SIGNAL REC2
+2024/04/12 19:28:59 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:28:59 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:28:59 Fetch
+2024/04/12 19:28:59 respuesta del servidor: 200 OK
+2024/04/12 19:29:01 Recibir instruccion
+2024/04/12 19:29:01 Me llego una instruccion desde memoria
+2024/04/12 19:29:01 Instruccion: SIGNAL REC1
+2024/04/12 19:29:01 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:29:01 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:29:01 Fetch
+2024/04/12 19:29:01 respuesta del servidor: 200 OK
+2024/04/12 19:29:03 Recibir instruccion
+2024/04/12 19:29:03 Me llego una instruccion desde memoria
+2024/04/12 19:29:03 Instruccion: EXIT
+2024/04/12 19:29:03 Instruccion:  EXIT
+2024/04/12 19:29:03 Ejecutando: EXIT
+2024/04/12 19:29:03 Fetch
+2024/04/12 19:29:03 respuesta del servidor: 200 OK
+2024/04/12 19:29:05 Recibir instruccion
+2024/04/12 19:29:05 Me llego una instruccion desde memoria
+2024/04/12 19:29:05 Instruccion: EXIT
+2024/04/12 19:29:05 Instruccion:  EXIT
+2024/04/12 19:29:05 Ejecutando: EXIT
+2024/04/12 19:29:05 Fetch
+2024/04/12 19:29:05 respuesta del servidor: 200 OK
+2024/04/12 19:29:07 Recibir instruccion
+2024/04/12 19:29:07 Me llego una instruccion desde memoria
+2024/04/12 19:29:07 Instruccion: EXIT
+2024/04/12 19:29:07 Instruccion:  EXIT
+2024/04/12 19:29:07 Ejecutando: EXIT
+2024/04/12 19:29:07 Fetch
+2024/04/12 19:29:07 respuesta del servidor: 200 OK
+2024/04/12 19:29:09 Recibir instruccion
+2024/04/12 19:29:09 Me llego una instruccion desde memoria
+2024/04/12 19:29:09 Instruccion: EXIT
+2024/04/12 19:29:09 Instruccion:  EXIT
+2024/04/12 19:29:09 Ejecutando: EXIT
+2024/04/12 19:29:09 Fetch
+2024/04/12 19:29:09 respuesta del servidor: 200 OK
+2024/04/12 19:29:11 Recibir instruccion
+2024/04/12 19:29:11 Me llego una instruccion desde memoria
+2024/04/12 19:29:11 Instruccion: EXIT
+2024/04/12 19:29:11 Instruccion:  EXIT
+2024/04/12 19:29:11 Ejecutando: EXIT
+2024/04/12 19:29:11 Fetch
+2024/04/12 19:29:11 respuesta del servidor: 200 OK
+2024/04/12 19:30:04 Soy un log
+2024/04/12 19:30:04 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:30:04 Escuchando en puerto: :8003
+2024/04/12 19:30:09 Me llego un proceso desde kernel
+2024/04/12 19:30:09 Pid: 0
+2024/04/12 19:30:09 Fetch
+2024/04/12 19:30:09 respuesta del servidor: 200 OK
+2024/04/12 19:30:11 Recibir instruccion
+2024/04/12 19:30:11 Me llego una instruccion desde memoria
+2024/04/12 19:30:11 Instruccion: SET AX 1
+2024/04/12 19:30:11 Instruccion:  SET AX 1
+
+2024/04/12 19:30:11 Ejecutando: SET AX 1
+
+2024/04/12 19:30:11 Fetch
+2024/04/12 19:30:11 respuesta del servidor: 200 OK
+2024/04/12 19:30:13 Recibir instruccion
+2024/04/12 19:30:13 Me llego una instruccion desde memoria
+2024/04/12 19:30:13 Instruccion: WAIT REC1
+2024/04/12 19:30:13 Instruccion:  WAIT REC1
+
+2024/04/12 19:30:13 Ejecutando: WAIT REC1
+
+2024/04/12 19:30:13 Fetch
+2024/04/12 19:30:13 respuesta del servidor: 200 OK
+2024/04/12 19:30:15 Recibir instruccion
+2024/04/12 19:30:15 Me llego una instruccion desde memoria
+2024/04/12 19:30:15 Instruccion: SLEEP 10
+2024/04/12 19:30:15 Instruccion:  SLEEP 10
+
+2024/04/12 19:30:15 Ejecutando: SLEEP 10
+
+2024/04/12 19:30:15 Fetch
+2024/04/12 19:30:15 respuesta del servidor: 200 OK
+2024/04/12 19:30:17 Recibir instruccion
+2024/04/12 19:30:17 Me llego una instruccion desde memoria
+2024/04/12 19:30:17 Instruccion: WAIT REC2
+2024/04/12 19:30:17 Instruccion:  WAIT REC2
+
+2024/04/12 19:30:17 Ejecutando: WAIT REC2
+
+2024/04/12 19:30:17 Fetch
+2024/04/12 19:30:17 respuesta del servidor: 200 OK
+2024/04/12 19:30:19 Recibir instruccion
+2024/04/12 19:30:19 Me llego una instruccion desde memoria
+2024/04/12 19:30:19 Instruccion: SET BX 1
+2024/04/12 19:30:19 Instruccion:  SET BX 1
+
+2024/04/12 19:30:19 Ejecutando: SET BX 1
+
+2024/04/12 19:30:19 Fetch
+2024/04/12 19:30:19 respuesta del servidor: 200 OK
+2024/04/12 19:30:21 Recibir instruccion
+2024/04/12 19:30:21 Me llego una instruccion desde memoria
+2024/04/12 19:30:21 Instruccion: SUM AX BX
+2024/04/12 19:30:21 Instruccion:  SUM AX BX
+
+2024/04/12 19:30:21 Ejecutando: SUM AX BX
+
+2024/04/12 19:30:21 Fetch
+2024/04/12 19:30:21 respuesta del servidor: 200 OK
+2024/04/12 19:30:23 Recibir instruccion
+2024/04/12 19:30:23 Me llego una instruccion desde memoria
+2024/04/12 19:30:23 Instruccion: SLEEP 1
+2024/04/12 19:30:23 Instruccion:  SLEEP 1
+
+2024/04/12 19:30:23 Ejecutando: SLEEP 1
+
+2024/04/12 19:30:23 Fetch
+2024/04/12 19:30:23 respuesta del servidor: 200 OK
+2024/04/12 19:30:25 Recibir instruccion
+2024/04/12 19:30:25 Me llego una instruccion desde memoria
+2024/04/12 19:30:25 Instruccion: SIGNAL REC2
+2024/04/12 19:30:25 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:30:25 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:30:25 Fetch
+2024/04/12 19:30:25 respuesta del servidor: 200 OK
+2024/04/12 19:30:27 Recibir instruccion
+2024/04/12 19:30:27 Me llego una instruccion desde memoria
+2024/04/12 19:30:27 Instruccion: SIGNAL REC1
+2024/04/12 19:30:27 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:30:27 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:30:27 Fetch
+2024/04/12 19:30:27 respuesta del servidor: 200 OK
+2024/04/12 19:30:29 Recibir instruccion
+2024/04/12 19:30:29 Me llego una instruccion desde memoria
+2024/04/12 19:30:29 Instruccion: EXIT
+2024/04/12 19:30:29 Instruccion:  EXIT
+2024/04/12 19:30:29 Ejecutando: EXIT
+2024/04/12 19:30:29 Fetch
+2024/04/12 19:30:29 respuesta del servidor: 200 OK
+2024/04/12 19:30:31 Recibir instruccion
+2024/04/12 19:30:31 Me llego una instruccion desde memoria
+2024/04/12 19:30:31 Instruccion: EXIT
+2024/04/12 19:30:31 Instruccion:  EXIT
+2024/04/12 19:30:31 Ejecutando: EXIT
+2024/04/12 19:30:31 Fetch
+2024/04/12 19:30:31 respuesta del servidor: 200 OK
+2024/04/12 19:34:01 Soy un log
+2024/04/12 19:34:01 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:34:01 Escuchando en puerto: :8003
+2024/04/12 19:34:05 Me llego un proceso desde kernel
+2024/04/12 19:34:05 Pid: 0
+2024/04/12 19:34:05 Fetch
+2024/04/12 19:34:05 respuesta del servidor: 200 OK
+2024/04/12 19:34:07 Recibir instruccion
+2024/04/12 19:34:07 Me llego una instruccion desde memoria
+2024/04/12 19:34:07 Instruccion: SET AX 1
+2024/04/12 19:34:07 Instruccion:  SET AX 1
+
+2024/04/12 19:34:07 Ejecutando: SET AX 1
+
+2024/04/12 19:34:07 Fetch
+2024/04/12 19:34:07 respuesta del servidor: 200 OK
+2024/04/12 19:34:09 Recibir instruccion
+2024/04/12 19:34:09 Me llego una instruccion desde memoria
+2024/04/12 19:34:09 Instruccion: WAIT REC1
+2024/04/12 19:34:09 Instruccion:  WAIT REC1
+
+2024/04/12 19:34:09 Ejecutando: WAIT REC1
+
+2024/04/12 19:34:09 Fetch
+2024/04/12 19:34:09 respuesta del servidor: 200 OK
+2024/04/12 19:34:11 Recibir instruccion
+2024/04/12 19:34:11 Me llego una instruccion desde memoria
+2024/04/12 19:34:11 Instruccion: SLEEP 10
+2024/04/12 19:34:11 Instruccion:  SLEEP 10
+
+2024/04/12 19:34:11 Ejecutando: SLEEP 10
+
+2024/04/12 19:34:11 Fetch
+2024/04/12 19:34:11 respuesta del servidor: 200 OK
+2024/04/12 19:34:13 Recibir instruccion
+2024/04/12 19:34:13 Me llego una instruccion desde memoria
+2024/04/12 19:34:13 Instruccion: WAIT REC2
+2024/04/12 19:34:13 Instruccion:  WAIT REC2
+
+2024/04/12 19:34:13 Ejecutando: WAIT REC2
+
+2024/04/12 19:34:13 Fetch
+2024/04/12 19:34:13 respuesta del servidor: 200 OK
+2024/04/12 19:34:15 Recibir instruccion
+2024/04/12 19:34:15 Me llego una instruccion desde memoria
+2024/04/12 19:34:15 Instruccion: SET BX 1
+2024/04/12 19:34:15 Instruccion:  SET BX 1
+
+2024/04/12 19:34:15 Ejecutando: SET BX 1
+
+2024/04/12 19:34:15 Fetch
+2024/04/12 19:34:15 respuesta del servidor: 200 OK
+2024/04/12 19:34:17 Recibir instruccion
+2024/04/12 19:34:17 Me llego una instruccion desde memoria
+2024/04/12 19:34:17 Instruccion: SUM AX BX
+2024/04/12 19:34:17 Instruccion:  SUM AX BX
+
+2024/04/12 19:34:17 Ejecutando: SUM AX BX
+
+2024/04/12 19:34:17 Fetch
+2024/04/12 19:34:17 respuesta del servidor: 200 OK
+2024/04/12 19:34:19 Recibir instruccion
+2024/04/12 19:34:19 Me llego una instruccion desde memoria
+2024/04/12 19:34:19 Instruccion: SLEEP 1
+2024/04/12 19:34:19 Instruccion:  SLEEP 1
+
+2024/04/12 19:34:19 Ejecutando: SLEEP 1
+
+2024/04/12 19:34:19 Fetch
+2024/04/12 19:34:19 respuesta del servidor: 200 OK
+2024/04/12 19:34:21 Recibir instruccion
+2024/04/12 19:34:21 Me llego una instruccion desde memoria
+2024/04/12 19:34:21 Instruccion: SIGNAL REC2
+2024/04/12 19:34:21 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:34:21 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:34:21 Fetch
+2024/04/12 19:34:21 respuesta del servidor: 200 OK
+2024/04/12 19:34:23 Recibir instruccion
+2024/04/12 19:34:23 Me llego una instruccion desde memoria
+2024/04/12 19:34:23 Instruccion: SIGNAL REC1
+2024/04/12 19:34:23 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:34:23 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:34:23 Fetch
+2024/04/12 19:34:23 respuesta del servidor: 200 OK
+2024/04/12 19:34:25 Recibir instruccion
+2024/04/12 19:34:25 Me llego una instruccion desde memoria
+2024/04/12 19:34:25 Instruccion: EXIT
+2024/04/12 19:34:25 Instruccion:  EXIT
+2024/04/12 19:34:25 Ejecutando: EXIT
+2024/04/12 19:34:25 Fetch
+2024/04/12 19:34:25 respuesta del servidor: 200 OK
+2024/04/12 19:34:27 Recibir instruccion
+2024/04/12 19:34:27 Me llego una instruccion desde memoria
+2024/04/12 19:34:27 Instruccion: EXIT
+2024/04/12 19:34:27 Instruccion:  EXIT
+2024/04/12 19:34:27 Ejecutando: EXIT
+2024/04/12 19:34:27 Fetch
+2024/04/12 19:34:27 respuesta del servidor: 200 OK
+2024/04/12 19:35:23 Soy un log
+2024/04/12 19:35:23 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 19:35:23 Escuchando en puerto: :8003
+2024/04/12 19:35:27 Me llego un proceso desde kernel
+2024/04/12 19:35:27 Pid: 0
+2024/04/12 19:35:27 Fetch
+2024/04/12 19:35:27 respuesta del servidor: 200 OK
+2024/04/12 19:35:29 Recibir instruccion
+2024/04/12 19:35:29 Me llego una instruccion desde memoria
+2024/04/12 19:35:29 Instruccion: SET AX 1
+2024/04/12 19:35:29 Instruccion:  SET AX 1
+
+2024/04/12 19:35:29 Ejecutando: SET AX 1
+
+2024/04/12 19:35:29 Fetch
+2024/04/12 19:35:29 respuesta del servidor: 200 OK
+2024/04/12 19:35:31 Recibir instruccion
+2024/04/12 19:35:31 Me llego una instruccion desde memoria
+2024/04/12 19:35:31 Instruccion: WAIT REC1
+2024/04/12 19:35:31 Instruccion:  WAIT REC1
+
+2024/04/12 19:35:31 Ejecutando: WAIT REC1
+
+2024/04/12 19:35:31 Fetch
+2024/04/12 19:35:31 respuesta del servidor: 200 OK
+2024/04/12 19:35:33 Recibir instruccion
+2024/04/12 19:35:33 Me llego una instruccion desde memoria
+2024/04/12 19:35:33 Instruccion: SLEEP 10
+2024/04/12 19:35:33 Instruccion:  SLEEP 10
+
+2024/04/12 19:35:33 Ejecutando: SLEEP 10
+
+2024/04/12 19:35:33 Fetch
+2024/04/12 19:35:33 respuesta del servidor: 200 OK
+2024/04/12 19:35:35 Recibir instruccion
+2024/04/12 19:35:35 Me llego una instruccion desde memoria
+2024/04/12 19:35:35 Instruccion: WAIT REC2
+2024/04/12 19:35:35 Instruccion:  WAIT REC2
+
+2024/04/12 19:35:35 Ejecutando: WAIT REC2
+
+2024/04/12 19:35:35 Fetch
+2024/04/12 19:35:35 respuesta del servidor: 200 OK
+2024/04/12 19:35:37 Recibir instruccion
+2024/04/12 19:35:37 Me llego una instruccion desde memoria
+2024/04/12 19:35:37 Instruccion: SET BX 1
+2024/04/12 19:35:37 Instruccion:  SET BX 1
+
+2024/04/12 19:35:37 Ejecutando: SET BX 1
+
+2024/04/12 19:35:37 Fetch
+2024/04/12 19:35:37 respuesta del servidor: 200 OK
+2024/04/12 19:35:39 Recibir instruccion
+2024/04/12 19:35:39 Me llego una instruccion desde memoria
+2024/04/12 19:35:39 Instruccion: SUM AX BX
+2024/04/12 19:35:39 Instruccion:  SUM AX BX
+
+2024/04/12 19:35:39 Ejecutando: SUM AX BX
+
+2024/04/12 19:35:39 Fetch
+2024/04/12 19:35:39 respuesta del servidor: 200 OK
+2024/04/12 19:35:41 Recibir instruccion
+2024/04/12 19:35:41 Me llego una instruccion desde memoria
+2024/04/12 19:35:41 Instruccion: SLEEP 1
+2024/04/12 19:35:41 Instruccion:  SLEEP 1
+
+2024/04/12 19:35:41 Ejecutando: SLEEP 1
+
+2024/04/12 19:35:41 Fetch
+2024/04/12 19:35:41 respuesta del servidor: 200 OK
+2024/04/12 19:35:43 Recibir instruccion
+2024/04/12 19:35:43 Me llego una instruccion desde memoria
+2024/04/12 19:35:43 Instruccion: SIGNAL REC2
+2024/04/12 19:35:43 Instruccion:  SIGNAL REC2
+
+2024/04/12 19:35:43 Ejecutando: SIGNAL REC2
+
+2024/04/12 19:35:43 Fetch
+2024/04/12 19:35:43 respuesta del servidor: 200 OK
+2024/04/12 19:35:45 Recibir instruccion
+2024/04/12 19:35:45 Me llego una instruccion desde memoria
+2024/04/12 19:35:45 Instruccion: SIGNAL REC1
+2024/04/12 19:35:45 Instruccion:  SIGNAL REC1
+
+2024/04/12 19:35:45 Ejecutando: SIGNAL REC1
+
+2024/04/12 19:35:45 Fetch
+2024/04/12 19:35:45 respuesta del servidor: 200 OK
+2024/04/12 19:35:47 Recibir instruccion
+2024/04/12 19:35:47 Me llego una instruccion desde memoria
+2024/04/12 19:35:47 Instruccion: EXIT
+2024/04/12 19:35:47 Instruccion:  EXIT
+2024/04/12 19:35:47 Ejecutando: EXIT
+2024/04/12 20:47:58 Soy un log
+2024/04/12 20:47:58 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 20:47:58 Escuchando en puerto: :8003
+2024/04/12 20:48:03 Me llego un proceso desde kernel
+2024/04/12 20:48:03 Pid: 0
+2024/04/12 20:48:03 Fetch
+2024/04/12 20:48:03 respuesta del servidor: 200 OK
+2024/04/12 20:48:05 Recibir instruccion
+2024/04/12 20:48:05 Me llego una instruccion desde memoria
+2024/04/12 20:48:05 Instruccion: SET AX 1
+2024/04/12 20:48:05 Instruccion:  SET AX 1
+
+2024/04/12 20:48:05 Ejecutando: SET AX 1
+
+2024/04/12 20:48:05 Error al convertir valor a entero
+2024/04/12 20:48:05 Registro AX:0
+2024/04/12 20:48:05 Fetch
+2024/04/12 20:48:05 respuesta del servidor: 200 OK
+2024/04/12 20:48:07 Recibir instruccion
+2024/04/12 20:48:07 Me llego una instruccion desde memoria
+2024/04/12 20:48:07 Instruccion: EXIT
+2024/04/12 20:48:07 Instruccion:  EXIT
+2024/04/12 20:48:07 Ejecutando: EXIT
+2024/04/12 20:50:22 Soy un log
+2024/04/12 20:50:22 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 20:50:22 Escuchando en puerto: :8003
+2024/04/12 20:50:26 Me llego un proceso desde kernel
+2024/04/12 20:50:26 Pid: 0
+2024/04/12 20:50:26 Fetch
+2024/04/12 20:50:26 respuesta del servidor: 200 OK
+2024/04/12 20:50:28 Recibir instruccion
+2024/04/12 20:50:28 Me llego una instruccion desde memoria
+2024/04/12 20:50:28 Instruccion: SET AX 1
+2024/04/12 20:50:28 Instruccion:  SET AX 1
+
+2024/04/12 20:50:28 Ejecutando: SET AX 1
+
+2024/04/12 20:50:28 Registro:AX
+2024/04/12 20:50:28 Valor:1
+2024/04/12 20:50:28 Error al convertir valor a entero
+2024/04/12 20:50:28 Registro AX:0
+2024/04/12 20:50:28 Fetch
+2024/04/12 20:50:28 respuesta del servidor: 200 OK
+2024/04/12 20:50:30 Recibir instruccion
+2024/04/12 20:50:30 Me llego una instruccion desde memoria
+2024/04/12 20:50:30 Instruccion: EXIT
+2024/04/12 20:50:30 Instruccion:  EXIT
+2024/04/12 20:50:30 Ejecutando: EXIT
+2024/04/12 20:51:40 Soy un log
+2024/04/12 20:51:40 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 20:51:40 Escuchando en puerto: :8003
+2024/04/12 20:51:45 Me llego un proceso desde kernel
+2024/04/12 20:51:45 Pid: 0
+2024/04/12 20:51:45 Fetch
+2024/04/12 20:51:45 respuesta del servidor: 200 OK
+2024/04/12 20:51:47 Recibir instruccion
+2024/04/12 20:51:47 Me llego una instruccion desde memoria
+2024/04/12 20:51:47 Instruccion: SET AX 1
+2024/04/12 20:51:47 Instruccion:  SET AX 1
+
+2024/04/12 20:51:47 Ejecutando: SET AX 1
+
+2024/04/12 20:51:47 Registro:AX
+2024/04/12 20:51:47 Valor:1
+2024/04/12 20:51:47 Error al convertir valor a entero
+2024/04/12 20:51:47 Registro AX:0
+2024/04/12 20:51:47 Fetch
+2024/04/12 20:51:47 respuesta del servidor: 200 OK
+2024/04/12 20:51:49 Recibir instruccion
+2024/04/12 20:51:49 Me llego una instruccion desde memoria
+2024/04/12 20:51:49 Instruccion: EXIT
+2024/04/12 20:51:49 Instruccion:  EXIT
+2024/04/12 20:51:49 Ejecutando: EXIT
+2024/04/12 20:54:45 Soy un log
+2024/04/12 20:54:45 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 20:54:45 Escuchando en puerto: :8003
+2024/04/12 20:54:48 Me llego un proceso desde kernel
+2024/04/12 20:54:48 Pid: 0
+2024/04/12 20:54:48 Fetch
+2024/04/12 20:54:48 respuesta del servidor: 200 OK
+2024/04/12 20:54:50 Recibir instruccion
+2024/04/12 20:54:50 Me llego una instruccion desde memoria
+2024/04/12 20:54:50 Instruccion: SET AX 1
+2024/04/12 20:54:50 Instruccion:  SET AX 1
+
+2024/04/12 20:54:50 Ejecutando: SET AX 1
+
+2024/04/12 20:54:50 Registro:AX
+2024/04/12 20:54:50 Valor:1
+2024/04/12 20:54:50 Error al convertir valor a entero
+2024/04/12 20:54:50 Registro AX:0
+2024/04/12 20:54:50 Fetch
+2024/04/12 20:54:50 respuesta del servidor: 200 OK
+2024/04/12 20:54:52 Recibir instruccion
+2024/04/12 20:54:52 Me llego una instruccion desde memoria
+2024/04/12 20:54:52 Instruccion: EXIT
+2024/04/12 20:54:52 Instruccion:  EXIT
+2024/04/12 20:54:52 Ejecutando: EXIT
+2024/04/12 21:10:47 Soy un log
+2024/04/12 21:10:47 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:10:47 Escuchando en puerto: :8003
+2024/04/12 21:10:55 Me llego un proceso desde kernel
+2024/04/12 21:10:55 Pid: 0
+2024/04/12 21:10:55 Fetch
+2024/04/12 21:10:55 respuesta del servidor: 200 OK
+2024/04/12 21:10:57 Recibir instruccion
+2024/04/12 21:10:57 Me llego una instruccion desde memoria
+2024/04/12 21:10:57 Instruccion: SET AX 1
+2024/04/12 21:10:57 Instruccion:  SET AX 1
+
+2024/04/12 21:10:57 Ejecutando: SET AX 1
+
+2024/04/12 21:10:57 Fetch
+2024/04/12 21:10:57 respuesta del servidor: 200 OK
+2024/04/12 21:10:59 Recibir instruccion
+2024/04/12 21:10:59 Me llego una instruccion desde memoria
+2024/04/12 21:10:59 Instruccion: EXIT
+2024/04/12 21:10:59 Instruccion:  EXIT
+2024/04/12 21:10:59 Ejecutando: EXIT
+2024/04/12 21:13:35 Soy un log
+2024/04/12 21:13:35 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:13:35 Escuchando en puerto: :8003
+2024/04/12 21:13:38 Me llego un proceso desde kernel
+2024/04/12 21:13:38 Pid: 0
+2024/04/12 21:13:38 Fetch
+2024/04/12 21:13:38 respuesta del servidor: 200 OK
+2024/04/12 21:13:40 Recibir instruccion
+2024/04/12 21:13:40 Me llego una instruccion desde memoria
+2024/04/12 21:13:40 Instruccion: SET AX 1
+2024/04/12 21:13:40 Instruccion:  SET AX 1
+
+2024/04/12 21:13:40 Ejecutando: SET AX 1
+
+2024/04/12 21:18:37 Soy un log
+2024/04/12 21:18:37 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:18:37 Escuchando en puerto: :8003
+2024/04/12 21:18:41 Me llego un proceso desde kernel
+2024/04/12 21:18:41 Pid: 0
+2024/04/12 21:18:41 Fetch
+2024/04/12 21:18:41 respuesta del servidor: 200 OK
+2024/04/12 21:18:43 Recibir instruccion
+2024/04/12 21:18:43 Me llego una instruccion desde memoria
+2024/04/12 21:18:43 Instruccion: SET AX 1
+2024/04/12 21:18:43 Instruccion:  SET AX 1
+
+2024/04/12 21:18:43 Ejecutando: SET AX 1
+
+2024/04/12 21:23:17 Soy un log
+2024/04/12 21:23:17 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:23:17 Escuchando en puerto: :8003
+2024/04/12 21:23:21 Me llego un proceso desde kernel
+2024/04/12 21:23:21 Pid: 0
+2024/04/12 21:23:21 Fetch
+2024/04/12 21:23:21 respuesta del servidor: 200 OK
+2024/04/12 21:23:23 Recibir instruccion
+2024/04/12 21:23:23 Me llego una instruccion desde memoria
+2024/04/12 21:23:23 Instruccion: SET AX 1
+2024/04/12 21:23:23 Instruccion:  SET AX 1
+
+2024/04/12 21:23:23 Ejecutando: SET AX 1
+
+2024/04/12 21:23:23 Fetch
+2024/04/12 21:23:23 respuesta del servidor: 200 OK
+2024/04/12 21:23:25 Recibir instruccion
+2024/04/12 21:23:25 Me llego una instruccion desde memoria
+2024/04/12 21:23:25 Instruccion: EXIT
+2024/04/12 21:23:25 Instruccion:  EXIT
+2024/04/12 21:23:25 Ejecutando: EXIT
+2024/04/12 21:24:55 Soy un log
+2024/04/12 21:24:55 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:24:55 Escuchando en puerto: :8003
+2024/04/12 21:25:00 Me llego un proceso desde kernel
+2024/04/12 21:25:00 Pid: 0
+2024/04/12 21:25:00 Fetch
+2024/04/12 21:25:00 respuesta del servidor: 200 OK
+2024/04/12 21:25:02 Recibir instruccion
+2024/04/12 21:25:02 Me llego una instruccion desde memoria
+2024/04/12 21:25:02 Instruccion: SET AX 1
+2024/04/12 21:25:02 Instruccion:  SET AX 1
+
+2024/04/12 21:25:02 Ejecutando: SET AX 1
+
+2024/04/12 21:25:02 Registro AX: 0
+2024/04/12 21:25:02 Fetch
+2024/04/12 21:25:02 respuesta del servidor: 200 OK
+2024/04/12 21:25:04 Recibir instruccion
+2024/04/12 21:25:04 Me llego una instruccion desde memoria
+2024/04/12 21:25:04 Instruccion: EXIT
+2024/04/12 21:25:04 Instruccion:  EXIT
+2024/04/12 21:25:04 Ejecutando: EXIT
+2024/04/12 21:27:02 Soy un log
+2024/04/12 21:27:02 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:27:02 Escuchando en puerto: :8003
+2024/04/12 21:27:07 Me llego un proceso desde kernel
+2024/04/12 21:27:07 Pid: 0
+2024/04/12 21:27:07 Fetch
+2024/04/12 21:27:07 respuesta del servidor: 200 OK
+2024/04/12 21:27:09 Recibir instruccion
+2024/04/12 21:27:09 Me llego una instruccion desde memoria
+2024/04/12 21:27:09 Instruccion: SET AX 1
+2024/04/12 21:27:09 Instruccion:  SET AX 1
+
+2024/04/12 21:27:09 Ejecutando: SET AX 1
+
+2024/04/12 21:27:09 Registro AX: 1
+2024/04/12 21:27:09 Registro AX: 0
+2024/04/12 21:27:09 Fetch
+2024/04/12 21:27:09 respuesta del servidor: 200 OK
+2024/04/12 21:27:11 Recibir instruccion
+2024/04/12 21:27:11 Me llego una instruccion desde memoria
+2024/04/12 21:27:11 Instruccion: EXIT
+2024/04/12 21:27:11 Instruccion:  EXIT
+2024/04/12 21:27:11 Ejecutando: EXIT
+2024/04/12 21:32:16 Soy un log
+2024/04/12 21:32:16 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/12 21:32:16 Escuchando en puerto: :8003
+2024/04/12 21:32:19 Me llego un proceso desde kernel
+2024/04/12 21:32:19 Pid: 0
+2024/04/12 21:32:19 Fetch
+2024/04/12 21:32:19 respuesta del servidor: 200 OK
+2024/04/12 21:32:21 Recibir instruccion
+2024/04/12 21:32:21 Me llego una instruccion desde memoria
+2024/04/12 21:32:21 Instruccion: SET AX 1
+2024/04/12 21:32:21 Instruccion:  SET AX 1
+
+2024/04/12 21:32:21 Ejecutando: SET AX 1
+
+2024/04/12 21:32:21 Registro AX: 1
+2024/04/12 21:32:21 Registro AX: 1
+2024/04/12 21:32:21 Fetch
+2024/04/12 21:32:21 respuesta del servidor: 200 OK
+2024/04/12 21:32:23 Recibir instruccion
+2024/04/12 21:32:23 Me llego una instruccion desde memoria
+2024/04/12 21:32:23 Instruccion: EXIT
+2024/04/12 21:32:23 Instruccion:  EXIT
+2024/04/12 21:32:23 Ejecutando: EXIT

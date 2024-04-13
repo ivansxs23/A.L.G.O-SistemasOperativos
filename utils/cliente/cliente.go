@@ -79,8 +79,8 @@ func EnviarPaquete(ip string, puerto int, paquete Paquete) {
 	log.Printf("respuesta del servidor: %s", resp.Status)
 }
 
-func ConfigurarLogger(modulo string) {
-	modulo = modulo + "/" + modulo + ".log"
+func ConfigurarLogger(modulo string, pathModulo string) {
+	modulo = pathModulo + "/" + modulo + ".log"
 	logFile, err := os.OpenFile(modulo, os.O_CREATE|os.O_APPEND|os.O_RDWR, 0666)
 	if err != nil {
 		panic(err)

@@ -1,8 +1,10 @@
 package main
 
 import (
+	"fmt"
 	"log"
 	"net/http"
+	"os"
 	"strconv"
 
 	"github.com/sisoputnfrba/tp-golang/kernel/apis"
@@ -15,10 +17,23 @@ import (
 
 func main() {
 
-	cliente.ConfigurarLogger("kernel")
+	directorioActual, erro := os.Getwd()
+	if erro != nil {
+		fmt.Println("Error al obtener el directorio actual:", erro)
+		return
+	}
+
+	cliente.ConfigurarLogger("kernel", directorioActual)
 	log.Println("Soy un log")
 
-	config.Kernel = config.IniciarConfiguracion("./kernel/config.json") //path hardcodeado
+	// Concatenar la ruta del directorio actual con la ubicación del archivo de configuración
+
+	// Usar la ruta del archivo de configuración
+	fmt.Println("Ruta del archivo de configuración:", directorioActual)
+
+	path_json := directorioActual + "/config.json"
+
+	config.Kernel = config.IniciarConfiguracion(path_json) //path hardcodeado
 	// validar que la config este cargada correctamente
 
 	if config.Kernel == nil {

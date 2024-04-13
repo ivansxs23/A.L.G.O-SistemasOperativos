@@ -1,13 +1,18 @@
 package apis
 
 import (
+	"bytes"
 	"encoding/json"
+	"fmt"
+	"log"
 	"net/http"
 	"strconv"
 	"strings"
 
+	"github.com/sisoputnfrba/tp-golang/kernel/config"
 	"github.com/sisoputnfrba/tp-golang/kernel/globales"
 	"github.com/sisoputnfrba/tp-golang/kernel/planificador"
+	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 )
 
 type ProcessRequest struct {
@@ -49,6 +54,8 @@ func HandleIniciarProceso(w http.ResponseWriter, r *http.Request) {
 
 	go planificador.CrearProceso(globales.Pid) //Sumar el envio del path de instrucciones
 
+	go enviarPidyPath(req.Path, globales.Pid)
+
 	//cliente.EnviarMensaje(config.Kernel.Ip_memory, config.Kernel.Port_memory, req.Path)
 
 	// Devolver el contenido como respuesta
@@ -62,6 +69,23 @@ func HandleIniciarProceso(w http.ResponseWriter, r *http.Request) {
 
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(resp)
+}
+
+func enviarPidyPath(path string, pid int) {
+	path_pid := estructuras.Path_proceso{Pid: pid, Path_proceso: path}
+
+	body, err := json.Marshal(path_pid)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/crear_proceso", config.Kernel.Ip_memory, config.Kernel.Port_memory)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
+	}
+
+	log.Printf("respuesta del servidor: %s", resp.Status)
 }
 
 type ProcessInfo struct {

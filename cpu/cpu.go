@@ -1,8 +1,10 @@
 package main
 
 import (
+	"fmt"
 	"log"
 	"net/http"
+	"os"
 	"strconv"
 
 	"github.com/sisoputnfrba/tp-golang/cpu/config"
@@ -13,10 +15,18 @@ import (
 
 func main() {
 
-	cliente.ConfigurarLogger("cpu")
+	directorioActual, erro := os.Getwd()
+	if erro != nil {
+		fmt.Println("Error al obtener el directorio actual:", erro)
+		return
+	}
+
+	cliente.ConfigurarLogger("cpu", directorioActual)
 	log.Println("Soy un log")
 
-	config.Cpu = config.IniciarConfiguracion("./cpu/config.json") //path hardcodeado
+	path_json := directorioActual + "/config.json"
+
+	config.Cpu = config.IniciarConfiguracion(path_json) //path hardcodeado
 	// validar que la config este cargada correctamente
 
 	if config.Cpu == nil {
@@ -30,7 +40,9 @@ func main() {
 
 	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
+
 	mux.HandleFunc("/contexto", utils.Recibir_contexto)
+	mux.HandleFunc("/instruccion_proceso", utils.Recibir_instruccion)
 
 	puerto := strconv.Itoa(config.Cpu.Port)
 	puerto = ":" + puerto

@@ -1,23 +1,34 @@
 package main
 
 import (
+	"fmt"
 	"log"
 	"net/http"
+	"os"
 	"strconv"
 
 	"github.com/sisoputnfrba/tp-golang/memoria/config"
+	"github.com/sisoputnfrba/tp-golang/memoria/utils"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
 
-var messages = make(chan string)
-
 func main() {
 
-	cliente.ConfigurarLogger("memoria")
+	directorioActual, erro := os.Getwd()
+	if erro != nil {
+		fmt.Println("Error al obtener el directorio actual:", erro)
+		return
+	}
+
+	cliente.ConfigurarLogger("memoria", directorioActual)
 	log.Println("Soy un log")
 
-	config.Memoria = config.IniciarConfiguracion("/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/memoria/config.json")
+	path_json := directorioActual + "/config.json"
+
+	config.Memoria = config.IniciarConfiguracion(path_json) //path hardcodeado
+
+	log.Printf("Configuracion cargada: %+v\n", config.Memoria)
 	// validar que la config este cargada correctamente
 
 	if config.Memoria == nil {
@@ -25,18 +36,25 @@ func main() {
 		return
 	}
 
+	memoria := make([]byte, config.Memoria.Memory_size)
+
+	marcos_libres := make([]bool, config.Memoria.Memory_size/config.Memoria.Page_size)
+
+	//texto := "hola"
+	//cadena := []byte(texto)
+	//memoria = append(cadena, memoria...)
+
+	//fmt.Println(memoria)
+
+	go utils.InicializarMemoria(memoria, marcos_libres)
+
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 
-	// Función para manejar mensajes recibidos
-	go func() {
-
-		msg := <-messages
-		log.Println("Mensaje recibido: ", msg)
-
-	}()
+	mux.HandleFunc("/pedido_instruccion", utils.Buscar_instruccion)
+	mux.HandleFunc("/crear_proceso", utils.Crear_proceso)
 
 	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto
@@ -50,59 +68,3 @@ func main() {
 	//crear un channel para recibir mensajes de otros modulos
 
 }
-
-/*
-func ReadLineFromFile(filePath string, lineNumber int) (string, error) {
-	// Abrir el archivo
-	file, err := os.Open(filePath)
-	if err != nil {
-		return "", err
-	}
-	defer file.Close()
-
-	// Crear un lector bufio
-	reader := bufio.NewReader(file)
-
-	// Contador para seguir la línea
-	lineCount := 0
-
-	// Leer el archivo línea por línea
-	for {
-		// Leer una línea del archivo
-		line, err := reader.ReadString('\n')
-		if err != nil {
-			// Verificar si se llegó al final del archivo
-			if err.Error() == "EOF" {
-				break
-			} else {
-				return "", err
-			}
-		}
-
-		// Incrementar el contador de línea
-		lineCount++
-
-		// Si es la línea deseada, devolver su contenido
-		if lineCount == lineNumber {
-			return line, nil
-		}
-	}
-
-	// Si la línea deseada no se encontró, devolver un error
-	return "", fmt.Errorf("No se encontró la línea %d en el archivo", lineNumber)
-}
-
-
-EN EL MAIN
-
-	path := config.Memoria.PathIntruciones + req.Path
-	lineNumber := 4
-	content, err := ReadLineFromFile(path, lineNumber)
-	if err != nil {
-		fmt.Println("Error:", err)
-		return
-	}
-	fmt.Printf("Contenido de la línea %d: %s", lineNumber, content)
-
-
-*/
