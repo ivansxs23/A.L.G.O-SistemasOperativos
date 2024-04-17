@@ -1,0 +1,4 @@
+2024/04/17 18:57:50 Soy un log
+2024/04/17 18:57:50 Configuracion cargada: &{Port:8005 Type:STDOUT Unit_work_time:250 Ip_kernel:127.0.0.1 Port_kernel:8001 Ip_memory:127.0.0.1 Port_memory:8002 Dialfs_path:/home/utnso/dialfs Dialfs_block_size:64 Dialfs_block_count:1024}
+2024/04/17 18:58:08 Me llego un mensaje de un cliente
+2024/04/17 18:58:08 {Mensaje:Hola}

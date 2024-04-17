@@ -960,3 +960,10 @@
 2024/04/12 21:32:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
 2024/04/12 21:32:21 Instruccion:  EXIT
 2024/04/12 21:32:23 respuesta del servidor: 200 OK
+2024/04/17 19:23:23 Soy un log
+2024/04/17 19:23:23 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/04/17 19:23:53 Soy un log
+2024/04/17 19:23:53 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/04/17 19:23:53 Escuchando en puerto: :8002
+2024/04/17 19:23:57 Me llego un mensaje de un cliente
+2024/04/17 19:23:57 {Mensaje:Hola}

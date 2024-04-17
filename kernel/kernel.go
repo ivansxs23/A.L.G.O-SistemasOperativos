@@ -26,8 +26,6 @@ func main() {
 	cliente.ConfigurarLogger("kernel", directorioActual)
 	log.Println("Soy un log")
 
-	// Concatenar la ruta del directorio actual con la ubicación del archivo de configuración
-
 	// Usar la ruta del archivo de configuración
 	fmt.Println("Ruta del archivo de configuración:", directorioActual)
 
@@ -45,20 +43,17 @@ func main() {
 
 	go planificador.IniciarPlanificadorLargoPlazo(sem_multiprogramacion)
 
-	//planificador.CrearProceso(1)
-
 	mux := http.NewServeMux()
 
-	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 
 	//EndPoints Para el Checkpoint 1
 
-	mux.HandleFunc("/process", apis.HandleRequestIniciar_Listar) //Implementacion de iniciar proceso Probado o Implementacion de listar procesos Probado
+	mux.HandleFunc("/process", apis.HandleRequestIniciar_Listar) //Implementacion de iniciar proceso Probado o listar procesos Probado
 
-	mux.HandleFunc("/process/", apis.HandleRequestTerminar_VerEstado) //Implementacion de terminar proceso Probado o Implementacion de ver estado de proceso Probado
+	mux.HandleFunc("/process/", apis.HandleRequestTerminar_VerEstado) //Implementacion de terminar proceso Probado o ver estado de proceso Probado
 
-	mux.HandleFunc("/plani", apis.HandleIniciar_Pausar_Planificacion) //Implementacion de reanudar planificacion Probado o Implementacion de pausar planificacion Probado
+	mux.HandleFunc("/plani", apis.HandleIniciar_Pausar_Planificacion) //Implementacion de reanudar planificacion Probado o pausar planificacion Probado
 
 	puerto := strconv.Itoa(config.Kernel.Port)
 	puerto = ":" + puerto

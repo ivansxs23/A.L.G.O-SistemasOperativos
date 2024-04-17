@@ -1187,3 +1187,58 @@ created by net/http.(*Server).Serve
 2024/04/12 21:32:19 respuesta del servidor: 200 OK
 2024/04/12 21:32:19 respuesta del servidor: 200 OK
 2024/04/12 21:32:24 Pase por aca
+2024/04/17 19:06:52 Soy un log
+2024/04/17 19:06:52 Escuchando en puerto: :8001
+2024/04/17 19:07:00 http: panic serving [::1]:62570: sync: negative WaitGroup counter
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x128aaa0, 0x135a640})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+sync.(*WaitGroup).Add(0xc00007fb70?, 0x122a765?)
+	/usr/local/go/src/sync/waitgroup.go:62 +0xe5
+sync.(*WaitGroup).Done(...)
+	/usr/local/go/src/sync/waitgroup.go:87
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciarPlanificacion({0x135d100, 0xc000136000}, 0x200?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:225 +0x77
+github.com/sisoputnfrba/tp-golang/kernel/apis.HandleIniciar_Pausar_Planificacion({0x135d100?, 0xc000136000?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:209 +0x3d
+net/http.HandlerFunc.ServeHTTP(0x2109248?, {0x135d100?, 0xc000136000?}, 0x100cd88?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135d100, 0xc000136000}, 0xc000134100)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0xc000068ff0?}, {0x135d100, 0xc000136000}, 0xc000134100)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc000128240, {0x135d2c8, 0xc000068e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/04/17 19:07:15 Soy un log
+2024/04/17 19:07:15 Escuchando en puerto: :8001
+2024/04/17 19:08:14 Soy un log
+2024/04/17 19:08:14 Escuchando en puerto: :8001
+2024/04/17 19:09:18 Soy un log
+2024/04/17 19:09:18 Escuchando en puerto: :8001
+2024/04/17 19:10:09 Se crea el Pid 0 en NEW
+2024/04/17 19:10:09 Proceso en Ready:  0
+2024/04/17 19:10:09 Proceso en ejecucion:  0
+2024/04/17 19:10:09 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/04/17 19:10:09 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/04/17 19:11:58 Soy un log
+2024/04/17 19:11:58 Escuchando en puerto: :8001
+2024/04/17 19:12:51 Soy un log
+2024/04/17 19:12:51 Escuchando en puerto: :8001
+2024/04/17 19:12:53 Se crea el Pid 0 en NEW
+2024/04/17 19:12:53 Proceso en Ready:  0
+2024/04/17 19:12:53 Proceso en ejecucion:  0
+2024/04/17 19:12:53 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/04/17 19:15:24 Soy un log
+2024/04/17 19:15:24 Escuchando en puerto: :8001
+2024/04/17 19:16:29 Soy un log
+2024/04/17 19:16:29 Escuchando en puerto: :8001
+2024/04/17 19:26:39 Soy un log
+2024/04/17 19:26:39 Escuchando en puerto: :8001
+2024/04/17 19:26:53 Soy un log
+2024/04/17 19:26:53 Escuchando en puerto: :8001
+2024/04/17 19:27:10 Soy un log
+2024/04/17 19:27:10 Escuchando en puerto: :8001

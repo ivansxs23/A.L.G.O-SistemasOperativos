@@ -34,11 +34,8 @@ func main() {
 		return
 	}
 
-	log.Printf("Configuracion cargada: %+v\n", config.Cpu)
-
 	mux := http.NewServeMux()
 
-	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 
 	mux.HandleFunc("/contexto", utils.Recibir_contexto)
@@ -50,7 +47,7 @@ func main() {
 	log.Print("Escuchando en puerto: ", puerto)
 
 	//panic("no implementado!")
-	err := http.ListenAndServe(puerto, mux) // Puerto de CPU Hardcodeado
+	err := http.ListenAndServe(puerto, mux)
 	if err != nil {
 		panic(err)
 	}

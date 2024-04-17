@@ -1136,3 +1136,18 @@
 2024/04/12 21:32:23 Instruccion: EXIT
 2024/04/12 21:32:23 Instruccion:  EXIT
 2024/04/12 21:32:23 Ejecutando: EXIT
+2024/04/17 18:42:37 Soy un log
+2024/04/17 18:42:37 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/17 18:42:37 Escuchando en puerto: :8003
+2024/04/17 18:43:39 Error al decodificar mensaje: EOF
+2024/04/17 18:44:58 Me llego un mensaje de un cliente
+2024/04/17 18:44:58 {Mensaje:Hola}
+2024/04/17 19:18:41 Soy un log
+2024/04/17 19:18:41 Configuracion cargada: &{Port:8003 Ip_memory:127.0.0.1 Port_memory:8002 Number_felling_tlb:32 Algorithm_tlb:FIFO}
+2024/04/17 19:18:41 Escuchando en puerto: :8003
+2024/04/17 19:18:58 Me llego un mensaje de un cliente
+2024/04/17 19:18:58 {Mensaje:Hola}
+2024/04/17 19:19:58 Soy un log
+2024/04/17 19:19:58 Escuchando en puerto: :8003
+2024/04/17 19:20:01 Me llego un mensaje de un cliente
+2024/04/17 19:20:01 {Mensaje:Hola}

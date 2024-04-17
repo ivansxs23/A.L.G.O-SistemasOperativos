@@ -56,8 +56,6 @@ func HandleIniciarProceso(w http.ResponseWriter, r *http.Request) {
 
 	go enviarPidyPath(req.Path, globales.Pid)
 
-	//cliente.EnviarMensaje(config.Kernel.Ip_memory, config.Kernel.Port_memory, req.Path)
-
 	// Devolver el contenido como respuesta
 	resp := ProcessResponse{
 		Pid: globales.Pid, //Devolver el Pid del proceso iniciado
@@ -160,22 +158,13 @@ func HandleTerminarProceso(w http.ResponseWriter, r *http.Request) {
 		matarProceso(pidTerminar)
 
 		// Obtener el proceso con el PID especificado
-		process, err := os.FindProcess(pidTerminar) //funcion que busque el proceso por pid
-		if err != nil {
-			http.Error(w, "No se pudo encontrar el proceso", http.StatusNotFound)
-			return
-		}
 
 		// Terminar el proceso
-		err = process.Kill() //Tiene que ir una funcion que finaliza un proceso
-		if err != nil {
-			http.Error(w, "No se pudo finalizar el proceso", http.StatusInternalServerError)
-			return
-		}
 	*/
 
 	// Responder con éxito
 	w.WriteHeader(http.StatusOK)
+	w.Write([]byte("Proceso terminado"))
 }
 
 type ProcessStateResponse struct {
@@ -183,7 +172,7 @@ type ProcessStateResponse struct {
 }
 
 func GetProcessState(pid int) (string, error) {
-	return "Running", nil //Provicional
+	return "Running", nil //De prueba
 }
 
 func HandleVerEstadoProceso(w http.ResponseWriter, r *http.Request) {
@@ -234,16 +223,10 @@ func HandleIniciarPlanificacion(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Aquí puedes agregar la lógica para retomar la planificación de corto y largo plazo,
-	// en caso de que se encuentre pausada. Si la planificación no está pausada, puedes
-	// simplemente ignorar este mensaje.
-
-	globales.Semaforo.Done()
-
-	// Por simplicidad, aquí no se realiza ninguna acción específica, ya que no se proporciona un cuerpo
-	// en la solicitud y la respuesta es vacía.
+	//globales.Semaforo.Done()
 
 	w.WriteHeader(http.StatusOK)
+	w.Write([]byte("Planificación iniciada"))
 }
 
 func HandlePausarPlanificacion(w http.ResponseWriter, r *http.Request) {
@@ -252,11 +235,8 @@ func HandlePausarPlanificacion(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Aquí puedes agregar la lógica para pausar la planificación de corto y largo plazo.
-	// Esta lógica dependerá de cómo esté implementado tu sistema operativo o planificador de procesos.
-
-	// Por simplicidad, aquí no se realiza ninguna acción específica, ya que no se proporciona un cuerpo
-	// en la solicitud y la respuesta es vacía.
+	//globales.Semaforo.Add(1)
 
 	w.WriteHeader(http.StatusOK)
+	w.Write([]byte("Planificación pausada"))
 }

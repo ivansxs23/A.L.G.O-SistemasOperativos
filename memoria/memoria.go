@@ -26,7 +26,7 @@ func main() {
 
 	path_json := directorioActual + "/config.json"
 
-	config.Memoria = config.IniciarConfiguracion(path_json) //path hardcodeado
+	config.Memoria = config.IniciarConfiguracion(path_json)
 
 	log.Printf("Configuracion cargada: %+v\n", config.Memoria)
 	// validar que la config este cargada correctamente
@@ -50,7 +50,6 @@ func main() {
 
 	mux := http.NewServeMux()
 
-	mux.HandleFunc("/paquetes", servidor.RecibirPaquetes)
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 
 	mux.HandleFunc("/pedido_instruccion", utils.Buscar_instruccion)
@@ -59,12 +58,12 @@ func main() {
 	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto
 
+	log.Print("Escuchando en puerto: ", puerto)
+
 	//panic("no implementado!")
 	err := http.ListenAndServe(puerto, mux)
 	if err != nil {
 		panic(err)
 	}
-
-	//crear un channel para recibir mensajes de otros modulos
 
 }

@@ -47,5 +47,5 @@ func RecibirMensaje(w http.ResponseWriter, r *http.Request) {
 	log.Printf("%+v\n", mensaje)
 
 	w.WriteHeader(http.StatusOK)
-	w.Write([]byte("ok"))
+	w.Write([]byte("Mensaje Recibido"))
 }
