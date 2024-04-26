@@ -90,31 +90,55 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 			primerRegistro := palabras[1]
 			segundoRegistro := strings.TrimRight(palabras[2], "\n")
 
-			valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
-			if err != nil {
-				log.Println("Error al obtener valor de registro")
-				return
+			prefijo := primerRegistro[:1]
+
+			if prefijo == "E" {
+				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
+				if err != nil {
+					log.Println("Error al obtener valor de registro")
+					return
+				}
+				Sumar_valor_registro32(pcb, primerRegistro, valor1)
+
+				log.Print("Registro EAX: " + strconv.Itoa(int(pcb.EAX)))
+
+			} else {
+				valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
+				if err != nil {
+					log.Println("Error al obtener valor de registro")
+					return
+				}
+				Sumar_valor_registro8(pcb, primerRegistro, valor1)
+
+				log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
 			}
-			Sumar_valor_registro8(pcb, primerRegistro, valor1)
-
-			log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
-
-			//falta el de 32
 
 		case "SUB":
 			primerRegistro := palabras[1]
 			segundoRegistro := strings.TrimRight(palabras[2], "\n")
 
-			valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
-			if err != nil {
-				log.Println("Error al obtener valor de registro")
-				return
+			prefijo := primerRegistro[:1]
+
+			if prefijo == "E" {
+				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
+				if err != nil {
+					log.Println("Error al obtener valor de registro")
+					return
+				}
+				Restar_valor_registro32(pcb, primerRegistro, valor1)
+
+				log.Print("Registro EAX: " + strconv.Itoa(int(pcb.EAX)))
+
+			} else {
+				valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
+				if err != nil {
+					log.Println("Error al obtener valor de registro")
+					return
+				}
+				Restar_valor_registro8(pcb, primerRegistro, valor1)
+
+				log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
 			}
-			Restar_valor_registro8(pcb, primerRegistro, valor1)
-
-			log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
-
-			//falta el de 32
 
 		case "JNZ":
 			registro := palabras[1]
@@ -241,6 +265,22 @@ func Obtener_setear_valor_registro8(pcb *estructuras.Pcb_contexto, registro stri
 	}
 }
 
+func Obtener_setear_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, valor uint32) {
+	// Determinar qué registro se está solicitando y devolver su valor
+	switch registro {
+	case "EAX":
+		pcb.EAX = valor
+	case "EBX":
+		pcb.EBX = valor
+	case "ECX":
+		pcb.ECX = valor
+	case "EDX":
+		pcb.EDX = valor
+	default:
+		fmt.Errorf("Registro no válido: %s", registro)
+	}
+}
+
 func Sumar_valor_registro8(pcb *estructuras.Pcb_contexto, registro string, valor uint8) {
 	// Determinar qué registro se está solicitando y devolver su valor
 	switch registro {
@@ -252,6 +292,22 @@ func Sumar_valor_registro8(pcb *estructuras.Pcb_contexto, registro string, valor
 		pcb.CX += valor
 	case "DX":
 		pcb.DX += valor
+	default:
+		fmt.Errorf("Registro no válido: %s", registro)
+	}
+}
+
+func Sumar_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, valor uint32) {
+	// Determinar qué registro se está solicitando y devolver su valor
+	switch registro {
+	case "EAX":
+		pcb.EAX += valor
+	case "EBX":
+		pcb.EBX += valor
+	case "ECX":
+		pcb.ECX += valor
+	case "EDX":
+		pcb.EDX += valor
 	default:
 		fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -273,17 +329,17 @@ func Restar_valor_registro8(pcb *estructuras.Pcb_contexto, registro string, valo
 	}
 }
 
-func Obtener_setear_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, valor uint32) {
+func Restar_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, valor uint32) {
 	// Determinar qué registro se está solicitando y devolver su valor
 	switch registro {
 	case "EAX":
-		pcb.EAX = valor
+		pcb.EAX -= valor
 	case "EBX":
-		pcb.EBX = valor
+		pcb.EBX -= valor
 	case "ECX":
-		pcb.ECX = valor
+		pcb.ECX -= valor
 	case "EDX":
-		pcb.EDX = valor
+		pcb.EDX -= valor
 	default:
 		fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -305,8 +361,24 @@ func Obtener_valor_registro8(pcb *estructuras.Pcb_contexto, registro string) (ui
 	}
 }
 
+func Obtener_valor_registro32(pcb *estructuras.Pcb_contexto, registro string) (uint32, error) {
+	// Determinar qué registro se está solicitando y devolver su valor
+	switch registro {
+	case "EAX":
+		return pcb.EAX, nil
+	case "EBX":
+		return pcb.EBX, nil
+	case "ECX":
+		return pcb.ECX, nil
+	case "EDX":
+		return pcb.EDX, nil
+	default:
+		return 0, fmt.Errorf("Registro no válido: %s", registro)
+	}
+}
+
 func Verificar_registro_distinto_cero(pcb *estructuras.Pcb_contexto, registro string) (bool, error) {
-	// Pendiente agregar registros extendidos
+
 	switch registro {
 	case "AX":
 		return pcb.AX != 0, nil
@@ -316,6 +388,14 @@ func Verificar_registro_distinto_cero(pcb *estructuras.Pcb_contexto, registro st
 		return pcb.CX != 0, nil
 	case "DX":
 		return pcb.DX != 0, nil
+	case "EAX":
+		return pcb.EAX != 0, nil
+	case "EBX":
+		return pcb.EBX != 0, nil
+	case "ECX":
+		return pcb.ECX != 0, nil
+	case "EDX":
+		return pcb.EDX != 0, nil
 	default:
 		return false, fmt.Errorf("Registro no válido: %s", registro)
 	}
