@@ -65,10 +65,15 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 		//recibir_contexto()
 
 	case "RR":
-		// Round Robin
-		//esperar cieto quantum = 2s
+		quantum := config.Kernel.Quantum // Obtengo el quantum del archivo de configuración
 
-		//esperar 2 segundos
+		// Esperar hasta que el quantum termine
+		time.Sleep(time.Duration(quantum) * time.Second)
+
+		// Cambiar el estado del proceso a READY y colocarlo al final de la lista
+		CambiarEstadoPcb(pcb, "READY")
+		globales.ListaReady = append(globales.ListaReady, pcb)
+		log.Println("Proceso enviado nuevamente a READY: ", pcb.Pid)
 
 		//recibo_contexto()
 
