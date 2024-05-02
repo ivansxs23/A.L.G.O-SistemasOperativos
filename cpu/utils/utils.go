@@ -11,12 +11,35 @@ import (
 
 	"github.com/sisoputnfrba/tp-golang/cpu/config"
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
+	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
 
-var instruccion = make(chan string, 1)
+var interruptor_quantum = 0
+
+func Interrupir_Proceso(w http.ResponseWriter, r *http.Request) {
+	decoder := json.NewDecoder(r.Body)
+	var motivo servidor.Mensaje
+
+	err := decoder.Decode(&motivo)
+	if err != nil {
+		w.WriteHeader(http.StatusBadRequest)
+		w.Write([]byte("Error al decodificar motivo"))
+		return
+	}
+	log.Println("Me llego una interrupcion desde kernel")
+
+	log.Println("Motivo: ", motivo.Mensaje)
+
+	interruptor_quantum = 1
+
+	w.WriteHeader(http.StatusOK)
+	w.Write([]byte("ok"))
+
+}
 
 // Recibe el pcb del kernel
 func Recibir_contexto(w http.ResponseWriter, r *http.Request) {
+	interruptor_quantum = 0
 	decoder := json.NewDecoder(r.Body)
 	var contexto *estructuras.Pcb_contexto
 	err := decoder.Decode(&contexto)
@@ -25,31 +48,87 @@ func Recibir_contexto(w http.ResponseWriter, r *http.Request) {
 		w.Write([]byte("Error al decodificar pcb"))
 		return
 	}
-
-	go Ejecutar_proceso(contexto)
-
 	log.Println("Me llego un proceso desde kernel")
 
-	log.Print("Pid: ", contexto.Pid)
+	log.Print("Motivo: ", contexto.Motivo)
+
+	pcb, err := Ejecutar_proceso(contexto)
+	if err != nil {
+		log.Println("Error al ejecutar proceso")
+		return
+	}
+
+	log.Println("PCB: ", pcb.Program_counter)
+
+	respuesta, err := json.Marshal(pcb)
+	if err != nil {
+		log.Println("Error al codificar respuesta")
+		return
+	}
 
 	w.WriteHeader(http.StatusOK)
-	w.Write([]byte("ok"))
+	w.Write(respuesta)
 
 }
 
-func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
+func Pedir_instruccion_memoria(pid_proceso int, pc_proceso int) (string, error) {
+
+	pedido := estructuras.Pedir_instruccion_memoria{
+		Pid:             pid_proceso,
+		Program_counter: pc_proceso,
+	}
+
+	body, err := json.Marshal(pedido)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/pedido_instruccion", config.Cpu.Ip_memory, config.Cpu.Port_memory)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Cpu.Ip_memory, config.Cpu.Port_memory)
+	}
+
+	var instruccionEjecutar estructuras.Instruccion_memoria
+
+	json.NewDecoder(resp.Body).Decode(&instruccionEjecutar)
+
+	log.Println("Instruccion jojo:", instruccionEjecutar.Instruccion)
+
+	return instruccionEjecutar.Instruccion, nil
+
+}
+
+func Fetch(pcb *estructuras.Pcb_contexto) (string, error) {
+	log.Println("Fetch")
+
+	pid_proceso := pcb.Pid
+	pc_proceso := pcb.Program_counter
+
+	fetch, err := Pedir_instruccion_memoria(pid_proceso, pc_proceso)
+	if err != nil {
+		log.Println("Error al pedir instruccion a memoria")
+		return "", err
+	}
+
+	return fetch, nil
+
+}
+
+func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto, error) {
 	for {
 
-		/*
-			instruccion, err := Fetch(pcb)
+		if interruptor_quantum != 0 {
+			pcb.Motivo = "FIN_QUANTUM"
+			return pcb, nil
+		}
 
-			if err != nil {
-				log.Println("Error al obtener instruccion")
-				return
-			}
-		*/
+		instruccion, err := Fetch(pcb)
 
-		instruccion := <-instruccion
+		if err != nil {
+			log.Println("Error al obtener instruccion")
+			return nil, err
+		}
 
 		log.Println("Ejecutando:", instruccion)
 
@@ -70,7 +149,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 			valorInt, err := strconv.Atoi(valor)
 			if err != nil {
 				fmt.Println("Error al convertir el string a entero:", err)
-				return
+				return nil, err
 			}
 
 			prefijo := registro[:1]
@@ -96,7 +175,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
-					return
+					return nil, err
 				}
 				Sumar_valor_registro32(pcb, primerRegistro, valor1)
 
@@ -106,7 +185,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 				valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
-					return
+					return nil, err
 				}
 				Sumar_valor_registro8(pcb, primerRegistro, valor1)
 
@@ -123,7 +202,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
-					return
+					return nil, err
 				}
 				Restar_valor_registro32(pcb, primerRegistro, valor1)
 
@@ -133,7 +212,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 				valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
-					return
+					return nil, err
 				}
 				Restar_valor_registro8(pcb, primerRegistro, valor1)
 
@@ -147,13 +226,13 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 			pcInstruccion, err := strconv.Atoi(pcIntruccion)
 			if err != nil {
 				fmt.Println("Error al convertir el string a entero:", err)
-				return
+				return nil, err
 			}
 
 			verificador, err := Verificar_registro_distinto_cero(pcb, registro)
 			if err != nil {
 				log.Println("Error al verificar registro")
-				return
+				return nil, err
 			}
 
 			if verificador {
@@ -181,70 +260,8 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) {
 		pcb.Program_counter++
 
 	}
-
-}
-
-func Fetch(pcb *estructuras.Pcb_contexto) (string, error) {
-	log.Println("Fetch")
-
-	pid_proceso := pcb.Pid
-	pc_proceso := pcb.Program_counter
-
-	go Pedir_instruccion_memoria(pid_proceso, pc_proceso)
-
-	fetch := <-instruccion
-
-	return fetch, nil
-
-}
-
-func Pedir_instruccion_memoria(pid_proceso int, pc_proceso int) {
-
-	pedido := estructuras.Pedir_instruccion_memoria{
-		Pid:             pid_proceso,
-		Program_counter: pc_proceso,
-	}
-
-	body, err := json.Marshal(pedido)
-	if err != nil {
-		log.Printf("error codificando mensaje: %s", err.Error())
-	}
-
-	url := fmt.Sprintf("http://%s:%d/pedido_instruccion", config.Cpu.Ip_memory, config.Cpu.Port_memory)
-	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
-	if err != nil {
-		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Cpu.Ip_memory, config.Cpu.Port_memory)
-	}
-
-	log.Printf("respuesta del servidor: %s", resp.Status)
-
-}
-
-func Recibir_instruccion(w http.ResponseWriter, r *http.Request) {
-
-	log.Println("Recibir instruccion")
-
-	decoder := json.NewDecoder(r.Body)
-	var inst estructuras.Instruccion_memoria
-	err := decoder.Decode(&inst)
-	if err != nil {
-		w.WriteHeader(http.StatusBadRequest)
-		w.Write([]byte("Error al decodificar instruccion"))
-		return
-	}
-
-	log.Println("Me llego una instruccion desde memoria")
-
-	log.Print("Instruccion: ", inst.Instruccion)
-
-	palabra := inst.Instruccion
-
-	instruccion <- palabra
-
-	log.Println("Instruccion: ", palabra)
-
-	w.WriteHeader(http.StatusOK)
-	w.Write([]byte("ok"))
+	pcb.Motivo = "EXIT"
+	return pcb, nil
 
 }
 

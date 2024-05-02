@@ -2,7 +2,6 @@ package utils
 
 import (
 	"bufio"
-	"bytes"
 	"encoding/json"
 	"fmt"
 	"log"
@@ -71,14 +70,32 @@ func Buscar_instruccion(w http.ResponseWriter, r *http.Request) {
 	log.Print("Pid: ", instruccion.Pid)
 	log.Print("PC: ", instruccion.Program_counter)
 
-	go Buscar_en_path(instruccion)
+	instruccionPath, err := Buscar_en_path(instruccion)
+
+	if err != nil {
+		w.WriteHeader(http.StatusBadRequest)
+		w.Write([]byte("Error al buscar instruccion"))
+		return
+	}
+
+	resp := estructuras.Instruccion_memoria{
+		Instruccion: instruccionPath,
+	}
+
+	respuesta, err := json.Marshal(resp)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	time.Sleep(time.Duration(config.Memoria.Delay_response) * time.Millisecond)
+	//time.Sleep(5 * time.Second)
 
 	w.WriteHeader(http.StatusOK)
-	w.Write([]byte("ok"))
+	w.Write(respuesta)
 
 }
 
-func Buscar_en_path(instruccion estructuras.Pedir_instruccion_memoria) {
+func Buscar_en_path(instruccion estructuras.Pedir_instruccion_memoria) (string, error) {
 
 	algo := config.Memoria.Instruction_path
 
@@ -92,35 +109,15 @@ func Buscar_en_path(instruccion estructuras.Pedir_instruccion_memoria) {
 
 	if err != nil {
 		log.Println("Error al obtener instruccion") //<------------------------------------ AQUI
-		return
+		return "", err
 	}
 
 	log.Println("Instruccion: ", objetivo)
 
-	time.Sleep(2 * time.Second)
+	return objetivo, nil
 
-	retornar_instruccion(objetivo)
+	//retornar_instruccion(objetivo)
 
-}
-
-func retornar_instruccion(instruccion string) {
-	pedido := estructuras.Instruccion_memoria{
-		Instruccion: instruccion,
-	}
-
-	body, err := json.Marshal(pedido)
-	if err != nil {
-		log.Printf("error codificando mensaje: %s", err.Error())
-	}
-
-	url := fmt.Sprintf("http://%s:%d/instruccion_proceso", "127.0.0.1", 8003) //HARCODEADO
-
-	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
-	if err != nil {
-		log.Printf("error enviando mensaje a ip:%s puerto:%d", "127.0.0.1", 8003) // HARCODEADO
-	}
-
-	log.Printf("respuesta del servidor: %s", resp.Status)
 }
 
 func ReadLineFromFile(filePath string, lineNumber int) (string, error) {

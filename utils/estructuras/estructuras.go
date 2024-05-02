@@ -30,7 +30,7 @@ type Pcb_contexto struct {
 	EDX             uint32 `json:"EDX"`
 	SI              uint32 `json:"SI"`
 	DI              uint32 `json:"DI"`
-	Estado          string `json:"Estado"`
+	Motivo          string `json:"Motivo"`
 }
 
 type Pedir_instruccion_memoria struct {

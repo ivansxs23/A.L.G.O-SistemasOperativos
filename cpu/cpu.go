@@ -37,9 +37,8 @@ func main() {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
-
+	mux.HandleFunc("/interrumpir_proceso", utils.Interrupir_Proceso)
 	mux.HandleFunc("/contexto", utils.Recibir_contexto)
-	mux.HandleFunc("/instruccion_proceso", utils.Recibir_instruccion)
 
 	puerto := strconv.Itoa(config.Cpu.Port)
 	puerto = ":" + puerto

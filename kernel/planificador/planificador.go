@@ -11,12 +11,16 @@ import (
 	"github.com/sisoputnfrba/tp-golang/kernel/config"
 	"github.com/sisoputnfrba/tp-golang/kernel/globales"
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
+	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
+
+var Contexto = make(chan *estructuras.Pcb_contexto, 1)
 
 func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 	for {
 
 		<-globales.HayPCBsEnNew
+		globales.Semaforo.Wait()
 
 		pcb := globales.ListaNew[0]
 
@@ -40,76 +44,121 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
-	globales.CanalExecute <- 1
+	for {
 
-	var pcb *estructuras.Pcb
+		globales.CanalExecute <- 1
 
-	//Se fija cual proceso mandar a execute
-	if config.Kernel.Planning_algorithm == "VRR" {
-		// Virtual Round Robin
-		//logica de VRR
-		//Hacer una lista de ready aux
-	} else { //FIFO o RR
-		pcb = globales.ListaReady[0]
-		globales.ListaReady = globales.ListaReady[1:]
-		CambiarEstadoPcb(pcb, "EXECUTE")
-		log.Println("Proceso en ejecucion: ", pcb.Pid)
+		var pcb *estructuras.Pcb
 
+		//Se fija cual proceso mandar a execute
+		if config.Kernel.Planning_algorithm == "VRR" {
+			// Virtual Round Robin
+			//logica de VRR
+			//Hacer una lista de ready aux
+		} else { //FIFO o RR
+			pcb = globales.ListaReady[0]
+			globales.ListaReady = globales.ListaReady[1:]
+			CambiarEstadoPcb(pcb, "EXECUTE")
+			log.Println("Proceso en ejecucion: ", pcb.Pid)
+
+		}
+
+		go enviar_pcb_a_cpu(pcb)
+
+		switch config.Kernel.Planning_algorithm {
+		case "FIFO":
+			// FIFO
+
+		case "RR":
+			quantum := config.Kernel.Quantum // Obtengo el quantum del archivo de configuración
+			// Esperar hasta que el quantum termine
+			time.Sleep(time.Duration(quantum) * time.Millisecond)
+			InterrumpirProceso("QUANTUM")
+
+		case "VRR":
+			// Virtual Round Robin
+			//Hacer una lista de ready aux
+
+			//esperar 2 segundos
+
+			//pero se ejecuto 1
+
+			// if q - q* = 0
+			//else pcb->aux
+
+			//recibo_contexto()
+
+		default:
+		}
+
+		pcbContexto := <-Contexto
+
+		Actualizar_pcb(pcb, pcbContexto)
+
+		switch pcbContexto.Motivo {
+		case "EXIT":
+			//finalizar Proceso
+			//finalizar_proceso()
+			//cambio de estado
+			CambiarEstadoPcb(pcb, "EXIT")
+			CambioEstadoProceso(pcb.Pid, "EXIT")
+			log.Println("Proceso finalizado: ", pcb.Pid)
+			<-globales.CanalExecute
+			//salir del for
+			return
+		case "FIN_QUANTUM":
+			//cambio de estado
+			CambiarEstadoPcb(pcb, "READY")
+			CambioEstadoProceso(pcb.Pid, "READY")
+			//agregar a ready
+			globales.ListaReady = append(globales.ListaReady, pcb)
+			log.Println("Proceso en Ready: ", pcb.Pid)
+		case "IO_GENERICO":
+
+		default:
+			log.Println("Error en el motivo")
+		}
+
+		<-globales.CanalExecute
+	}
+}
+
+func InterrumpirProceso(motivo string) {
+	contexto := servidor.Mensaje{Mensaje: motivo}
+
+	body, err := json.Marshal(contexto)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
 	}
 
-	enviar_pcb_a_cpu(pcb)
-
-	switch config.Kernel.Planning_algorithm {
-	case "FIFO":
-		// FIFO
-		//recibir_contexto()
-
-	case "RR":
-		quantum := config.Kernel.Quantum // Obtengo el quantum del archivo de configuración
-
-		// Esperar hasta que el quantum termine
-		time.Sleep(time.Duration(quantum) * time.Second)
-
-		// Cambiar el estado del proceso a READY y colocarlo al final de la lista
-		CambiarEstadoPcb(pcb, "READY")
-		globales.ListaReady = append(globales.ListaReady, pcb)
-		log.Println("Proceso enviado nuevamente a READY: ", pcb.Pid)
-
-		//recibo_contexto()
-
-	case "VRR":
-		// Virtual Round Robin
-		//Hacer una lista de ready aux
-
-		//esperar 2 segundos
-
-		//pero se ejecuto 1
-
-		// if q - q* = 0
-		//else pcb->aux
-
-		//recibo_contexto()
-
-	default:
+	url := fmt.Sprintf("http://%s:%d/interrumpir_proceso", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
 	}
 
-	time.Sleep(5 * time.Second)
+	log.Printf("respuesta del servidor: %s", resp.Status)
 
-	log.Print("Pase por aca")
+}
 
-	time.Sleep(5 * time.Second)
-
-	<-globales.CanalExecute
-
-	// finalizar_proceso() <-chanMultiprogramacio
-
-	//lista_Io_generica = [["teclado"],["valor"],["nombre"],["valor"]]
+func Actualizar_pcb(pcb *estructuras.Pcb, pcbContexto *estructuras.Pcb_contexto) {
+	pcb.AX = pcbContexto.AX
+	pcb.BX = pcbContexto.BX
+	pcb.CX = pcbContexto.CX
+	pcb.DX = pcbContexto.DX
+	pcb.EAX = pcbContexto.EAX
+	pcb.EBX = pcbContexto.EBX
+	pcb.ECX = pcbContexto.ECX
+	pcb.EDX = pcbContexto.EDX
+	pcb.SI = pcbContexto.SI
+	pcb.DI = pcbContexto.DI
+	pcb.Program_counter = pcbContexto.Program_counter
 }
 
 func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
-	contexto := estructuras.Pcb{Pid: pcb.Pid, Program_counter: pcb.Program_counter,
-		Quantum: pcb.Quantum, AX: pcb.AX, BX: pcb.BX, CX: pcb.CX, DX: pcb.DX,
-		EAX: pcb.EAX, EBX: pcb.EBX, ECX: pcb.ECX, EDX: pcb.EDX, SI: pcb.SI, DI: pcb.DI, Estado: pcb.Estado}
+	contexto := estructuras.Pcb_contexto{Pid: pcb.Pid, Program_counter: pcb.Program_counter,
+		AX: pcb.AX, BX: pcb.BX, CX: pcb.CX, DX: pcb.DX,
+		EAX: pcb.EAX, EBX: pcb.EBX, ECX: pcb.ECX, EDX: pcb.EDX, SI: pcb.SI, DI: pcb.DI, Motivo: ""}
 
 	body, err := json.Marshal(contexto)
 	if err != nil {
@@ -122,7 +171,15 @@ func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
 		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Kernel.Ip_cpu, config.Kernel.Port_cpu)
 	}
 
+	var pcbNuevo *estructuras.Pcb_contexto
+
+	json.NewDecoder(resp.Body).Decode(&pcbNuevo)
+
 	log.Printf("respuesta del servidor: %s", resp.Status)
+	log.Printf("respuesta del servidor MOtivo : %s", pcbNuevo.Motivo)
+
+	Contexto <- pcbNuevo
+
 }
 
 func CambiarEstadoPcb(pcb *estructuras.Pcb, estado string) {

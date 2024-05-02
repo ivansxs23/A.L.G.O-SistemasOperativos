@@ -223,7 +223,7 @@ func HandleIniciarPlanificacion(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	//globales.Semaforo.Done()
+	globales.Semaforo.Done()
 
 	w.WriteHeader(http.StatusOK)
 	w.Write([]byte("Planificación iniciada"))
@@ -235,7 +235,7 @@ func HandlePausarPlanificacion(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	//globales.Semaforo.Add(1)
+	globales.Semaforo.Add(1)
 
 	w.WriteHeader(http.StatusOK)
 	w.Write([]byte("Planificación pausada"))
