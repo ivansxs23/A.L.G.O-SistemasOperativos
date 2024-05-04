@@ -4531,3 +4531,2083 @@
 2024/05/03 22:46:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
 2024/05/03 22:46:57 Instruccion:  IO_GEN_SLEEP Teclado 12
 
+2024/05/04 00:56:24 Soy un log
+2024/05/04 00:56:24 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 00:56:24 Escuchando en puerto: :8002
+2024/05/04 00:57:17 Me llego un proceso desde kernel
+2024/05/04 00:57:17 Pid: 0
+2024/05/04 00:57:17 Path: PLANI_1
+2024/05/04 00:57:21 Me llego un proceso desde kernel
+2024/05/04 00:57:21 Pid: 1
+2024/05/04 00:57:21 Path: PLANI_2
+2024/05/04 00:57:24 Me llego un proceso desde kernel
+2024/05/04 00:57:24 Pid: 2
+2024/05/04 00:57:24 Path: PLANI_3
+2024/05/04 00:57:51 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:51 Pid: 0
+2024/05/04 00:57:51 PC: 0
+2024/05/04 00:57:51 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:51 Instruccion:  SET AX 1
+
+2024/05/04 00:57:52 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:52 Pid: 0
+2024/05/04 00:57:52 PC: 1
+2024/05/04 00:57:52 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:52 Instruccion:  SET BX 1
+
+2024/05/04 00:57:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:53 Pid: 0
+2024/05/04 00:57:53 PC: 2
+2024/05/04 00:57:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:53 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:54 Pid: 0
+2024/05/04 00:57:54 PC: 3
+2024/05/04 00:57:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:54 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:55 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:55 Pid: 0
+2024/05/04 00:57:55 PC: 4
+2024/05/04 00:57:55 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:55 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:56 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:56 Pid: 0
+2024/05/04 00:57:56 PC: 5
+2024/05/04 00:57:56 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:56 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:57 Pid: 0
+2024/05/04 00:57:57 PC: 6
+2024/05/04 00:57:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:57 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:58 Pid: 0
+2024/05/04 00:57:58 PC: 7
+2024/05/04 00:57:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:58 Instruccion:  SUM AX BX
+
+2024/05/04 00:57:59 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:57:59 Pid: 0
+2024/05/04 00:57:59 PC: 8
+2024/05/04 00:57:59 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:57:59 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:00 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:00 Pid: 0
+2024/05/04 00:58:00 PC: 9
+2024/05/04 00:58:00 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:00 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:01 Pid: 0
+2024/05/04 00:58:01 PC: 10
+2024/05/04 00:58:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:01 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:02 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:02 Pid: 0
+2024/05/04 00:58:02 PC: 11
+2024/05/04 00:58:02 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:02 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:03 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:03 Pid: 0
+2024/05/04 00:58:03 PC: 12
+2024/05/04 00:58:03 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:03 Instruccion:  SET CX 1
+
+2024/05/04 00:58:04 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:04 Pid: 0
+2024/05/04 00:58:04 PC: 13
+2024/05/04 00:58:04 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:04 Instruccion:  SET DX 1
+
+2024/05/04 00:58:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:05 Pid: 0
+2024/05/04 00:58:05 PC: 14
+2024/05/04 00:58:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:05 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:06 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:06 Pid: 0
+2024/05/04 00:58:06 PC: 15
+2024/05/04 00:58:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:06 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:07 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:07 Pid: 0
+2024/05/04 00:58:07 PC: 16
+2024/05/04 00:58:07 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:07 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:08 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:08 Pid: 0
+2024/05/04 00:58:08 PC: 17
+2024/05/04 00:58:08 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:08 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:09 Pid: 0
+2024/05/04 00:58:09 PC: 18
+2024/05/04 00:58:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:09 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:10 Pid: 0
+2024/05/04 00:58:10 PC: 19
+2024/05/04 00:58:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:10 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:11 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:11 Pid: 0
+2024/05/04 00:58:11 PC: 20
+2024/05/04 00:58:11 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:11 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:12 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:12 Pid: 0
+2024/05/04 00:58:12 PC: 21
+2024/05/04 00:58:12 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:12 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:13 Pid: 0
+2024/05/04 00:58:13 PC: 22
+2024/05/04 00:58:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:13 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:14 Pid: 0
+2024/05/04 00:58:14 PC: 23
+2024/05/04 00:58:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:14 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:15 Pid: 0
+2024/05/04 00:58:15 PC: 24
+2024/05/04 00:58:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:15 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:16 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:16 Pid: 0
+2024/05/04 00:58:16 PC: 25
+2024/05/04 00:58:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:16 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:17 Pid: 0
+2024/05/04 00:58:17 PC: 26
+2024/05/04 00:58:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:17 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:18 Pid: 0
+2024/05/04 00:58:18 PC: 27
+2024/05/04 00:58:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:18 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:19 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:19 Pid: 0
+2024/05/04 00:58:19 PC: 28
+2024/05/04 00:58:19 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:19 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:20 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:20 Pid: 0
+2024/05/04 00:58:20 PC: 29
+2024/05/04 00:58:20 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:20 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:21 Pid: 0
+2024/05/04 00:58:21 PC: 30
+2024/05/04 00:58:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:21 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:22 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:22 Pid: 0
+2024/05/04 00:58:22 PC: 31
+2024/05/04 00:58:22 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:22 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:23 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:23 Pid: 0
+2024/05/04 00:58:23 PC: 32
+2024/05/04 00:58:23 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:23 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:24 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:24 Pid: 0
+2024/05/04 00:58:24 PC: 33
+2024/05/04 00:58:24 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:24 Instruccion:  SUM BX DX
+
+2024/05/04 00:58:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:25 Pid: 0
+2024/05/04 00:58:25 PC: 34
+2024/05/04 00:58:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 00:58:25 Instruccion:  EXIT
+2024/05/04 00:58:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:26 Pid: 1
+2024/05/04 00:58:26 PC: 0
+2024/05/04 00:58:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:26 Instruccion:  SET AX 1
+
+2024/05/04 00:58:27 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:27 Pid: 1
+2024/05/04 00:58:27 PC: 1
+2024/05/04 00:58:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:27 Instruccion:  SET BX 1
+
+2024/05/04 00:58:28 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:28 Pid: 1
+2024/05/04 00:58:28 PC: 2
+2024/05/04 00:58:28 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:28 Instruccion:  SET CX 1
+
+2024/05/04 00:58:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:29 Pid: 1
+2024/05/04 00:58:29 PC: 3
+2024/05/04 00:58:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:29 Instruccion:  SET DX 1
+
+2024/05/04 00:58:30 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:30 Pid: 1
+2024/05/04 00:58:30 PC: 4
+2024/05/04 00:58:30 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:30 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:31 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:31 Pid: 1
+2024/05/04 00:58:31 PC: 5
+2024/05/04 00:58:31 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:31 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:32 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:32 Pid: 1
+2024/05/04 00:58:32 PC: 6
+2024/05/04 00:58:32 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:32 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:33 Pid: 1
+2024/05/04 00:58:33 PC: 7
+2024/05/04 00:58:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:33 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:34 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:34 Pid: 1
+2024/05/04 00:58:34 PC: 8
+2024/05/04 00:58:34 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:34 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:35 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:35 Pid: 1
+2024/05/04 00:58:35 PC: 9
+2024/05/04 00:58:35 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:35 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:36 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:36 Pid: 1
+2024/05/04 00:58:36 PC: 10
+2024/05/04 00:58:36 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:36 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:37 Pid: 1
+2024/05/04 00:58:37 PC: 11
+2024/05/04 00:58:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:37 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:38 Me llego un proceso desde kernel
+2024/05/04 00:58:38 Pid: 3
+2024/05/04 00:58:38 Path: PLANI_3
+2024/05/04 00:58:38 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:38 Pid: 1
+2024/05/04 00:58:38 PC: 12
+2024/05/04 00:58:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:38 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:39 Pid: 1
+2024/05/04 00:58:39 PC: 13
+2024/05/04 00:58:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:39 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:40 Me llego un proceso desde kernel
+2024/05/04 00:58:40 Pid: 4
+2024/05/04 00:58:40 Path: PLANI_3
+2024/05/04 00:58:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:40 Pid: 1
+2024/05/04 00:58:40 PC: 14
+2024/05/04 00:58:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:40 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:41 Me llego un proceso desde kernel
+2024/05/04 00:58:41 Pid: 5
+2024/05/04 00:58:41 Path: PLANI_3
+2024/05/04 00:58:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:41 Pid: 1
+2024/05/04 00:58:41 PC: 15
+2024/05/04 00:58:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:41 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:42 Me llego un proceso desde kernel
+2024/05/04 00:58:42 Pid: 6
+2024/05/04 00:58:42 Path: PLANI_3
+2024/05/04 00:58:42 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:42 Pid: 1
+2024/05/04 00:58:42 PC: 16
+2024/05/04 00:58:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:42 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:43 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:43 Pid: 1
+2024/05/04 00:58:43 PC: 17
+2024/05/04 00:58:43 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:43 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:44 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:44 Pid: 1
+2024/05/04 00:58:44 PC: 18
+2024/05/04 00:58:44 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 00:58:44 Instruccion:  EXIT
+2024/05/04 00:58:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:45 Pid: 2
+2024/05/04 00:58:45 PC: 0
+2024/05/04 00:58:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:45 Instruccion:  SET AX 1
+
+2024/05/04 00:58:46 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:46 Pid: 2
+2024/05/04 00:58:46 PC: 1
+2024/05/04 00:58:46 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:46 Instruccion:  SET BX 1
+
+2024/05/04 00:58:47 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:47 Pid: 2
+2024/05/04 00:58:47 PC: 2
+2024/05/04 00:58:47 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:47 Instruccion:  SET CX 1
+
+2024/05/04 00:58:48 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:48 Pid: 2
+2024/05/04 00:58:48 PC: 3
+2024/05/04 00:58:48 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:48 Instruccion:  SET DX 1
+
+2024/05/04 00:58:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:49 Pid: 2
+2024/05/04 00:58:49 PC: 4
+2024/05/04 00:58:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:49 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:50 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:50 Pid: 2
+2024/05/04 00:58:50 PC: 5
+2024/05/04 00:58:50 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:50 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:51 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:51 Pid: 2
+2024/05/04 00:58:51 PC: 6
+2024/05/04 00:58:51 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:51 Instruccion:  EXIT
+2024/05/04 00:58:52 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:52 Pid: 3
+2024/05/04 00:58:52 PC: 0
+2024/05/04 00:58:52 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:52 Instruccion:  SET AX 1
+
+2024/05/04 00:58:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:53 Pid: 3
+2024/05/04 00:58:53 PC: 1
+2024/05/04 00:58:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:53 Instruccion:  SET BX 1
+
+2024/05/04 00:58:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:54 Pid: 3
+2024/05/04 00:58:54 PC: 2
+2024/05/04 00:58:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:54 Instruccion:  SET CX 1
+
+2024/05/04 00:58:55 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:55 Pid: 3
+2024/05/04 00:58:55 PC: 3
+2024/05/04 00:58:55 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:55 Instruccion:  SET DX 1
+
+2024/05/04 00:58:56 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:56 Pid: 3
+2024/05/04 00:58:56 PC: 4
+2024/05/04 00:58:56 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:56 Instruccion:  SUM AX BX
+
+2024/05/04 00:58:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:57 Pid: 3
+2024/05/04 00:58:57 PC: 5
+2024/05/04 00:58:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:57 Instruccion:  SUM CX DX
+
+2024/05/04 00:58:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:58 Pid: 3
+2024/05/04 00:58:58 PC: 6
+2024/05/04 00:58:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:58 Instruccion:  EXIT
+2024/05/04 00:58:59 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:58:59 Pid: 4
+2024/05/04 00:58:59 PC: 0
+2024/05/04 00:58:59 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:58:59 Instruccion:  SET AX 1
+
+2024/05/04 00:59:00 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:00 Pid: 4
+2024/05/04 00:59:00 PC: 1
+2024/05/04 00:59:00 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:00 Instruccion:  SET BX 1
+
+2024/05/04 00:59:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:01 Pid: 4
+2024/05/04 00:59:01 PC: 2
+2024/05/04 00:59:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:01 Instruccion:  SET CX 1
+
+2024/05/04 00:59:02 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:02 Pid: 4
+2024/05/04 00:59:02 PC: 3
+2024/05/04 00:59:02 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:02 Instruccion:  SET DX 1
+
+2024/05/04 00:59:03 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:03 Pid: 4
+2024/05/04 00:59:03 PC: 4
+2024/05/04 00:59:03 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:03 Instruccion:  SUM AX BX
+
+2024/05/04 00:59:04 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:04 Pid: 4
+2024/05/04 00:59:04 PC: 5
+2024/05/04 00:59:04 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:04 Instruccion:  SUM CX DX
+
+2024/05/04 00:59:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:05 Pid: 4
+2024/05/04 00:59:05 PC: 6
+2024/05/04 00:59:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:05 Instruccion:  EXIT
+2024/05/04 00:59:06 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:06 Pid: 5
+2024/05/04 00:59:06 PC: 0
+2024/05/04 00:59:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:06 Instruccion:  SET AX 1
+
+2024/05/04 00:59:07 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:07 Pid: 5
+2024/05/04 00:59:07 PC: 1
+2024/05/04 00:59:07 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:07 Instruccion:  SET BX 1
+
+2024/05/04 00:59:08 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:08 Pid: 5
+2024/05/04 00:59:08 PC: 2
+2024/05/04 00:59:08 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:08 Instruccion:  SET CX 1
+
+2024/05/04 00:59:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:09 Pid: 5
+2024/05/04 00:59:09 PC: 3
+2024/05/04 00:59:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:09 Instruccion:  SET DX 1
+
+2024/05/04 00:59:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:10 Pid: 5
+2024/05/04 00:59:10 PC: 4
+2024/05/04 00:59:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:10 Instruccion:  SUM AX BX
+
+2024/05/04 00:59:11 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:11 Pid: 5
+2024/05/04 00:59:11 PC: 5
+2024/05/04 00:59:11 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:11 Instruccion:  SUM CX DX
+
+2024/05/04 00:59:12 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:12 Pid: 5
+2024/05/04 00:59:12 PC: 6
+2024/05/04 00:59:12 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:12 Instruccion:  EXIT
+2024/05/04 00:59:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:13 Pid: 6
+2024/05/04 00:59:13 PC: 0
+2024/05/04 00:59:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:13 Instruccion:  SET AX 1
+
+2024/05/04 00:59:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:14 Pid: 6
+2024/05/04 00:59:14 PC: 1
+2024/05/04 00:59:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:14 Instruccion:  SET BX 1
+
+2024/05/04 00:59:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:15 Pid: 6
+2024/05/04 00:59:15 PC: 2
+2024/05/04 00:59:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:15 Instruccion:  SET CX 1
+
+2024/05/04 00:59:16 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:16 Pid: 6
+2024/05/04 00:59:16 PC: 3
+2024/05/04 00:59:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:16 Instruccion:  SET DX 1
+
+2024/05/04 00:59:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:17 Pid: 6
+2024/05/04 00:59:17 PC: 4
+2024/05/04 00:59:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:17 Instruccion:  SUM AX BX
+
+2024/05/04 00:59:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:18 Pid: 6
+2024/05/04 00:59:18 PC: 5
+2024/05/04 00:59:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:18 Instruccion:  SUM CX DX
+
+2024/05/04 00:59:19 Me llego un pedido de instruccion desde cpu
+2024/05/04 00:59:19 Pid: 6
+2024/05/04 00:59:19 PC: 6
+2024/05/04 00:59:19 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 00:59:19 Instruccion:  EXIT
+2024/05/04 01:02:18 Soy un log
+2024/05/04 01:02:18 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 01:02:18 Escuchando en puerto: :8002
+2024/05/04 01:02:39 Me llego un proceso desde kernel
+2024/05/04 01:02:39 Pid: 0
+2024/05/04 01:02:39 Path: DEADLOCK_A
+2024/05/04 01:02:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:02:39 Pid: 0
+2024/05/04 01:02:39 PC: 0
+2024/05/04 01:02:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:02:39 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:09 Soy un log
+2024/05/04 01:04:09 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 01:04:09 Escuchando en puerto: :8002
+2024/05/04 01:04:21 Me llego un proceso desde kernel
+2024/05/04 01:04:21 Pid: 0
+2024/05/04 01:04:21 Path: DEADLOCK_A
+2024/05/04 01:04:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:21 Pid: 0
+2024/05/04 01:04:21 PC: 0
+2024/05/04 01:04:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:21 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:25 Pid: 0
+2024/05/04 01:04:25 PC: 0
+2024/05/04 01:04:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:25 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:29 Pid: 0
+2024/05/04 01:04:29 PC: 0
+2024/05/04 01:04:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:29 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:33 Pid: 0
+2024/05/04 01:04:33 PC: 0
+2024/05/04 01:04:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:33 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:37 Pid: 0
+2024/05/04 01:04:37 PC: 0
+2024/05/04 01:04:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:37 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:41 Pid: 0
+2024/05/04 01:04:41 PC: 0
+2024/05/04 01:04:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:41 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:45 Pid: 0
+2024/05/04 01:04:45 PC: 0
+2024/05/04 01:04:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:45 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:49 Pid: 0
+2024/05/04 01:04:49 PC: 0
+2024/05/04 01:04:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:49 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:53 Pid: 0
+2024/05/04 01:04:53 PC: 0
+2024/05/04 01:04:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:53 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:04:57 Pid: 0
+2024/05/04 01:04:57 PC: 0
+2024/05/04 01:04:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:04:57 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:01 Pid: 0
+2024/05/04 01:05:01 PC: 0
+2024/05/04 01:05:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:01 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:05 Pid: 0
+2024/05/04 01:05:05 PC: 0
+2024/05/04 01:05:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:05 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:09 Pid: 0
+2024/05/04 01:05:09 PC: 0
+2024/05/04 01:05:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:09 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:13 Pid: 0
+2024/05/04 01:05:13 PC: 0
+2024/05/04 01:05:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:13 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:17 Pid: 0
+2024/05/04 01:05:17 PC: 0
+2024/05/04 01:05:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:17 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:21 Pid: 0
+2024/05/04 01:05:21 PC: 0
+2024/05/04 01:05:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:21 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:25 Pid: 0
+2024/05/04 01:05:25 PC: 0
+2024/05/04 01:05:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:25 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:29 Pid: 0
+2024/05/04 01:05:29 PC: 0
+2024/05/04 01:05:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:29 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:33 Pid: 0
+2024/05/04 01:05:33 PC: 0
+2024/05/04 01:05:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:33 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:37 Pid: 0
+2024/05/04 01:05:37 PC: 0
+2024/05/04 01:05:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:37 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:05:41 Pid: 0
+2024/05/04 01:05:41 PC: 0
+2024/05/04 01:05:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:05:41 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:01 Soy un log
+2024/05/04 01:12:01 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 01:12:01 Escuchando en puerto: :8002
+2024/05/04 01:12:10 Me llego un proceso desde kernel
+2024/05/04 01:12:10 Pid: 0
+2024/05/04 01:12:10 Path: DEADLOCK_A
+2024/05/04 01:12:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:12:10 Pid: 0
+2024/05/04 01:12:10 PC: 0
+2024/05/04 01:12:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:12:10 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:12:14 Pid: 0
+2024/05/04 01:12:14 PC: 1
+2024/05/04 01:12:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:12:14 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:12:18 Pid: 0
+2024/05/04 01:12:18 PC: 2
+2024/05/04 01:12:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:12:18 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:22 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:12:22 Pid: 0
+2024/05/04 01:12:22 PC: 3
+2024/05/04 01:12:22 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/04 01:12:22 Instruccion:  EXIT
+2024/05/04 01:43:17 Soy un log
+2024/05/04 01:43:17 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 01:43:17 Escuchando en puerto: :8002
+2024/05/04 01:43:42 Me llego un proceso desde kernel
+2024/05/04 01:43:42 Pid: 0
+2024/05/04 01:43:42 Path: PLANI_1
+2024/05/04 01:43:45 Me llego un proceso desde kernel
+2024/05/04 01:43:45 Pid: 1
+2024/05/04 01:43:45 Path: PLANI_2
+2024/05/04 01:43:48 Me llego un proceso desde kernel
+2024/05/04 01:43:48 Pid: 2
+2024/05/04 01:43:48 Path: PLANI_3
+2024/05/04 01:43:55 Me llego un proceso desde kernel
+2024/05/04 01:43:55 Pid: 3
+2024/05/04 01:43:55 Path: PLANI_3
+2024/05/04 01:44:36 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:36 Pid: 0
+2024/05/04 01:44:36 PC: 0
+2024/05/04 01:44:36 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 01:44:36 Instruccion:  SET AX 1
+
+2024/05/04 01:44:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:37 Pid: 0
+2024/05/04 01:44:37 PC: 1
+2024/05/04 01:44:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 01:44:37 Instruccion:  SET BX 1
+
+2024/05/04 01:44:38 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:38 Pid: 1
+2024/05/04 01:44:38 PC: 0
+2024/05/04 01:44:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 01:44:38 Instruccion:  SET AX 1
+
+2024/05/04 01:44:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:39 Pid: 1
+2024/05/04 01:44:39 PC: 1
+2024/05/04 01:44:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 01:44:39 Instruccion:  SET BX 1
+
+2024/05/04 01:44:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:40 Pid: 1
+2024/05/04 01:44:40 PC: 2
+2024/05/04 01:44:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 01:44:40 Instruccion:  SET CX 1
+
+2024/05/04 01:44:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:41 Pid: 2
+2024/05/04 01:44:41 PC: 0
+2024/05/04 01:44:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 01:44:41 Instruccion:  SET AX 1
+
+2024/05/04 01:44:42 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:44:42 Pid: 2
+2024/05/04 01:44:42 PC: 1
+2024/05/04 01:44:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 01:44:42 Instruccion:  SET BX 1
+
+2024/05/04 01:57:45 Soy un log
+2024/05/04 01:57:45 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 01:57:45 Escuchando en puerto: :8002
+2024/05/04 01:57:53 Me llego un proceso desde kernel
+2024/05/04 01:57:53 Pid: 0
+2024/05/04 01:57:53 Path: PLANI_1
+2024/05/04 01:57:54 Me llego un proceso desde kernel
+2024/05/04 01:57:54 Pid: 1
+2024/05/04 01:57:54 Path: PLANI_2
+2024/05/04 01:57:55 Me llego un proceso desde kernel
+2024/05/04 01:57:55 Pid: 2
+2024/05/04 01:57:55 Path: PLANI_3
+2024/05/04 01:57:56 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:57:56 Pid: 0
+2024/05/04 01:57:56 PC: 0
+2024/05/04 01:57:56 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 01:57:56 Instruccion:  SET AX 1
+
+2024/05/04 01:57:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 01:57:57 Pid: 0
+2024/05/04 01:57:57 PC: 1
+2024/05/04 01:57:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 01:57:57 Instruccion:  SET BX 1
+
+2024/05/04 02:01:28 Soy un log
+2024/05/04 02:01:28 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:01:28 Escuchando en puerto: :8002
+2024/05/04 02:01:37 Me llego un proceso desde kernel
+2024/05/04 02:01:37 Pid: 0
+2024/05/04 02:01:37 Path: PLANI_1
+2024/05/04 02:01:38 Me llego un proceso desde kernel
+2024/05/04 02:01:38 Pid: 1
+2024/05/04 02:01:38 Path: PLANI_2
+2024/05/04 02:01:39 Me llego un proceso desde kernel
+2024/05/04 02:01:39 Pid: 2
+2024/05/04 02:01:39 Path: PLANI_3
+2024/05/04 02:01:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:01:40 Pid: 0
+2024/05/04 02:01:40 PC: 0
+2024/05/04 02:01:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:01:40 Instruccion:  SET AX 1
+
+2024/05/04 02:01:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:01:41 Pid: 0
+2024/05/04 02:01:41 PC: 1
+2024/05/04 02:01:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:01:41 Instruccion:  SET BX 1
+
+2024/05/04 02:04:59 Soy un log
+2024/05/04 02:04:59 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:04:59 Escuchando en puerto: :8002
+2024/05/04 02:05:06 Me llego un proceso desde kernel
+2024/05/04 02:05:06 Pid: 0
+2024/05/04 02:05:06 Path: PLANI_1
+2024/05/04 02:05:07 Me llego un proceso desde kernel
+2024/05/04 02:05:07 Pid: 1
+2024/05/04 02:05:07 Path: PLANI_2
+2024/05/04 02:05:08 Me llego un proceso desde kernel
+2024/05/04 02:05:08 Pid: 2
+2024/05/04 02:05:08 Path: PLANI_3
+2024/05/04 02:05:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:05:09 Pid: 0
+2024/05/04 02:05:09 PC: 0
+2024/05/04 02:05:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:05:09 Instruccion:  SET AX 1
+
+2024/05/04 02:05:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:05:10 Pid: 0
+2024/05/04 02:05:10 PC: 1
+2024/05/04 02:05:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:05:10 Instruccion:  SET BX 1
+
+2024/05/04 02:07:51 Soy un log
+2024/05/04 02:07:51 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:07:51 Escuchando en puerto: :8002
+2024/05/04 02:07:58 Me llego un proceso desde kernel
+2024/05/04 02:07:58 Pid: 0
+2024/05/04 02:07:58 Path: PLANI_1
+2024/05/04 02:07:59 Me llego un proceso desde kernel
+2024/05/04 02:07:59 Pid: 1
+2024/05/04 02:07:59 Path: PLANI_2
+2024/05/04 02:08:01 Me llego un proceso desde kernel
+2024/05/04 02:08:01 Pid: 2
+2024/05/04 02:08:01 Path: PLANI_3
+2024/05/04 02:08:02 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:08:02 Pid: 0
+2024/05/04 02:08:02 PC: 0
+2024/05/04 02:08:02 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:08:02 Instruccion:  SET AX 1
+
+2024/05/04 02:08:03 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:08:03 Pid: 0
+2024/05/04 02:08:03 PC: 1
+2024/05/04 02:08:03 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:08:03 Instruccion:  SET BX 1
+
+2024/05/04 02:12:39 Soy un log
+2024/05/04 02:12:39 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:12:39 Escuchando en puerto: :8002
+2024/05/04 02:12:54 Me llego un proceso desde kernel
+2024/05/04 02:12:54 Pid: 0
+2024/05/04 02:12:54 Path: PLANI_1
+2024/05/04 02:12:56 Me llego un proceso desde kernel
+2024/05/04 02:12:56 Pid: 1
+2024/05/04 02:12:56 Path: PLANI_2
+2024/05/04 02:12:58 Me llego un proceso desde kernel
+2024/05/04 02:12:58 Pid: 2
+2024/05/04 02:12:58 Path: PLANI_3
+2024/05/04 02:13:00 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:13:00 Pid: 0
+2024/05/04 02:13:00 PC: 0
+2024/05/04 02:13:00 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:13:00 Instruccion:  SET AX 1
+
+2024/05/04 02:13:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:13:01 Pid: 0
+2024/05/04 02:13:01 PC: 1
+2024/05/04 02:13:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:13:01 Instruccion:  SET BX 1
+
+2024/05/04 02:16:52 Soy un log
+2024/05/04 02:16:52 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:16:52 Escuchando en puerto: :8002
+2024/05/04 02:17:02 Me llego un proceso desde kernel
+2024/05/04 02:17:02 Pid: 0
+2024/05/04 02:17:02 Path: PLANI_1
+2024/05/04 02:17:04 Me llego un proceso desde kernel
+2024/05/04 02:17:04 Pid: 1
+2024/05/04 02:17:04 Path: PLANI_2
+2024/05/04 02:17:06 Me llego un proceso desde kernel
+2024/05/04 02:17:06 Pid: 2
+2024/05/04 02:17:06 Path: PLANI_3
+2024/05/04 02:17:08 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:08 Pid: 0
+2024/05/04 02:17:08 PC: 0
+2024/05/04 02:17:08 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:08 Instruccion:  SET AX 1
+
+2024/05/04 02:17:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:09 Pid: 0
+2024/05/04 02:17:09 PC: 1
+2024/05/04 02:17:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:09 Instruccion:  SET BX 1
+
+2024/05/04 02:17:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:10 Pid: 0
+2024/05/04 02:17:10 PC: 2
+2024/05/04 02:17:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:10 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:11 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:11 Pid: 0
+2024/05/04 02:17:11 PC: 3
+2024/05/04 02:17:11 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:11 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:12 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:12 Pid: 0
+2024/05/04 02:17:12 PC: 4
+2024/05/04 02:17:12 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:12 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:13 Pid: 0
+2024/05/04 02:17:13 PC: 5
+2024/05/04 02:17:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:13 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:14 Pid: 0
+2024/05/04 02:17:14 PC: 6
+2024/05/04 02:17:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:14 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:15 Pid: 0
+2024/05/04 02:17:15 PC: 7
+2024/05/04 02:17:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:15 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:16 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:16 Pid: 0
+2024/05/04 02:17:16 PC: 8
+2024/05/04 02:17:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:16 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:17 Pid: 0
+2024/05/04 02:17:17 PC: 9
+2024/05/04 02:17:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:17 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:18 Pid: 0
+2024/05/04 02:17:18 PC: 10
+2024/05/04 02:17:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:18 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:19 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:19 Pid: 0
+2024/05/04 02:17:19 PC: 11
+2024/05/04 02:17:19 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:19 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:20 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:20 Pid: 0
+2024/05/04 02:17:20 PC: 12
+2024/05/04 02:17:20 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:20 Instruccion:  SET CX 1
+
+2024/05/04 02:17:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:21 Pid: 0
+2024/05/04 02:17:21 PC: 13
+2024/05/04 02:17:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:21 Instruccion:  SET DX 1
+
+2024/05/04 02:17:22 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:22 Pid: 0
+2024/05/04 02:17:22 PC: 14
+2024/05/04 02:17:22 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:22 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:23 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:23 Pid: 0
+2024/05/04 02:17:23 PC: 15
+2024/05/04 02:17:23 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:23 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:24 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:24 Pid: 0
+2024/05/04 02:17:24 PC: 16
+2024/05/04 02:17:24 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:24 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:25 Pid: 0
+2024/05/04 02:17:25 PC: 17
+2024/05/04 02:17:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:25 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:26 Pid: 0
+2024/05/04 02:17:26 PC: 18
+2024/05/04 02:17:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:26 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:27 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:27 Pid: 0
+2024/05/04 02:17:27 PC: 19
+2024/05/04 02:17:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:27 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:28 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:28 Pid: 0
+2024/05/04 02:17:28 PC: 20
+2024/05/04 02:17:28 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:28 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:29 Pid: 0
+2024/05/04 02:17:29 PC: 21
+2024/05/04 02:17:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:29 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:30 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:30 Pid: 0
+2024/05/04 02:17:30 PC: 22
+2024/05/04 02:17:30 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:30 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:31 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:31 Pid: 0
+2024/05/04 02:17:31 PC: 23
+2024/05/04 02:17:31 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:31 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:32 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:32 Pid: 0
+2024/05/04 02:17:32 PC: 24
+2024/05/04 02:17:32 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:32 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:33 Pid: 0
+2024/05/04 02:17:33 PC: 25
+2024/05/04 02:17:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:33 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:34 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:34 Pid: 0
+2024/05/04 02:17:34 PC: 26
+2024/05/04 02:17:34 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:34 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:35 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:35 Pid: 0
+2024/05/04 02:17:35 PC: 27
+2024/05/04 02:17:35 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:35 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:36 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:36 Pid: 0
+2024/05/04 02:17:36 PC: 28
+2024/05/04 02:17:36 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:36 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:37 Pid: 0
+2024/05/04 02:17:37 PC: 29
+2024/05/04 02:17:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:37 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:38 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:38 Pid: 0
+2024/05/04 02:17:38 PC: 30
+2024/05/04 02:17:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:38 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:39 Pid: 0
+2024/05/04 02:17:39 PC: 31
+2024/05/04 02:17:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:39 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:40 Pid: 0
+2024/05/04 02:17:40 PC: 32
+2024/05/04 02:17:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:40 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:41 Pid: 0
+2024/05/04 02:17:41 PC: 33
+2024/05/04 02:17:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:41 Instruccion:  SUM BX DX
+
+2024/05/04 02:17:42 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:42 Pid: 0
+2024/05/04 02:17:42 PC: 34
+2024/05/04 02:17:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:17:42 Instruccion:  EXIT
+2024/05/04 02:17:43 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:43 Pid: 1
+2024/05/04 02:17:43 PC: 0
+2024/05/04 02:17:43 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:43 Instruccion:  SET AX 1
+
+2024/05/04 02:17:44 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:44 Pid: 1
+2024/05/04 02:17:44 PC: 1
+2024/05/04 02:17:44 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:44 Instruccion:  SET BX 1
+
+2024/05/04 02:17:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:45 Pid: 1
+2024/05/04 02:17:45 PC: 2
+2024/05/04 02:17:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:45 Instruccion:  SET CX 1
+
+2024/05/04 02:17:46 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:46 Pid: 1
+2024/05/04 02:17:46 PC: 3
+2024/05/04 02:17:46 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:46 Instruccion:  SET DX 1
+
+2024/05/04 02:17:47 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:47 Pid: 1
+2024/05/04 02:17:47 PC: 4
+2024/05/04 02:17:47 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:47 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:48 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:48 Pid: 1
+2024/05/04 02:17:48 PC: 5
+2024/05/04 02:17:48 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:48 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:50 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:50 Pid: 1
+2024/05/04 02:17:50 PC: 6
+2024/05/04 02:17:50 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:50 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:51 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:51 Pid: 1
+2024/05/04 02:17:51 PC: 7
+2024/05/04 02:17:51 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:51 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:52 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:52 Pid: 1
+2024/05/04 02:17:52 PC: 8
+2024/05/04 02:17:52 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:52 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:53 Pid: 1
+2024/05/04 02:17:53 PC: 9
+2024/05/04 02:17:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:53 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:54 Pid: 1
+2024/05/04 02:17:54 PC: 10
+2024/05/04 02:17:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:54 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:55 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:55 Pid: 1
+2024/05/04 02:17:55 PC: 11
+2024/05/04 02:17:55 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:55 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:56 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:56 Pid: 1
+2024/05/04 02:17:56 PC: 12
+2024/05/04 02:17:56 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:56 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:57 Pid: 1
+2024/05/04 02:17:57 PC: 13
+2024/05/04 02:17:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:57 Instruccion:  SUM CX DX
+
+2024/05/04 02:17:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:58 Pid: 1
+2024/05/04 02:17:58 PC: 14
+2024/05/04 02:17:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:58 Instruccion:  SUM AX BX
+
+2024/05/04 02:17:59 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:17:59 Pid: 1
+2024/05/04 02:17:59 PC: 15
+2024/05/04 02:17:59 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:17:59 Instruccion:  SUM CX DX
+
+2024/05/04 02:18:00 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:18:00 Pid: 1
+2024/05/04 02:18:00 PC: 16
+2024/05/04 02:18:00 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:18:00 Instruccion:  SUM AX BX
+
+2024/05/04 02:18:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:18:01 Pid: 1
+2024/05/04 02:18:01 PC: 17
+2024/05/04 02:18:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:18:01 Instruccion:  SUM CX DX
+
+2024/05/04 02:18:02 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:18:02 Pid: 1
+2024/05/04 02:18:02 PC: 18
+2024/05/04 02:18:02 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:18:02 Instruccion:  EXIT
+2024/05/04 02:18:03 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:18:03 Pid: 1
+2024/05/04 02:18:03 PC: 18
+2024/05/04 02:18:03 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:18:03 Instruccion:  EXIT
+2024/05/04 02:22:21 Soy un log
+2024/05/04 02:22:21 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:22:21 Escuchando en puerto: :8002
+2024/05/04 02:22:33 Me llego un proceso desde kernel
+2024/05/04 02:22:33 Pid: 0
+2024/05/04 02:22:33 Path: PLANI_1
+2024/05/04 02:22:35 Me llego un proceso desde kernel
+2024/05/04 02:22:35 Pid: 1
+2024/05/04 02:22:35 Path: PLANI_2
+2024/05/04 02:22:37 Me llego un proceso desde kernel
+2024/05/04 02:22:37 Pid: 2
+2024/05/04 02:22:37 Path: PLANI_3
+2024/05/04 02:22:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:22:39 Pid: 0
+2024/05/04 02:22:39 PC: 0
+2024/05/04 02:22:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:22:39 Instruccion:  SET AX 1
+
+2024/05/04 02:22:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:22:40 Pid: 0
+2024/05/04 02:22:40 PC: 1
+2024/05/04 02:22:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:22:40 Instruccion:  SET BX 1
+
+2024/05/04 02:24:56 Soy un log
+2024/05/04 02:24:56 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:24:56 Escuchando en puerto: :8002
+2024/05/04 02:25:05 Me llego un proceso desde kernel
+2024/05/04 02:25:05 Pid: 0
+2024/05/04 02:25:05 Path: PLANI_1
+2024/05/04 02:25:07 Me llego un proceso desde kernel
+2024/05/04 02:25:07 Pid: 1
+2024/05/04 02:25:07 Path: PLANI_2
+2024/05/04 02:25:09 Me llego un proceso desde kernel
+2024/05/04 02:25:09 Pid: 2
+2024/05/04 02:25:09 Path: PLANI_3
+2024/05/04 02:25:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:25:13 Pid: 0
+2024/05/04 02:25:13 PC: 0
+2024/05/04 02:25:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:25:13 Instruccion:  SET AX 1
+
+2024/05/04 02:25:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:25:14 Pid: 0
+2024/05/04 02:25:14 PC: 1
+2024/05/04 02:25:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:25:14 Instruccion:  SET BX 1
+
+2024/05/04 02:25:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:25:15 Pid: 0
+2024/05/04 02:25:15 PC: 2
+2024/05/04 02:25:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:25:15 Instruccion:  SUM AX BX
+
+2024/05/04 02:26:06 Soy un log
+2024/05/04 02:26:06 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:26:06 Escuchando en puerto: :8002
+2024/05/04 02:26:18 Me llego un proceso desde kernel
+2024/05/04 02:26:18 Pid: 0
+2024/05/04 02:26:18 Path: PLANI_1
+2024/05/04 02:26:20 Me llego un proceso desde kernel
+2024/05/04 02:26:20 Pid: 1
+2024/05/04 02:26:20 Path: PLANI_2
+2024/05/04 02:26:22 Me llego un proceso desde kernel
+2024/05/04 02:26:22 Pid: 2
+2024/05/04 02:26:22 Path: PLANI_3
+2024/05/04 02:26:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:26:26 Pid: 0
+2024/05/04 02:26:26 PC: 0
+2024/05/04 02:26:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:26:26 Instruccion:  SET AX 1
+
+2024/05/04 02:26:27 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:26:27 Pid: 0
+2024/05/04 02:26:27 PC: 1
+2024/05/04 02:26:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:26:27 Instruccion:  SET BX 1
+
+2024/05/04 02:28:05 Soy un log
+2024/05/04 02:28:05 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:28:05 Escuchando en puerto: :8002
+2024/05/04 02:28:15 Me llego un proceso desde kernel
+2024/05/04 02:28:15 Pid: 0
+2024/05/04 02:28:15 Path: PLANI_1
+2024/05/04 02:28:17 Me llego un proceso desde kernel
+2024/05/04 02:28:17 Pid: 1
+2024/05/04 02:28:17 Path: PLANI_2
+2024/05/04 02:28:19 Me llego un proceso desde kernel
+2024/05/04 02:28:19 Pid: 2
+2024/05/04 02:28:19 Path: PLANI_3
+2024/05/04 02:28:23 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:23 Pid: 0
+2024/05/04 02:28:23 PC: 0
+2024/05/04 02:28:23 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:28:23 Instruccion:  SET AX 1
+
+2024/05/04 02:28:24 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:24 Pid: 0
+2024/05/04 02:28:24 PC: 1
+2024/05/04 02:28:24 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:28:24 Instruccion:  SET BX 1
+
+2024/05/04 02:28:27 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:27 Pid: 1
+2024/05/04 02:28:27 PC: 0
+2024/05/04 02:28:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:28:27 Instruccion:  SET AX 1
+
+2024/05/04 02:28:28 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:28 Pid: 1
+2024/05/04 02:28:28 PC: 1
+2024/05/04 02:28:28 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 02:28:28 Instruccion:  SET BX 1
+
+2024/05/04 02:28:31 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:31 Pid: 2
+2024/05/04 02:28:31 PC: 0
+2024/05/04 02:28:31 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:28:31 Instruccion:  SET AX 1
+
+2024/05/04 02:28:32 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:32 Pid: 2
+2024/05/04 02:28:32 PC: 1
+2024/05/04 02:28:32 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:28:32 Instruccion:  SET BX 1
+
+2024/05/04 02:28:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:28:33 Pid: 2
+2024/05/04 02:28:33 PC: 2
+2024/05/04 02:28:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:28:33 Instruccion:  SET CX 1
+
+2024/05/04 02:30:00 Soy un log
+2024/05/04 02:30:00 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:30:00 Escuchando en puerto: :8002
+2024/05/04 02:30:09 Me llego un proceso desde kernel
+2024/05/04 02:30:09 Pid: 0
+2024/05/04 02:30:09 Path: PLANI_1
+2024/05/04 02:30:11 Me llego un proceso desde kernel
+2024/05/04 02:30:11 Pid: 1
+2024/05/04 02:30:11 Path: PLANI_2
+2024/05/04 02:30:13 Me llego un proceso desde kernel
+2024/05/04 02:30:13 Pid: 2
+2024/05/04 02:30:13 Path: PLANI_3
+2024/05/04 02:30:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:30:17 Pid: 0
+2024/05/04 02:30:17 PC: 0
+2024/05/04 02:30:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:30:17 Instruccion:  SET AX 1
+
+2024/05/04 02:30:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:30:18 Pid: 0
+2024/05/04 02:30:18 PC: 1
+2024/05/04 02:30:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:30:18 Instruccion:  SET BX 1
+
+2024/05/04 02:32:17 Me llego un proceso desde kernel
+2024/05/04 02:32:17 Pid: 3
+2024/05/04 02:32:17 Path: PLANI_3
+2024/05/04 02:32:19 Me llego un proceso desde kernel
+2024/05/04 02:32:19 Pid: 4
+2024/05/04 02:32:19 Path: PLANI_3
+2024/05/04 02:32:20 Me llego un proceso desde kernel
+2024/05/04 02:32:20 Pid: 5
+2024/05/04 02:32:20 Path: PLANI_3
+2024/05/04 02:32:24 Me llego un proceso desde kernel
+2024/05/04 02:32:24 Pid: 6
+2024/05/04 02:32:24 Path: PLANI_3
+2024/05/04 02:32:26 Me llego un proceso desde kernel
+2024/05/04 02:32:26 Pid: 7
+2024/05/04 02:32:26 Path: PLANI_3
+2024/05/04 02:32:28 Me llego un proceso desde kernel
+2024/05/04 02:32:28 Pid: 8
+2024/05/04 02:32:28 Path: PLANI_3
+2024/05/04 02:32:31 Me llego un proceso desde kernel
+2024/05/04 02:32:31 Pid: 9
+2024/05/04 02:32:31 Path: PLANI_3
+2024/05/04 02:32:32 Me llego un proceso desde kernel
+2024/05/04 02:32:32 Pid: 10
+2024/05/04 02:32:32 Path: PLANI_3
+2024/05/04 02:32:34 Me llego un proceso desde kernel
+2024/05/04 02:32:34 Pid: 11
+2024/05/04 02:32:34 Path: PLANI_3
+2024/05/04 02:39:06 Soy un log
+2024/05/04 02:39:06 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:39:06 Escuchando en puerto: :8002
+2024/05/04 02:39:11 Me llego un proceso desde kernel
+2024/05/04 02:39:11 Pid: 0
+2024/05/04 02:39:11 Path: PLANI_3
+2024/05/04 02:39:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:13 Pid: 0
+2024/05/04 02:39:13 PC: 0
+2024/05/04 02:39:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:13 Instruccion:  SET AX 1
+
+2024/05/04 02:39:14 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:14 Pid: 0
+2024/05/04 02:39:14 PC: 1
+2024/05/04 02:39:14 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:14 Instruccion:  SET BX 1
+
+2024/05/04 02:39:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:18 Pid: 0
+2024/05/04 02:39:18 PC: 2
+2024/05/04 02:39:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:18 Instruccion:  SET CX 1
+
+2024/05/04 02:39:19 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:19 Pid: 0
+2024/05/04 02:39:19 PC: 3
+2024/05/04 02:39:19 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:19 Instruccion:  SET DX 1
+
+2024/05/04 02:39:24 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:24 Pid: 0
+2024/05/04 02:39:24 PC: 4
+2024/05/04 02:39:24 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:24 Instruccion:  SUM AX BX
+
+2024/05/04 02:39:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:25 Pid: 0
+2024/05/04 02:39:25 PC: 5
+2024/05/04 02:39:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:25 Instruccion:  SUM CX DX
+
+2024/05/04 02:39:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:39:29 Pid: 0
+2024/05/04 02:39:29 PC: 6
+2024/05/04 02:39:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:39:29 Instruccion:  EXIT
+2024/05/04 02:40:37 Me llego un proceso desde kernel
+2024/05/04 02:40:37 Pid: 1
+2024/05/04 02:40:37 Path: PLANI_3
+2024/05/04 02:40:39 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:39 Pid: 1
+2024/05/04 02:40:39 PC: 0
+2024/05/04 02:40:39 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:39 Instruccion:  SET AX 1
+
+2024/05/04 02:40:40 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:40 Pid: 1
+2024/05/04 02:40:40 PC: 1
+2024/05/04 02:40:40 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:40 Instruccion:  SET BX 1
+
+2024/05/04 02:40:44 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:44 Pid: 1
+2024/05/04 02:40:44 PC: 2
+2024/05/04 02:40:44 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:44 Instruccion:  SET CX 1
+
+2024/05/04 02:40:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:45 Pid: 1
+2024/05/04 02:40:45 PC: 3
+2024/05/04 02:40:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:45 Instruccion:  SET DX 1
+
+2024/05/04 02:40:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:49 Pid: 1
+2024/05/04 02:40:49 PC: 4
+2024/05/04 02:40:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:49 Instruccion:  SUM AX BX
+
+2024/05/04 02:40:50 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:50 Pid: 1
+2024/05/04 02:40:50 PC: 5
+2024/05/04 02:40:50 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:50 Instruccion:  SUM CX DX
+
+2024/05/04 02:40:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:40:54 Pid: 1
+2024/05/04 02:40:54 PC: 6
+2024/05/04 02:40:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 02:40:54 Instruccion:  EXIT
+2024/05/04 02:41:08 Soy un log
+2024/05/04 02:41:08 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:41:08 Escuchando en puerto: :8002
+2024/05/04 02:41:19 Me llego un proceso desde kernel
+2024/05/04 02:41:19 Pid: 0
+2024/05/04 02:41:19 Path: PLANI_1
+2024/05/04 02:41:20 Me llego un proceso desde kernel
+2024/05/04 02:41:20 Pid: 1
+2024/05/04 02:41:20 Path: PLANI_2
+2024/05/04 02:41:21 Me llego un proceso desde kernel
+2024/05/04 02:41:21 Pid: 2
+2024/05/04 02:41:21 Path: PLANI_3
+2024/05/04 02:41:24 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:41:24 Pid: 0
+2024/05/04 02:41:24 PC: 0
+2024/05/04 02:41:24 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:41:24 Instruccion:  SET AX 1
+
+2024/05/04 02:41:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:41:25 Pid: 0
+2024/05/04 02:41:25 PC: 1
+2024/05/04 02:41:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:41:25 Instruccion:  SET BX 1
+
+2024/05/04 02:41:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:41:26 Pid: 0
+2024/05/04 02:41:26 PC: 2
+2024/05/04 02:41:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:41:26 Instruccion:  SUM AX BX
+
+2024/05/04 02:49:44 Me llego un proceso desde kernel
+2024/05/04 02:49:44 Pid: 3
+2024/05/04 02:49:44 Path: PLANI_3
+2024/05/04 02:49:46 Me llego un proceso desde kernel
+2024/05/04 02:49:46 Pid: 4
+2024/05/04 02:49:46 Path: PLANI_3
+2024/05/04 02:49:47 Me llego un proceso desde kernel
+2024/05/04 02:49:47 Pid: 5
+2024/05/04 02:49:47 Path: PLANI_3
+2024/05/04 02:49:48 Me llego un proceso desde kernel
+2024/05/04 02:49:48 Pid: 6
+2024/05/04 02:49:48 Path: PLANI_3
+2024/05/04 02:49:48 Me llego un proceso desde kernel
+2024/05/04 02:49:48 Pid: 7
+2024/05/04 02:49:48 Path: PLANI_3
+2024/05/04 02:56:39 Soy un log
+2024/05/04 02:56:39 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 02:56:39 Escuchando en puerto: :8002
+2024/05/04 02:56:48 Me llego un proceso desde kernel
+2024/05/04 02:56:48 Pid: 0
+2024/05/04 02:56:48 Path: PLANI_1
+2024/05/04 02:56:49 Me llego un proceso desde kernel
+2024/05/04 02:56:49 Pid: 1
+2024/05/04 02:56:49 Path: PLANI_2
+2024/05/04 02:56:50 Me llego un proceso desde kernel
+2024/05/04 02:56:50 Pid: 2
+2024/05/04 02:56:50 Path: PLANI_3
+2024/05/04 02:56:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:56:53 Pid: 0
+2024/05/04 02:56:53 PC: 0
+2024/05/04 02:56:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:56:53 Instruccion:  SET AX 1
+
+2024/05/04 02:56:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 02:56:54 Pid: 0
+2024/05/04 02:56:54 PC: 1
+2024/05/04 02:56:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 02:56:54 Instruccion:  SET BX 1
+
+2024/05/04 02:57:15 Me llego un proceso desde kernel
+2024/05/04 02:57:15 Pid: 3
+2024/05/04 02:57:15 Path: PLANI_3
+2024/05/04 02:57:16 Me llego un proceso desde kernel
+2024/05/04 02:57:16 Pid: 4
+2024/05/04 02:57:16 Path: PLANI_3
+2024/05/04 03:02:13 Soy un log
+2024/05/04 03:02:13 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 03:02:13 Escuchando en puerto: :8002
+2024/05/04 03:02:24 Me llego un proceso desde kernel
+2024/05/04 03:02:24 Pid: 0
+2024/05/04 03:02:24 Path: PLANI_1
+2024/05/04 03:02:25 Me llego un proceso desde kernel
+2024/05/04 03:02:25 Pid: 1
+2024/05/04 03:02:25 Path: PLANI_2
+2024/05/04 03:02:26 Me llego un proceso desde kernel
+2024/05/04 03:02:26 Pid: 2
+2024/05/04 03:02:26 Path: PLANI_3
+2024/05/04 03:02:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:29 Pid: 0
+2024/05/04 03:02:29 PC: 0
+2024/05/04 03:02:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:29 Instruccion:  SET AX 1
+
+2024/05/04 03:02:30 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:30 Pid: 0
+2024/05/04 03:02:30 PC: 1
+2024/05/04 03:02:30 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:30 Instruccion:  SET BX 1
+
+2024/05/04 03:02:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:33 Pid: 1
+2024/05/04 03:02:33 PC: 0
+2024/05/04 03:02:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:33 Instruccion:  SET AX 1
+
+2024/05/04 03:02:34 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:34 Pid: 1
+2024/05/04 03:02:34 PC: 1
+2024/05/04 03:02:34 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:34 Instruccion:  SET BX 1
+
+2024/05/04 03:02:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:37 Pid: 2
+2024/05/04 03:02:37 PC: 0
+2024/05/04 03:02:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:02:37 Instruccion:  SET AX 1
+
+2024/05/04 03:02:38 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:38 Pid: 2
+2024/05/04 03:02:38 PC: 1
+2024/05/04 03:02:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:02:38 Instruccion:  SET BX 1
+
+2024/05/04 03:02:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:41 Pid: 0
+2024/05/04 03:02:41 PC: 2
+2024/05/04 03:02:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:41 Instruccion:  SUM AX BX
+
+2024/05/04 03:02:42 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:42 Pid: 0
+2024/05/04 03:02:42 PC: 3
+2024/05/04 03:02:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:42 Instruccion:  SUM AX BX
+
+2024/05/04 03:02:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:45 Pid: 1
+2024/05/04 03:02:45 PC: 2
+2024/05/04 03:02:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:45 Instruccion:  SET CX 1
+
+2024/05/04 03:02:46 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:46 Pid: 1
+2024/05/04 03:02:46 PC: 3
+2024/05/04 03:02:46 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:46 Instruccion:  SET DX 1
+
+2024/05/04 03:02:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:49 Pid: 2
+2024/05/04 03:02:49 PC: 2
+2024/05/04 03:02:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:02:49 Instruccion:  SET CX 1
+
+2024/05/04 03:02:50 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:50 Pid: 2
+2024/05/04 03:02:50 PC: 3
+2024/05/04 03:02:50 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:02:50 Instruccion:  SET DX 1
+
+2024/05/04 03:02:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:53 Pid: 0
+2024/05/04 03:02:53 PC: 4
+2024/05/04 03:02:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:53 Instruccion:  SUM AX BX
+
+2024/05/04 03:02:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:54 Pid: 0
+2024/05/04 03:02:54 PC: 5
+2024/05/04 03:02:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:02:54 Instruccion:  SUM AX BX
+
+2024/05/04 03:02:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:57 Pid: 1
+2024/05/04 03:02:57 PC: 4
+2024/05/04 03:02:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:57 Instruccion:  SUM AX BX
+
+2024/05/04 03:02:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:02:58 Pid: 1
+2024/05/04 03:02:58 PC: 5
+2024/05/04 03:02:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:02:58 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:01 Pid: 2
+2024/05/04 03:03:01 PC: 4
+2024/05/04 03:03:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:03:01 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:02 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:02 Pid: 2
+2024/05/04 03:03:02 PC: 5
+2024/05/04 03:03:02 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:03:02 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:05 Pid: 0
+2024/05/04 03:03:05 PC: 6
+2024/05/04 03:03:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:05 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:06 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:06 Pid: 0
+2024/05/04 03:03:06 PC: 7
+2024/05/04 03:03:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:06 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:09 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:09 Pid: 1
+2024/05/04 03:03:09 PC: 6
+2024/05/04 03:03:09 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:09 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:10 Pid: 1
+2024/05/04 03:03:10 PC: 7
+2024/05/04 03:03:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:10 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:13 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:13 Pid: 2
+2024/05/04 03:03:13 PC: 6
+2024/05/04 03:03:13 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:03:13 Instruccion:  EXIT
+2024/05/04 03:03:17 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:17 Pid: 0
+2024/05/04 03:03:17 PC: 8
+2024/05/04 03:03:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:17 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:18 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:18 Pid: 0
+2024/05/04 03:03:18 PC: 9
+2024/05/04 03:03:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:18 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:21 Pid: 1
+2024/05/04 03:03:21 PC: 8
+2024/05/04 03:03:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:21 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:22 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:22 Pid: 1
+2024/05/04 03:03:22 PC: 9
+2024/05/04 03:03:22 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:22 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:25 Pid: 0
+2024/05/04 03:03:25 PC: 10
+2024/05/04 03:03:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:25 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:26 Pid: 0
+2024/05/04 03:03:26 PC: 11
+2024/05/04 03:03:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:26 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:29 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:29 Pid: 1
+2024/05/04 03:03:29 PC: 10
+2024/05/04 03:03:29 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:29 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:30 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:30 Pid: 1
+2024/05/04 03:03:30 PC: 11
+2024/05/04 03:03:30 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:30 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:33 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:33 Pid: 0
+2024/05/04 03:03:33 PC: 12
+2024/05/04 03:03:33 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:33 Instruccion:  SET CX 1
+
+2024/05/04 03:03:34 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:34 Pid: 0
+2024/05/04 03:03:34 PC: 13
+2024/05/04 03:03:34 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:34 Instruccion:  SET DX 1
+
+2024/05/04 03:03:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:37 Pid: 1
+2024/05/04 03:03:37 PC: 12
+2024/05/04 03:03:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:37 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:38 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:38 Pid: 1
+2024/05/04 03:03:38 PC: 13
+2024/05/04 03:03:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:38 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:41 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:41 Pid: 0
+2024/05/04 03:03:41 PC: 14
+2024/05/04 03:03:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:41 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:42 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:42 Pid: 0
+2024/05/04 03:03:42 PC: 15
+2024/05/04 03:03:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:42 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:45 Pid: 1
+2024/05/04 03:03:45 PC: 14
+2024/05/04 03:03:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:45 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:46 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:46 Pid: 1
+2024/05/04 03:03:46 PC: 15
+2024/05/04 03:03:46 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:46 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:49 Pid: 0
+2024/05/04 03:03:49 PC: 16
+2024/05/04 03:03:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:49 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:50 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:50 Pid: 0
+2024/05/04 03:03:50 PC: 17
+2024/05/04 03:03:50 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:50 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:53 Pid: 1
+2024/05/04 03:03:53 PC: 16
+2024/05/04 03:03:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:53 Instruccion:  SUM AX BX
+
+2024/05/04 03:03:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:54 Pid: 1
+2024/05/04 03:03:54 PC: 17
+2024/05/04 03:03:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:03:54 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:57 Pid: 0
+2024/05/04 03:03:57 PC: 18
+2024/05/04 03:03:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:57 Instruccion:  SUM CX DX
+
+2024/05/04 03:03:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:03:58 Pid: 0
+2024/05/04 03:03:58 PC: 19
+2024/05/04 03:03:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:03:58 Instruccion:  SUM CX DX
+
+2024/05/04 03:04:01 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:01 Pid: 1
+2024/05/04 03:04:01 PC: 18
+2024/05/04 03:04:01 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:04:01 Instruccion:  EXIT
+2024/05/04 03:04:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:05 Pid: 0
+2024/05/04 03:04:05 PC: 20
+2024/05/04 03:04:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:05 Instruccion:  SUM CX DX
+
+2024/05/04 03:04:06 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:06 Pid: 0
+2024/05/04 03:04:06 PC: 21
+2024/05/04 03:04:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:06 Instruccion:  SUM CX DX
+
+2024/05/04 03:04:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:10 Pid: 0
+2024/05/04 03:04:10 PC: 22
+2024/05/04 03:04:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:10 Instruccion:  SUM CX DX
+
+2024/05/04 03:04:11 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:11 Pid: 0
+2024/05/04 03:04:11 PC: 23
+2024/05/04 03:04:11 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:11 Instruccion:  SUM CX DX
+
+2024/05/04 03:04:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:15 Pid: 0
+2024/05/04 03:04:15 PC: 24
+2024/05/04 03:04:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:15 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:16 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:16 Pid: 0
+2024/05/04 03:04:16 PC: 25
+2024/05/04 03:04:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:16 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:20 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:20 Pid: 0
+2024/05/04 03:04:20 PC: 26
+2024/05/04 03:04:20 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:20 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:21 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:21 Pid: 0
+2024/05/04 03:04:21 PC: 27
+2024/05/04 03:04:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:21 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:25 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:25 Pid: 0
+2024/05/04 03:04:25 PC: 28
+2024/05/04 03:04:25 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:25 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:26 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:26 Pid: 0
+2024/05/04 03:04:26 PC: 29
+2024/05/04 03:04:26 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:26 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:27 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:27 Pid: 0
+2024/05/04 03:04:27 PC: 30
+2024/05/04 03:04:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:27 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:31 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:31 Pid: 0
+2024/05/04 03:04:31 PC: 31
+2024/05/04 03:04:31 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:31 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:32 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:32 Pid: 0
+2024/05/04 03:04:32 PC: 32
+2024/05/04 03:04:32 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:32 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:36 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:36 Pid: 0
+2024/05/04 03:04:36 PC: 33
+2024/05/04 03:04:36 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:36 Instruccion:  SUM BX DX
+
+2024/05/04 03:04:37 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:04:37 Pid: 0
+2024/05/04 03:04:37 PC: 34
+2024/05/04 03:04:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:04:37 Instruccion:  EXIT
+2024/05/04 03:05:02 Me llego un proceso desde kernel
+2024/05/04 03:05:02 Pid: 3
+2024/05/04 03:05:02 Path: PLANI_3
+2024/05/04 03:05:04 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:04 Pid: 3
+2024/05/04 03:05:04 PC: 0
+2024/05/04 03:05:04 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:04 Instruccion:  SET AX 1
+
+2024/05/04 03:05:05 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:05 Pid: 3
+2024/05/04 03:05:05 PC: 1
+2024/05/04 03:05:05 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:05 Instruccion:  SET BX 1
+
+2024/05/04 03:05:06 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:06 Pid: 3
+2024/05/04 03:05:06 PC: 2
+2024/05/04 03:05:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:06 Instruccion:  SET CX 1
+
+2024/05/04 03:05:10 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:10 Pid: 3
+2024/05/04 03:05:10 PC: 3
+2024/05/04 03:05:10 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:10 Instruccion:  SET DX 1
+
+2024/05/04 03:05:11 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:11 Pid: 3
+2024/05/04 03:05:11 PC: 4
+2024/05/04 03:05:11 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:11 Instruccion:  SUM AX BX
+
+2024/05/04 03:05:15 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:15 Pid: 3
+2024/05/04 03:05:15 PC: 5
+2024/05/04 03:05:15 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:15 Instruccion:  SUM CX DX
+
+2024/05/04 03:05:16 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:05:16 Pid: 3
+2024/05/04 03:05:16 PC: 6
+2024/05/04 03:05:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:05:16 Instruccion:  EXIT
+2024/05/04 03:06:30 Soy un log
+2024/05/04 03:06:30 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/04 03:06:30 Escuchando en puerto: :8002
+2024/05/04 03:06:39 Me llego un proceso desde kernel
+2024/05/04 03:06:39 Pid: 0
+2024/05/04 03:06:39 Path: PLANI_1
+2024/05/04 03:06:40 Me llego un proceso desde kernel
+2024/05/04 03:06:40 Pid: 1
+2024/05/04 03:06:40 Path: PLANI_2
+2024/05/04 03:06:41 Me llego un proceso desde kernel
+2024/05/04 03:06:41 Pid: 2
+2024/05/04 03:06:41 Path: PLANI_3
+2024/05/04 03:06:44 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:44 Pid: 0
+2024/05/04 03:06:44 PC: 0
+2024/05/04 03:06:44 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:06:44 Instruccion:  SET AX 1
+
+2024/05/04 03:06:45 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:45 Pid: 0
+2024/05/04 03:06:45 PC: 1
+2024/05/04 03:06:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:06:45 Instruccion:  SET BX 1
+
+2024/05/04 03:06:48 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:48 Pid: 1
+2024/05/04 03:06:48 PC: 0
+2024/05/04 03:06:48 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:06:48 Instruccion:  SET AX 1
+
+2024/05/04 03:06:49 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:49 Pid: 1
+2024/05/04 03:06:49 PC: 1
+2024/05/04 03:06:49 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_2
+2024/05/04 03:06:49 Instruccion:  SET BX 1
+
+2024/05/04 03:06:52 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:52 Pid: 2
+2024/05/04 03:06:52 PC: 0
+2024/05/04 03:06:52 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:06:52 Instruccion:  SET AX 1
+
+2024/05/04 03:06:53 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:53 Pid: 2
+2024/05/04 03:06:53 PC: 1
+2024/05/04 03:06:53 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:06:53 Instruccion:  SET BX 1
+
+2024/05/04 03:06:54 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:54 Pid: 2
+2024/05/04 03:06:54 PC: 2
+2024/05/04 03:06:54 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_3
+2024/05/04 03:06:54 Instruccion:  SET CX 1
+
+2024/05/04 03:06:57 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:57 Pid: 0
+2024/05/04 03:06:57 PC: 2
+2024/05/04 03:06:57 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:06:57 Instruccion:  SUM AX BX
+
+2024/05/04 03:06:58 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:58 Pid: 0
+2024/05/04 03:06:58 PC: 3
+2024/05/04 03:06:58 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:06:58 Instruccion:  SUM AX BX
+
+2024/05/04 03:06:59 Me llego un pedido de instruccion desde cpu
+2024/05/04 03:06:59 Pid: 0
+2024/05/04 03:06:59 PC: 4
+2024/05/04 03:06:59 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
+2024/05/04 03:06:59 Instruccion:  SUM AX BX
+

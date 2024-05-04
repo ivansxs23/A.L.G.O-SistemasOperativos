@@ -96486,3 +96486,2379 @@ created by net/http.(*Server).Serve
 2024/05/03 22:46:58 Ejecutando: IO_GEN_SLEEP Teclado 12
 
 2024/05/03 22:46:58 PCB:  0
+2024/05/04 00:56:30 Soy un log
+2024/05/04 00:56:30 Escuchando en puerto: :8003
+2024/05/04 00:57:51 Me llego un proceso desde kernel
+2024/05/04 00:57:51 Fetch
+2024/05/04 00:57:52 Instruccion jojo: SET AX 1
+
+2024/05/04 00:57:52 Ejecutando: SET AX 1
+
+2024/05/04 00:57:52 Registro BX: 0
+2024/05/04 00:57:52 Fetch
+2024/05/04 00:57:53 Instruccion jojo: SET BX 1
+
+2024/05/04 00:57:53 Ejecutando: SET BX 1
+
+2024/05/04 00:57:53 Registro BX: 1
+2024/05/04 00:57:53 Fetch
+2024/05/04 00:57:54 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:54 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:54 Registro AX: 2
+2024/05/04 00:57:54 Fetch
+2024/05/04 00:57:55 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:55 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:55 Registro AX: 3
+2024/05/04 00:57:55 Fetch
+2024/05/04 00:57:56 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:56 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:56 Registro AX: 4
+2024/05/04 00:57:56 Fetch
+2024/05/04 00:57:57 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:57 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:57 Registro AX: 5
+2024/05/04 00:57:57 Fetch
+2024/05/04 00:57:58 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:58 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:58 Registro AX: 6
+2024/05/04 00:57:58 Fetch
+2024/05/04 00:57:59 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:57:59 Ejecutando: SUM AX BX
+
+2024/05/04 00:57:59 Registro AX: 7
+2024/05/04 00:57:59 Fetch
+2024/05/04 00:58:00 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:00 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:00 Registro AX: 8
+2024/05/04 00:58:00 Fetch
+2024/05/04 00:58:01 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:01 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:01 Registro AX: 9
+2024/05/04 00:58:01 Fetch
+2024/05/04 00:58:02 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:02 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:02 Registro AX: 10
+2024/05/04 00:58:02 Fetch
+2024/05/04 00:58:03 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:03 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:03 Registro AX: 11
+2024/05/04 00:58:03 Fetch
+2024/05/04 00:58:04 Instruccion jojo: SET CX 1
+
+2024/05/04 00:58:04 Ejecutando: SET CX 1
+
+2024/05/04 00:58:04 Registro BX: 1
+2024/05/04 00:58:04 Fetch
+2024/05/04 00:58:05 Instruccion jojo: SET DX 1
+
+2024/05/04 00:58:05 Ejecutando: SET DX 1
+
+2024/05/04 00:58:05 Registro BX: 1
+2024/05/04 00:58:05 Fetch
+2024/05/04 00:58:06 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:06 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:06 Registro AX: 11
+2024/05/04 00:58:06 Fetch
+2024/05/04 00:58:07 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:07 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:07 Registro AX: 11
+2024/05/04 00:58:07 Fetch
+2024/05/04 00:58:08 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:08 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:08 Registro AX: 11
+2024/05/04 00:58:08 Fetch
+2024/05/04 00:58:09 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:09 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:09 Registro AX: 11
+2024/05/04 00:58:09 Fetch
+2024/05/04 00:58:10 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:10 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:10 Registro AX: 11
+2024/05/04 00:58:10 Fetch
+2024/05/04 00:58:11 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:11 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:11 Registro AX: 11
+2024/05/04 00:58:11 Fetch
+2024/05/04 00:58:12 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:12 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:12 Registro AX: 11
+2024/05/04 00:58:12 Fetch
+2024/05/04 00:58:13 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:13 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:13 Registro AX: 11
+2024/05/04 00:58:13 Fetch
+2024/05/04 00:58:14 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:14 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:14 Registro AX: 11
+2024/05/04 00:58:14 Fetch
+2024/05/04 00:58:15 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:15 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:15 Registro AX: 11
+2024/05/04 00:58:15 Fetch
+2024/05/04 00:58:16 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:16 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:16 Registro AX: 11
+2024/05/04 00:58:16 Fetch
+2024/05/04 00:58:17 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:17 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:17 Registro AX: 11
+2024/05/04 00:58:17 Fetch
+2024/05/04 00:58:18 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:18 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:18 Registro AX: 11
+2024/05/04 00:58:18 Fetch
+2024/05/04 00:58:19 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:19 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:19 Registro AX: 11
+2024/05/04 00:58:19 Fetch
+2024/05/04 00:58:20 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:20 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:20 Registro AX: 11
+2024/05/04 00:58:20 Fetch
+2024/05/04 00:58:21 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:21 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:21 Registro AX: 11
+2024/05/04 00:58:21 Fetch
+2024/05/04 00:58:22 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:22 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:22 Registro AX: 11
+2024/05/04 00:58:22 Fetch
+2024/05/04 00:58:23 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:23 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:23 Registro AX: 11
+2024/05/04 00:58:23 Fetch
+2024/05/04 00:58:24 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:24 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:24 Registro AX: 11
+2024/05/04 00:58:24 Fetch
+2024/05/04 00:58:25 Instruccion jojo: SUM BX DX
+
+2024/05/04 00:58:25 Ejecutando: SUM BX DX
+
+2024/05/04 00:58:25 Registro AX: 11
+2024/05/04 00:58:25 Fetch
+2024/05/04 00:58:26 Instruccion jojo: EXIT
+2024/05/04 00:58:26 Ejecutando: EXIT
+2024/05/04 00:58:26 PCB:  34
+2024/05/04 00:58:26 Me llego un proceso desde kernel
+2024/05/04 00:58:26 Fetch
+2024/05/04 00:58:27 Instruccion jojo: SET AX 1
+
+2024/05/04 00:58:27 Ejecutando: SET AX 1
+
+2024/05/04 00:58:27 Registro BX: 0
+2024/05/04 00:58:27 Fetch
+2024/05/04 00:58:28 Instruccion jojo: SET BX 1
+
+2024/05/04 00:58:28 Ejecutando: SET BX 1
+
+2024/05/04 00:58:28 Registro BX: 1
+2024/05/04 00:58:28 Fetch
+2024/05/04 00:58:29 Instruccion jojo: SET CX 1
+
+2024/05/04 00:58:29 Ejecutando: SET CX 1
+
+2024/05/04 00:58:29 Registro BX: 1
+2024/05/04 00:58:29 Fetch
+2024/05/04 00:58:30 Instruccion jojo: SET DX 1
+
+2024/05/04 00:58:30 Ejecutando: SET DX 1
+
+2024/05/04 00:58:30 Registro BX: 1
+2024/05/04 00:58:30 Fetch
+2024/05/04 00:58:31 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:31 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:31 Registro AX: 2
+2024/05/04 00:58:31 Fetch
+2024/05/04 00:58:32 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:32 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:32 Registro AX: 2
+2024/05/04 00:58:32 Fetch
+2024/05/04 00:58:33 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:33 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:33 Registro AX: 3
+2024/05/04 00:58:33 Fetch
+2024/05/04 00:58:34 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:34 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:34 Registro AX: 3
+2024/05/04 00:58:34 Fetch
+2024/05/04 00:58:35 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:35 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:35 Registro AX: 4
+2024/05/04 00:58:35 Fetch
+2024/05/04 00:58:36 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:36 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:36 Registro AX: 4
+2024/05/04 00:58:36 Fetch
+2024/05/04 00:58:37 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:37 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:37 Registro AX: 5
+2024/05/04 00:58:37 Fetch
+2024/05/04 00:58:38 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:38 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:38 Registro AX: 5
+2024/05/04 00:58:38 Fetch
+2024/05/04 00:58:39 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:39 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:39 Registro AX: 6
+2024/05/04 00:58:39 Fetch
+2024/05/04 00:58:40 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:40 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:40 Registro AX: 6
+2024/05/04 00:58:40 Fetch
+2024/05/04 00:58:41 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:41 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:41 Registro AX: 7
+2024/05/04 00:58:41 Fetch
+2024/05/04 00:58:42 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:42 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:42 Registro AX: 7
+2024/05/04 00:58:42 Fetch
+2024/05/04 00:58:43 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:43 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:43 Registro AX: 8
+2024/05/04 00:58:43 Fetch
+2024/05/04 00:58:44 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:44 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:44 Registro AX: 8
+2024/05/04 00:58:44 Fetch
+2024/05/04 00:58:45 Instruccion jojo: EXIT
+2024/05/04 00:58:45 Ejecutando: EXIT
+2024/05/04 00:58:45 PCB:  18
+2024/05/04 00:58:45 Me llego un proceso desde kernel
+2024/05/04 00:58:45 Fetch
+2024/05/04 00:58:46 Instruccion jojo: SET AX 1
+
+2024/05/04 00:58:46 Ejecutando: SET AX 1
+
+2024/05/04 00:58:46 Registro BX: 0
+2024/05/04 00:58:46 Fetch
+2024/05/04 00:58:47 Instruccion jojo: SET BX 1
+
+2024/05/04 00:58:47 Ejecutando: SET BX 1
+
+2024/05/04 00:58:47 Registro BX: 1
+2024/05/04 00:58:47 Fetch
+2024/05/04 00:58:48 Instruccion jojo: SET CX 1
+
+2024/05/04 00:58:48 Ejecutando: SET CX 1
+
+2024/05/04 00:58:48 Registro BX: 1
+2024/05/04 00:58:48 Fetch
+2024/05/04 00:58:49 Instruccion jojo: SET DX 1
+
+2024/05/04 00:58:49 Ejecutando: SET DX 1
+
+2024/05/04 00:58:49 Registro BX: 1
+2024/05/04 00:58:49 Fetch
+2024/05/04 00:58:50 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:50 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:50 Registro AX: 2
+2024/05/04 00:58:50 Fetch
+2024/05/04 00:58:51 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:51 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:51 Registro AX: 2
+2024/05/04 00:58:51 Fetch
+2024/05/04 00:58:52 Instruccion jojo: EXIT
+2024/05/04 00:58:52 Ejecutando: EXIT
+2024/05/04 00:58:52 PCB:  6
+2024/05/04 00:58:52 Me llego un proceso desde kernel
+2024/05/04 00:58:52 Fetch
+2024/05/04 00:58:53 Instruccion jojo: SET AX 1
+
+2024/05/04 00:58:53 Ejecutando: SET AX 1
+
+2024/05/04 00:58:53 Registro BX: 0
+2024/05/04 00:58:53 Fetch
+2024/05/04 00:58:54 Instruccion jojo: SET BX 1
+
+2024/05/04 00:58:54 Ejecutando: SET BX 1
+
+2024/05/04 00:58:54 Registro BX: 1
+2024/05/04 00:58:54 Fetch
+2024/05/04 00:58:55 Instruccion jojo: SET CX 1
+
+2024/05/04 00:58:55 Ejecutando: SET CX 1
+
+2024/05/04 00:58:55 Registro BX: 1
+2024/05/04 00:58:55 Fetch
+2024/05/04 00:58:56 Instruccion jojo: SET DX 1
+
+2024/05/04 00:58:56 Ejecutando: SET DX 1
+
+2024/05/04 00:58:56 Registro BX: 1
+2024/05/04 00:58:56 Fetch
+2024/05/04 00:58:57 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:58:57 Ejecutando: SUM AX BX
+
+2024/05/04 00:58:57 Registro AX: 2
+2024/05/04 00:58:57 Fetch
+2024/05/04 00:58:58 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:58:58 Ejecutando: SUM CX DX
+
+2024/05/04 00:58:58 Registro AX: 2
+2024/05/04 00:58:58 Fetch
+2024/05/04 00:58:59 Instruccion jojo: EXIT
+2024/05/04 00:58:59 Ejecutando: EXIT
+2024/05/04 00:58:59 PCB:  6
+2024/05/04 00:58:59 Me llego un proceso desde kernel
+2024/05/04 00:58:59 Fetch
+2024/05/04 00:59:00 Instruccion jojo: SET AX 1
+
+2024/05/04 00:59:00 Ejecutando: SET AX 1
+
+2024/05/04 00:59:00 Registro BX: 0
+2024/05/04 00:59:00 Fetch
+2024/05/04 00:59:01 Instruccion jojo: SET BX 1
+
+2024/05/04 00:59:01 Ejecutando: SET BX 1
+
+2024/05/04 00:59:01 Registro BX: 1
+2024/05/04 00:59:01 Fetch
+2024/05/04 00:59:02 Instruccion jojo: SET CX 1
+
+2024/05/04 00:59:02 Ejecutando: SET CX 1
+
+2024/05/04 00:59:02 Registro BX: 1
+2024/05/04 00:59:02 Fetch
+2024/05/04 00:59:03 Instruccion jojo: SET DX 1
+
+2024/05/04 00:59:03 Ejecutando: SET DX 1
+
+2024/05/04 00:59:03 Registro BX: 1
+2024/05/04 00:59:03 Fetch
+2024/05/04 00:59:04 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:59:04 Ejecutando: SUM AX BX
+
+2024/05/04 00:59:04 Registro AX: 2
+2024/05/04 00:59:04 Fetch
+2024/05/04 00:59:05 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:59:05 Ejecutando: SUM CX DX
+
+2024/05/04 00:59:05 Registro AX: 2
+2024/05/04 00:59:05 Fetch
+2024/05/04 00:59:06 Instruccion jojo: EXIT
+2024/05/04 00:59:06 Ejecutando: EXIT
+2024/05/04 00:59:06 PCB:  6
+2024/05/04 00:59:06 Me llego un proceso desde kernel
+2024/05/04 00:59:06 Fetch
+2024/05/04 00:59:07 Instruccion jojo: SET AX 1
+
+2024/05/04 00:59:07 Ejecutando: SET AX 1
+
+2024/05/04 00:59:07 Registro BX: 0
+2024/05/04 00:59:07 Fetch
+2024/05/04 00:59:08 Instruccion jojo: SET BX 1
+
+2024/05/04 00:59:08 Ejecutando: SET BX 1
+
+2024/05/04 00:59:08 Registro BX: 1
+2024/05/04 00:59:08 Fetch
+2024/05/04 00:59:09 Instruccion jojo: SET CX 1
+
+2024/05/04 00:59:09 Ejecutando: SET CX 1
+
+2024/05/04 00:59:09 Registro BX: 1
+2024/05/04 00:59:09 Fetch
+2024/05/04 00:59:10 Instruccion jojo: SET DX 1
+
+2024/05/04 00:59:10 Ejecutando: SET DX 1
+
+2024/05/04 00:59:10 Registro BX: 1
+2024/05/04 00:59:10 Fetch
+2024/05/04 00:59:11 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:59:11 Ejecutando: SUM AX BX
+
+2024/05/04 00:59:11 Registro AX: 2
+2024/05/04 00:59:11 Fetch
+2024/05/04 00:59:12 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:59:12 Ejecutando: SUM CX DX
+
+2024/05/04 00:59:12 Registro AX: 2
+2024/05/04 00:59:12 Fetch
+2024/05/04 00:59:13 Instruccion jojo: EXIT
+2024/05/04 00:59:13 Ejecutando: EXIT
+2024/05/04 00:59:13 PCB:  6
+2024/05/04 00:59:13 Me llego un proceso desde kernel
+2024/05/04 00:59:13 Fetch
+2024/05/04 00:59:14 Instruccion jojo: SET AX 1
+
+2024/05/04 00:59:14 Ejecutando: SET AX 1
+
+2024/05/04 00:59:14 Registro BX: 0
+2024/05/04 00:59:14 Fetch
+2024/05/04 00:59:15 Instruccion jojo: SET BX 1
+
+2024/05/04 00:59:15 Ejecutando: SET BX 1
+
+2024/05/04 00:59:15 Registro BX: 1
+2024/05/04 00:59:15 Fetch
+2024/05/04 00:59:16 Instruccion jojo: SET CX 1
+
+2024/05/04 00:59:16 Ejecutando: SET CX 1
+
+2024/05/04 00:59:16 Registro BX: 1
+2024/05/04 00:59:16 Fetch
+2024/05/04 00:59:17 Instruccion jojo: SET DX 1
+
+2024/05/04 00:59:17 Ejecutando: SET DX 1
+
+2024/05/04 00:59:17 Registro BX: 1
+2024/05/04 00:59:17 Fetch
+2024/05/04 00:59:18 Instruccion jojo: SUM AX BX
+
+2024/05/04 00:59:18 Ejecutando: SUM AX BX
+
+2024/05/04 00:59:18 Registro AX: 2
+2024/05/04 00:59:18 Fetch
+2024/05/04 00:59:19 Instruccion jojo: SUM CX DX
+
+2024/05/04 00:59:19 Ejecutando: SUM CX DX
+
+2024/05/04 00:59:19 Registro AX: 2
+2024/05/04 00:59:19 Fetch
+2024/05/04 00:59:20 Instruccion jojo: EXIT
+2024/05/04 00:59:20 Ejecutando: EXIT
+2024/05/04 00:59:20 PCB:  6
+2024/05/04 01:02:19 Soy un log
+2024/05/04 01:02:19 Escuchando en puerto: :8003
+2024/05/04 01:02:39 Me llego un proceso desde kernel
+2024/05/04 01:02:39 Fetch
+2024/05/04 01:02:40 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:02:40 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:02:40 PCB:  0
+2024/05/04 01:04:10 Soy un log
+2024/05/04 01:04:10 Escuchando en puerto: :8003
+2024/05/04 01:04:21 Me llego un proceso desde kernel
+2024/05/04 01:04:21 Fetch
+2024/05/04 01:04:22 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:22 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:22 PCB:  0
+2024/05/04 01:04:25 Me llego un proceso desde kernel
+2024/05/04 01:04:25 Fetch
+2024/05/04 01:04:26 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:26 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:26 PCB:  0
+2024/05/04 01:04:29 Me llego un proceso desde kernel
+2024/05/04 01:04:29 Fetch
+2024/05/04 01:04:30 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:30 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:30 PCB:  0
+2024/05/04 01:04:33 Me llego un proceso desde kernel
+2024/05/04 01:04:33 Fetch
+2024/05/04 01:04:34 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:34 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:34 PCB:  0
+2024/05/04 01:04:37 Me llego un proceso desde kernel
+2024/05/04 01:04:37 Fetch
+2024/05/04 01:04:38 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:38 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:38 PCB:  0
+2024/05/04 01:04:41 Me llego un proceso desde kernel
+2024/05/04 01:04:41 Fetch
+2024/05/04 01:04:42 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:42 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:42 PCB:  0
+2024/05/04 01:04:45 Me llego un proceso desde kernel
+2024/05/04 01:04:45 Fetch
+2024/05/04 01:04:46 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:46 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:46 PCB:  0
+2024/05/04 01:04:49 Me llego un proceso desde kernel
+2024/05/04 01:04:49 Fetch
+2024/05/04 01:04:50 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:50 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:50 PCB:  0
+2024/05/04 01:04:53 Me llego un proceso desde kernel
+2024/05/04 01:04:53 Fetch
+2024/05/04 01:04:54 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:54 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:54 PCB:  0
+2024/05/04 01:04:57 Me llego un proceso desde kernel
+2024/05/04 01:04:57 Fetch
+2024/05/04 01:04:58 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:58 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:04:58 PCB:  0
+2024/05/04 01:05:01 Me llego un proceso desde kernel
+2024/05/04 01:05:01 Fetch
+2024/05/04 01:05:02 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:02 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:02 PCB:  0
+2024/05/04 01:05:05 Me llego un proceso desde kernel
+2024/05/04 01:05:05 Fetch
+2024/05/04 01:05:06 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:06 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:06 PCB:  0
+2024/05/04 01:05:09 Me llego un proceso desde kernel
+2024/05/04 01:05:09 Fetch
+2024/05/04 01:05:10 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:10 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:10 PCB:  0
+2024/05/04 01:05:13 Me llego un proceso desde kernel
+2024/05/04 01:05:13 Fetch
+2024/05/04 01:05:14 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:14 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:14 PCB:  0
+2024/05/04 01:05:17 Me llego un proceso desde kernel
+2024/05/04 01:05:17 Fetch
+2024/05/04 01:05:18 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:18 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:18 PCB:  0
+2024/05/04 01:05:21 Me llego un proceso desde kernel
+2024/05/04 01:05:21 Fetch
+2024/05/04 01:05:22 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:22 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:22 PCB:  0
+2024/05/04 01:05:25 Me llego un proceso desde kernel
+2024/05/04 01:05:25 Fetch
+2024/05/04 01:05:26 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:26 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:26 PCB:  0
+2024/05/04 01:05:29 Me llego un proceso desde kernel
+2024/05/04 01:05:29 Fetch
+2024/05/04 01:05:30 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:30 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:30 PCB:  0
+2024/05/04 01:05:33 Me llego un proceso desde kernel
+2024/05/04 01:05:33 Fetch
+2024/05/04 01:05:34 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:34 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:34 PCB:  0
+2024/05/04 01:05:37 Me llego un proceso desde kernel
+2024/05/04 01:05:37 Fetch
+2024/05/04 01:05:38 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:38 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:38 PCB:  0
+2024/05/04 01:05:41 Me llego un proceso desde kernel
+2024/05/04 01:05:41 Fetch
+2024/05/04 01:05:42 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:42 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:05:42 PCB:  0
+2024/05/04 01:12:03 Soy un log
+2024/05/04 01:12:03 Escuchando en puerto: :8003
+2024/05/04 01:12:10 Me llego un proceso desde kernel
+2024/05/04 01:12:10 Fetch
+2024/05/04 01:12:11 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:11 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:11 PCB:  1
+2024/05/04 01:12:14 Me llego un proceso desde kernel
+2024/05/04 01:12:14 Fetch
+2024/05/04 01:12:15 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:15 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:15 PCB:  2
+2024/05/04 01:12:18 Me llego un proceso desde kernel
+2024/05/04 01:12:18 Fetch
+2024/05/04 01:12:19 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:19 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/04 01:12:19 PCB:  3
+2024/05/04 01:12:22 Me llego un proceso desde kernel
+2024/05/04 01:12:22 Fetch
+2024/05/04 01:12:23 Instruccion jojo: EXIT
+2024/05/04 01:12:23 Ejecutando: EXIT
+2024/05/04 01:12:23 PCB:  3
+2024/05/04 01:43:19 Soy un log
+2024/05/04 01:43:19 Escuchando en puerto: :8003
+2024/05/04 01:44:36 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 01:44:36 Fetch
+2024/05/04 01:44:37 Instruccion jojo: SET AX 1
+
+2024/05/04 01:44:37 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 01:44:37 Ejecutando: SET AX 1
+
+2024/05/04 01:44:37 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 01:44:37 Fetch
+2024/05/04 01:44:38 INTERRUPCION DE PROCESO
+2024/05/04 01:44:38 Motivo:  QUANTUM
+2024/05/04 01:44:38 Instruccion jojo: SET BX 1
+
+2024/05/04 01:44:38 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 01:44:38 Ejecutando: SET BX 1
+
+2024/05/04 01:44:38 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 01:44:38 PCB:  2
+2024/05/04 01:44:38 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 01:44:38 Fetch
+2024/05/04 01:44:39 Instruccion jojo: SET AX 1
+
+2024/05/04 01:44:39 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 01:44:39 Ejecutando: SET AX 1
+
+2024/05/04 01:44:39 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 01:44:39 Fetch
+2024/05/04 01:44:40 Instruccion jojo: SET BX 1
+
+2024/05/04 01:44:40 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 01:44:40 Ejecutando: SET BX 1
+
+2024/05/04 01:44:40 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 01:44:40 Fetch
+2024/05/04 01:44:40 INTERRUPCION DE PROCESO
+2024/05/04 01:44:40 Motivo:  QUANTUM
+2024/05/04 01:44:41 Instruccion jojo: SET CX 1
+
+2024/05/04 01:44:41 PID: 1 - FETCH - Program Counter : 2
+2024/05/04 01:44:41 Ejecutando: SET CX 1
+
+2024/05/04 01:44:41 PID: 1 - Ejecutando: SET - CX 1
+2024/05/04 01:44:41 PCB:  3
+2024/05/04 01:44:41 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 01:44:41 Fetch
+2024/05/04 01:44:42 Instruccion jojo: SET AX 1
+
+2024/05/04 01:44:42 PID: 2 - FETCH - Program Counter : 0
+2024/05/04 01:44:42 Ejecutando: SET AX 1
+
+2024/05/04 01:44:42 PID: 2 - Ejecutando: SET - AX 1
+2024/05/04 01:44:42 Fetch
+2024/05/04 01:44:43 INTERRUPCION DE PROCESO
+2024/05/04 01:44:43 Motivo:  QUANTUM
+2024/05/04 01:44:43 Instruccion jojo: SET BX 1
+
+2024/05/04 01:44:43 PID: 2 - FETCH - Program Counter : 1
+2024/05/04 01:44:43 Ejecutando: SET BX 1
+
+2024/05/04 01:44:43 PID: 2 - Ejecutando: SET - BX 1
+2024/05/04 01:44:43 PCB:  2
+2024/05/04 01:57:47 Soy un log
+2024/05/04 01:57:47 Escuchando en puerto: :8003
+2024/05/04 01:57:56 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 01:57:56 Fetch
+2024/05/04 01:57:57 Instruccion jojo: SET AX 1
+
+2024/05/04 01:57:57 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 01:57:57 Ejecutando: SET AX 1
+
+2024/05/04 01:57:57 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 01:57:57 Fetch
+2024/05/04 01:57:58 INTERRUPCION DE PROCESO
+2024/05/04 01:57:58 Motivo:  QUANTUM
+2024/05/04 01:57:58 Instruccion jojo: SET BX 1
+
+2024/05/04 01:57:58 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 01:57:58 Ejecutando: SET BX 1
+
+2024/05/04 01:57:58 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 01:57:58 PCB:  2
+2024/05/04 02:01:29 Soy un log
+2024/05/04 02:01:29 Escuchando en puerto: :8003
+2024/05/04 02:01:40 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:01:40 Fetch
+2024/05/04 02:01:41 Instruccion jojo: SET AX 1
+
+2024/05/04 02:01:41 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:01:41 Ejecutando: SET AX 1
+
+2024/05/04 02:01:41 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:01:41 Fetch
+2024/05/04 02:01:42 INTERRUPCION DE PROCESO
+2024/05/04 02:01:42 Motivo:  QUANTUM
+2024/05/04 02:01:42 Instruccion jojo: SET BX 1
+
+2024/05/04 02:01:42 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:01:42 Ejecutando: SET BX 1
+
+2024/05/04 02:01:42 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:01:42 PCB:  2
+2024/05/04 02:05:00 Soy un log
+2024/05/04 02:05:00 Escuchando en puerto: :8003
+2024/05/04 02:05:09 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:05:09 Fetch
+2024/05/04 02:05:10 Instruccion jojo: SET AX 1
+
+2024/05/04 02:05:10 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:05:10 Ejecutando: SET AX 1
+
+2024/05/04 02:05:10 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:05:10 Fetch
+2024/05/04 02:05:11 INTERRUPCION DE PROCESO
+2024/05/04 02:05:11 Motivo:  QUANTUM
+2024/05/04 02:05:11 Instruccion jojo: SET BX 1
+
+2024/05/04 02:05:11 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:05:11 Ejecutando: SET BX 1
+
+2024/05/04 02:05:11 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:05:11 PCB:  2
+2024/05/04 02:07:52 Soy un log
+2024/05/04 02:07:52 Escuchando en puerto: :8003
+2024/05/04 02:08:02 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:08:02 Fetch
+2024/05/04 02:08:03 Instruccion jojo: SET AX 1
+
+2024/05/04 02:08:03 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:08:03 Ejecutando: SET AX 1
+
+2024/05/04 02:08:03 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:08:03 Fetch
+2024/05/04 02:08:04 INTERRUPCION DE PROCESO
+2024/05/04 02:08:04 Motivo:  QUANTUM
+2024/05/04 02:08:04 Instruccion jojo: SET BX 1
+
+2024/05/04 02:08:04 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:08:04 Ejecutando: SET BX 1
+
+2024/05/04 02:08:04 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:08:04 PCB:  2
+2024/05/04 02:12:40 Soy un log
+2024/05/04 02:12:40 Escuchando en puerto: :8003
+2024/05/04 02:13:00 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:13:00 Fetch
+2024/05/04 02:13:01 Instruccion jojo: SET AX 1
+
+2024/05/04 02:13:01 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:13:01 Ejecutando: SET AX 1
+
+2024/05/04 02:13:01 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:13:01 Fetch
+2024/05/04 02:13:02 INTERRUPCION DE PROCESO
+2024/05/04 02:13:02 Motivo:  QUANTUM
+2024/05/04 02:13:02 Instruccion jojo: SET BX 1
+
+2024/05/04 02:13:02 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:13:02 Ejecutando: SET BX 1
+
+2024/05/04 02:13:02 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:13:02 PCB:  2
+2024/05/04 02:16:53 Soy un log
+2024/05/04 02:16:53 Escuchando en puerto: :8003
+2024/05/04 02:17:08 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:17:08 Fetch
+2024/05/04 02:17:09 Instruccion jojo: SET AX 1
+
+2024/05/04 02:17:09 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:17:09 Ejecutando: SET AX 1
+
+2024/05/04 02:17:09 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:17:09 Fetch
+2024/05/04 02:17:10 Instruccion jojo: SET BX 1
+
+2024/05/04 02:17:10 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:17:10 Ejecutando: SET BX 1
+
+2024/05/04 02:17:10 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:17:10 Fetch
+2024/05/04 02:17:11 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:11 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 02:17:11 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:11 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:11 Registro AX: 2
+2024/05/04 02:17:11 Fetch
+2024/05/04 02:17:12 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:12 PID: 0 - FETCH - Program Counter : 3
+2024/05/04 02:17:12 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:12 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:12 Registro AX: 3
+2024/05/04 02:17:12 Fetch
+2024/05/04 02:17:13 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:13 PID: 0 - FETCH - Program Counter : 4
+2024/05/04 02:17:13 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:13 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:13 Registro AX: 4
+2024/05/04 02:17:13 Fetch
+2024/05/04 02:17:14 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:14 PID: 0 - FETCH - Program Counter : 5
+2024/05/04 02:17:14 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:14 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:14 Registro AX: 5
+2024/05/04 02:17:14 Fetch
+2024/05/04 02:17:15 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:15 PID: 0 - FETCH - Program Counter : 6
+2024/05/04 02:17:15 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:15 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:15 Registro AX: 6
+2024/05/04 02:17:15 Fetch
+2024/05/04 02:17:16 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:16 PID: 0 - FETCH - Program Counter : 7
+2024/05/04 02:17:16 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:16 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:16 Registro AX: 7
+2024/05/04 02:17:16 Fetch
+2024/05/04 02:17:17 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:17 PID: 0 - FETCH - Program Counter : 8
+2024/05/04 02:17:17 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:17 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:17 Registro AX: 8
+2024/05/04 02:17:17 Fetch
+2024/05/04 02:17:18 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:18 PID: 0 - FETCH - Program Counter : 9
+2024/05/04 02:17:18 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:18 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:18 Registro AX: 9
+2024/05/04 02:17:18 Fetch
+2024/05/04 02:17:19 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:19 PID: 0 - FETCH - Program Counter : 10
+2024/05/04 02:17:19 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:19 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:19 Registro AX: 10
+2024/05/04 02:17:19 Fetch
+2024/05/04 02:17:20 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:20 PID: 0 - FETCH - Program Counter : 11
+2024/05/04 02:17:20 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:20 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:20 Registro AX: 11
+2024/05/04 02:17:20 Fetch
+2024/05/04 02:17:21 Instruccion jojo: SET CX 1
+
+2024/05/04 02:17:21 PID: 0 - FETCH - Program Counter : 12
+2024/05/04 02:17:21 Ejecutando: SET CX 1
+
+2024/05/04 02:17:21 PID: 0 - Ejecutando: SET - CX 1
+2024/05/04 02:17:21 Fetch
+2024/05/04 02:17:22 Instruccion jojo: SET DX 1
+
+2024/05/04 02:17:22 PID: 0 - FETCH - Program Counter : 13
+2024/05/04 02:17:22 Ejecutando: SET DX 1
+
+2024/05/04 02:17:22 PID: 0 - Ejecutando: SET - DX 1
+2024/05/04 02:17:22 Fetch
+2024/05/04 02:17:23 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:23 PID: 0 - FETCH - Program Counter : 14
+2024/05/04 02:17:23 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:23 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:23 Registro AX: 11
+2024/05/04 02:17:23 Fetch
+2024/05/04 02:17:24 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:24 PID: 0 - FETCH - Program Counter : 15
+2024/05/04 02:17:24 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:24 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:24 Registro AX: 11
+2024/05/04 02:17:24 Fetch
+2024/05/04 02:17:25 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:25 PID: 0 - FETCH - Program Counter : 16
+2024/05/04 02:17:25 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:25 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:25 Registro AX: 11
+2024/05/04 02:17:25 Fetch
+2024/05/04 02:17:26 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:26 PID: 0 - FETCH - Program Counter : 17
+2024/05/04 02:17:26 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:26 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:26 Registro AX: 11
+2024/05/04 02:17:26 Fetch
+2024/05/04 02:17:27 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:27 PID: 0 - FETCH - Program Counter : 18
+2024/05/04 02:17:27 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:27 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:27 Registro AX: 11
+2024/05/04 02:17:27 Fetch
+2024/05/04 02:17:28 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:28 PID: 0 - FETCH - Program Counter : 19
+2024/05/04 02:17:28 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:28 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:28 Registro AX: 11
+2024/05/04 02:17:28 Fetch
+2024/05/04 02:17:29 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:29 PID: 0 - FETCH - Program Counter : 20
+2024/05/04 02:17:29 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:29 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:29 Registro AX: 11
+2024/05/04 02:17:29 Fetch
+2024/05/04 02:17:30 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:30 PID: 0 - FETCH - Program Counter : 21
+2024/05/04 02:17:30 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:30 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:30 Registro AX: 11
+2024/05/04 02:17:30 Fetch
+2024/05/04 02:17:31 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:31 PID: 0 - FETCH - Program Counter : 22
+2024/05/04 02:17:31 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:31 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:31 Registro AX: 11
+2024/05/04 02:17:31 Fetch
+2024/05/04 02:17:32 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:32 PID: 0 - FETCH - Program Counter : 23
+2024/05/04 02:17:32 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:32 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:32 Registro AX: 11
+2024/05/04 02:17:32 Fetch
+2024/05/04 02:17:33 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:33 PID: 0 - FETCH - Program Counter : 24
+2024/05/04 02:17:33 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:33 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:33 Registro AX: 11
+2024/05/04 02:17:33 Fetch
+2024/05/04 02:17:34 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:34 PID: 0 - FETCH - Program Counter : 25
+2024/05/04 02:17:34 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:34 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:34 Registro AX: 11
+2024/05/04 02:17:34 Fetch
+2024/05/04 02:17:35 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:35 PID: 0 - FETCH - Program Counter : 26
+2024/05/04 02:17:35 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:35 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:35 Registro AX: 11
+2024/05/04 02:17:35 Fetch
+2024/05/04 02:17:36 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:36 PID: 0 - FETCH - Program Counter : 27
+2024/05/04 02:17:36 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:36 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:36 Registro AX: 11
+2024/05/04 02:17:36 Fetch
+2024/05/04 02:17:37 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:37 PID: 0 - FETCH - Program Counter : 28
+2024/05/04 02:17:37 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:37 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:37 Registro AX: 11
+2024/05/04 02:17:37 Fetch
+2024/05/04 02:17:38 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:38 PID: 0 - FETCH - Program Counter : 29
+2024/05/04 02:17:38 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:38 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:38 Registro AX: 11
+2024/05/04 02:17:38 Fetch
+2024/05/04 02:17:39 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:39 PID: 0 - FETCH - Program Counter : 30
+2024/05/04 02:17:39 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:39 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:39 Registro AX: 11
+2024/05/04 02:17:39 Fetch
+2024/05/04 02:17:40 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:40 PID: 0 - FETCH - Program Counter : 31
+2024/05/04 02:17:40 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:40 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:40 Registro AX: 11
+2024/05/04 02:17:40 Fetch
+2024/05/04 02:17:41 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:41 PID: 0 - FETCH - Program Counter : 32
+2024/05/04 02:17:41 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:41 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:41 Registro AX: 11
+2024/05/04 02:17:41 Fetch
+2024/05/04 02:17:42 Instruccion jojo: SUM BX DX
+
+2024/05/04 02:17:42 PID: 0 - FETCH - Program Counter : 33
+2024/05/04 02:17:42 Ejecutando: SUM BX DX
+
+2024/05/04 02:17:42 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 02:17:42 Registro AX: 11
+2024/05/04 02:17:42 Fetch
+2024/05/04 02:17:43 Instruccion jojo: EXIT
+2024/05/04 02:17:43 PID: 0 - FETCH - Program Counter : 34
+2024/05/04 02:17:43 Ejecutando: EXIT
+2024/05/04 02:17:43 PCB:  34
+2024/05/04 02:17:43 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:17:43 Fetch
+2024/05/04 02:17:44 Instruccion jojo: SET AX 1
+
+2024/05/04 02:17:44 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 02:17:44 Ejecutando: SET AX 1
+
+2024/05/04 02:17:44 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 02:17:44 Fetch
+2024/05/04 02:17:45 Instruccion jojo: SET BX 1
+
+2024/05/04 02:17:45 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 02:17:45 Ejecutando: SET BX 1
+
+2024/05/04 02:17:45 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 02:17:45 Fetch
+2024/05/04 02:17:46 Instruccion jojo: SET CX 1
+
+2024/05/04 02:17:46 PID: 1 - FETCH - Program Counter : 2
+2024/05/04 02:17:46 Ejecutando: SET CX 1
+
+2024/05/04 02:17:46 PID: 1 - Ejecutando: SET - CX 1
+2024/05/04 02:17:46 Fetch
+2024/05/04 02:17:47 Instruccion jojo: SET DX 1
+
+2024/05/04 02:17:47 PID: 1 - FETCH - Program Counter : 3
+2024/05/04 02:17:47 Ejecutando: SET DX 1
+
+2024/05/04 02:17:47 PID: 1 - Ejecutando: SET - DX 1
+2024/05/04 02:17:47 Fetch
+2024/05/04 02:17:48 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:48 PID: 1 - FETCH - Program Counter : 4
+2024/05/04 02:17:48 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:48 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:48 Registro AX: 2
+2024/05/04 02:17:48 Fetch
+2024/05/04 02:17:50 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:50 PID: 1 - FETCH - Program Counter : 5
+2024/05/04 02:17:50 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:50 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:50 Registro AX: 2
+2024/05/04 02:17:50 Fetch
+2024/05/04 02:17:51 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:51 PID: 1 - FETCH - Program Counter : 6
+2024/05/04 02:17:51 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:51 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:51 Registro AX: 3
+2024/05/04 02:17:51 Fetch
+2024/05/04 02:17:52 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:52 PID: 1 - FETCH - Program Counter : 7
+2024/05/04 02:17:52 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:52 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:52 Registro AX: 3
+2024/05/04 02:17:52 Fetch
+2024/05/04 02:17:53 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:53 PID: 1 - FETCH - Program Counter : 8
+2024/05/04 02:17:53 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:53 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:53 Registro AX: 4
+2024/05/04 02:17:53 Fetch
+2024/05/04 02:17:54 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:54 PID: 1 - FETCH - Program Counter : 9
+2024/05/04 02:17:54 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:54 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:54 Registro AX: 4
+2024/05/04 02:17:54 Fetch
+2024/05/04 02:17:55 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:55 PID: 1 - FETCH - Program Counter : 10
+2024/05/04 02:17:55 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:55 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:55 Registro AX: 5
+2024/05/04 02:17:55 Fetch
+2024/05/04 02:17:56 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:56 PID: 1 - FETCH - Program Counter : 11
+2024/05/04 02:17:56 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:56 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:56 Registro AX: 5
+2024/05/04 02:17:56 Fetch
+2024/05/04 02:17:57 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:57 PID: 1 - FETCH - Program Counter : 12
+2024/05/04 02:17:57 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:57 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:57 Registro AX: 6
+2024/05/04 02:17:57 Fetch
+2024/05/04 02:17:58 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:17:58 PID: 1 - FETCH - Program Counter : 13
+2024/05/04 02:17:58 Ejecutando: SUM CX DX
+
+2024/05/04 02:17:58 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:17:58 Registro AX: 6
+2024/05/04 02:17:58 Fetch
+2024/05/04 02:17:59 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:17:59 PID: 1 - FETCH - Program Counter : 14
+2024/05/04 02:17:59 Ejecutando: SUM AX BX
+
+2024/05/04 02:17:59 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:17:59 Registro AX: 7
+2024/05/04 02:17:59 Fetch
+2024/05/04 02:18:00 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:18:00 PID: 1 - FETCH - Program Counter : 15
+2024/05/04 02:18:00 Ejecutando: SUM CX DX
+
+2024/05/04 02:18:00 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:18:00 Registro AX: 7
+2024/05/04 02:18:00 Fetch
+2024/05/04 02:18:01 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:18:01 PID: 1 - FETCH - Program Counter : 16
+2024/05/04 02:18:01 Ejecutando: SUM AX BX
+
+2024/05/04 02:18:01 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:18:01 Registro AX: 8
+2024/05/04 02:18:01 Fetch
+2024/05/04 02:18:02 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:18:02 PID: 1 - FETCH - Program Counter : 17
+2024/05/04 02:18:02 Ejecutando: SUM CX DX
+
+2024/05/04 02:18:02 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:18:02 Registro AX: 8
+2024/05/04 02:18:02 Fetch
+2024/05/04 02:18:03 Instruccion jojo: EXIT
+2024/05/04 02:18:03 PID: 1 - FETCH - Program Counter : 18
+2024/05/04 02:18:03 Ejecutando: EXIT
+2024/05/04 02:18:03 PCB:  18
+2024/05/04 02:18:03 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:18:03 Fetch
+2024/05/04 02:18:04 Instruccion jojo: EXIT
+2024/05/04 02:18:04 PID: 1 - FETCH - Program Counter : 18
+2024/05/04 02:18:04 Ejecutando: EXIT
+2024/05/04 02:18:04 PCB:  18
+2024/05/04 02:22:24 Soy un log
+2024/05/04 02:22:24 Escuchando en puerto: :8003
+2024/05/04 02:22:39 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:22:39 Fetch
+2024/05/04 02:22:40 Instruccion jojo: SET AX 1
+
+2024/05/04 02:22:40 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:22:40 Ejecutando: SET AX 1
+
+2024/05/04 02:22:40 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:22:40 Fetch
+2024/05/04 02:22:41 INTERRUPCION DE PROCESO
+2024/05/04 02:22:41 Motivo:  QUANTUM
+2024/05/04 02:22:41 Instruccion jojo: SET BX 1
+
+2024/05/04 02:22:41 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:22:41 Ejecutando: SET BX 1
+
+2024/05/04 02:22:41 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:22:41 PCB:  2
+2024/05/04 02:24:57 Soy un log
+2024/05/04 02:24:57 Escuchando en puerto: :8003
+2024/05/04 02:25:13 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:25:13 Fetch
+2024/05/04 02:25:14 Instruccion jojo: SET AX 1
+
+2024/05/04 02:25:14 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:25:14 Ejecutando: SET AX 1
+
+2024/05/04 02:25:14 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:25:14 Fetch
+2024/05/04 02:25:15 Instruccion jojo: SET BX 1
+
+2024/05/04 02:25:15 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:25:15 Ejecutando: SET BX 1
+
+2024/05/04 02:25:15 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:25:15 Fetch
+2024/05/04 02:25:15 INTERRUPCION DE PROCESO
+2024/05/04 02:25:15 Motivo:  QUANTUM
+2024/05/04 02:25:16 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:25:16 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 02:25:16 Ejecutando: SUM AX BX
+
+2024/05/04 02:25:16 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:25:16 Registro AX: 2
+2024/05/04 02:25:16 PCB:  3
+2024/05/04 02:26:07 Soy un log
+2024/05/04 02:26:07 Escuchando en puerto: :8003
+2024/05/04 02:26:26 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:26:26 Fetch
+2024/05/04 02:26:27 Instruccion jojo: SET AX 1
+
+2024/05/04 02:26:27 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:26:27 Ejecutando: SET AX 1
+
+2024/05/04 02:26:27 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:26:27 Fetch
+2024/05/04 02:26:28 INTERRUPCION DE PROCESO
+2024/05/04 02:26:28 Motivo:  QUANTUM
+2024/05/04 02:26:28 Instruccion jojo: SET BX 1
+
+2024/05/04 02:26:28 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:26:28 Ejecutando: SET BX 1
+
+2024/05/04 02:26:28 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:26:28 PCB:  2
+2024/05/04 02:28:07 Soy un log
+2024/05/04 02:28:07 Escuchando en puerto: :8003
+2024/05/04 02:28:23 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:28:23 Fetch
+2024/05/04 02:28:24 Instruccion jojo: SET AX 1
+
+2024/05/04 02:28:24 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:28:24 Ejecutando: SET AX 1
+
+2024/05/04 02:28:24 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:28:24 Fetch
+2024/05/04 02:28:25 INTERRUPCION DE PROCESO
+2024/05/04 02:28:25 Motivo:  QUANTUM
+2024/05/04 02:28:25 Instruccion jojo: SET BX 1
+
+2024/05/04 02:28:25 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:28:25 Ejecutando: SET BX 1
+
+2024/05/04 02:28:25 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:28:25 PCB:  2
+2024/05/04 02:28:27 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:28:27 Fetch
+2024/05/04 02:28:28 Instruccion jojo: SET AX 1
+
+2024/05/04 02:28:28 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 02:28:28 Ejecutando: SET AX 1
+
+2024/05/04 02:28:28 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 02:28:28 Fetch
+2024/05/04 02:28:29 INTERRUPCION DE PROCESO
+2024/05/04 02:28:29 Motivo:  QUANTUM
+2024/05/04 02:28:29 Instruccion jojo: SET BX 1
+
+2024/05/04 02:28:29 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 02:28:29 Ejecutando: SET BX 1
+
+2024/05/04 02:28:29 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 02:28:29 PCB:  2
+2024/05/04 02:28:31 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:28:31 Fetch
+2024/05/04 02:28:32 Instruccion jojo: SET AX 1
+
+2024/05/04 02:28:32 PID: 2 - FETCH - Program Counter : 0
+2024/05/04 02:28:32 Ejecutando: SET AX 1
+
+2024/05/04 02:28:32 PID: 2 - Ejecutando: SET - AX 1
+2024/05/04 02:28:32 Fetch
+2024/05/04 02:28:33 Instruccion jojo: SET BX 1
+
+2024/05/04 02:28:33 PID: 2 - FETCH - Program Counter : 1
+2024/05/04 02:28:33 Ejecutando: SET BX 1
+
+2024/05/04 02:28:33 PID: 2 - Ejecutando: SET - BX 1
+2024/05/04 02:28:33 Fetch
+2024/05/04 02:28:33 INTERRUPCION DE PROCESO
+2024/05/04 02:28:33 Motivo:  QUANTUM
+2024/05/04 02:28:34 Instruccion jojo: SET CX 1
+
+2024/05/04 02:28:34 PID: 2 - FETCH - Program Counter : 2
+2024/05/04 02:28:34 Ejecutando: SET CX 1
+
+2024/05/04 02:28:34 PID: 2 - Ejecutando: SET - CX 1
+2024/05/04 02:28:34 PCB:  3
+2024/05/04 02:30:01 Soy un log
+2024/05/04 02:30:01 Escuchando en puerto: :8003
+2024/05/04 02:30:17 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:30:17 Fetch
+2024/05/04 02:30:18 Instruccion jojo: SET AX 1
+
+2024/05/04 02:30:18 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:30:18 Ejecutando: SET AX 1
+
+2024/05/04 02:30:18 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:30:18 Fetch
+2024/05/04 02:30:19 INTERRUPCION DE PROCESO
+2024/05/04 02:30:19 Motivo:  QUANTUM
+2024/05/04 02:30:19 Instruccion jojo: SET BX 1
+
+2024/05/04 02:30:19 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:30:19 Ejecutando: SET BX 1
+
+2024/05/04 02:30:19 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:30:19 PCB:  2
+2024/05/04 02:39:07 Soy un log
+2024/05/04 02:39:07 Escuchando en puerto: :8003
+2024/05/04 02:39:13 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:39:13 Fetch
+2024/05/04 02:39:14 Instruccion jojo: SET AX 1
+
+2024/05/04 02:39:14 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:39:14 Ejecutando: SET AX 1
+
+2024/05/04 02:39:14 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:39:14 Fetch
+2024/05/04 02:39:15 INTERRUPCION DE PROCESO
+2024/05/04 02:39:15 Motivo:  QUANTUM
+2024/05/04 02:39:15 Instruccion jojo: SET BX 1
+
+2024/05/04 02:39:15 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:39:15 Ejecutando: SET BX 1
+
+2024/05/04 02:39:15 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:39:15 PCB:  2
+2024/05/04 02:39:18 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:39:18 Fetch
+2024/05/04 02:39:19 Instruccion jojo: SET CX 1
+
+2024/05/04 02:39:19 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 02:39:19 Ejecutando: SET CX 1
+
+2024/05/04 02:39:19 PID: 0 - Ejecutando: SET - CX 1
+2024/05/04 02:39:19 Fetch
+2024/05/04 02:39:20 INTERRUPCION DE PROCESO
+2024/05/04 02:39:20 Motivo:  QUANTUM
+2024/05/04 02:39:21 Instruccion jojo: SET DX 1
+
+2024/05/04 02:39:21 PID: 0 - FETCH - Program Counter : 3
+2024/05/04 02:39:21 Ejecutando: SET DX 1
+
+2024/05/04 02:39:21 PID: 0 - Ejecutando: SET - DX 1
+2024/05/04 02:39:21 PCB:  4
+2024/05/04 02:39:24 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:39:24 Fetch
+2024/05/04 02:39:25 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:39:25 PID: 0 - FETCH - Program Counter : 4
+2024/05/04 02:39:25 Ejecutando: SUM AX BX
+
+2024/05/04 02:39:25 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:39:25 Registro AX: 2
+2024/05/04 02:39:25 Fetch
+2024/05/04 02:39:26 INTERRUPCION DE PROCESO
+2024/05/04 02:39:26 Motivo:  QUANTUM
+2024/05/04 02:39:26 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:39:26 PID: 0 - FETCH - Program Counter : 5
+2024/05/04 02:39:26 Ejecutando: SUM CX DX
+
+2024/05/04 02:39:26 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 02:39:26 Registro AX: 2
+2024/05/04 02:39:26 PCB:  6
+2024/05/04 02:39:29 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:39:29 Fetch
+2024/05/04 02:39:30 Instruccion jojo: EXIT
+2024/05/04 02:39:30 PID: 0 - FETCH - Program Counter : 6
+2024/05/04 02:39:30 Ejecutando: EXIT
+2024/05/04 02:39:30 PCB:  6
+2024/05/04 02:39:31 INTERRUPCION DE PROCESO
+2024/05/04 02:39:31 Motivo:  QUANTUM
+2024/05/04 02:40:39 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:40:39 Fetch
+2024/05/04 02:40:40 Instruccion jojo: SET AX 1
+
+2024/05/04 02:40:40 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 02:40:40 Ejecutando: SET AX 1
+
+2024/05/04 02:40:40 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 02:40:40 Fetch
+2024/05/04 02:40:41 INTERRUPCION DE PROCESO
+2024/05/04 02:40:41 Motivo:  QUANTUM
+2024/05/04 02:40:41 Instruccion jojo: SET BX 1
+
+2024/05/04 02:40:41 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 02:40:41 Ejecutando: SET BX 1
+
+2024/05/04 02:40:41 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 02:40:41 PCB:  2
+2024/05/04 02:40:44 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:40:44 Fetch
+2024/05/04 02:40:45 Instruccion jojo: SET CX 1
+
+2024/05/04 02:40:45 PID: 1 - FETCH - Program Counter : 2
+2024/05/04 02:40:45 Ejecutando: SET CX 1
+
+2024/05/04 02:40:45 PID: 1 - Ejecutando: SET - CX 1
+2024/05/04 02:40:45 Fetch
+2024/05/04 02:40:46 INTERRUPCION DE PROCESO
+2024/05/04 02:40:46 Motivo:  QUANTUM
+2024/05/04 02:40:46 Instruccion jojo: SET DX 1
+
+2024/05/04 02:40:46 PID: 1 - FETCH - Program Counter : 3
+2024/05/04 02:40:46 Ejecutando: SET DX 1
+
+2024/05/04 02:40:46 PID: 1 - Ejecutando: SET - DX 1
+2024/05/04 02:40:46 PCB:  4
+2024/05/04 02:40:49 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:40:49 Fetch
+2024/05/04 02:40:50 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:40:50 PID: 1 - FETCH - Program Counter : 4
+2024/05/04 02:40:50 Ejecutando: SUM AX BX
+
+2024/05/04 02:40:50 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 02:40:50 Registro AX: 2
+2024/05/04 02:40:50 Fetch
+2024/05/04 02:40:51 INTERRUPCION DE PROCESO
+2024/05/04 02:40:51 Motivo:  QUANTUM
+2024/05/04 02:40:51 Instruccion jojo: SUM CX DX
+
+2024/05/04 02:40:51 PID: 1 - FETCH - Program Counter : 5
+2024/05/04 02:40:51 Ejecutando: SUM CX DX
+
+2024/05/04 02:40:51 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 02:40:51 Registro AX: 2
+2024/05/04 02:40:51 PCB:  6
+2024/05/04 02:40:54 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:40:54 Fetch
+2024/05/04 02:40:55 Instruccion jojo: EXIT
+2024/05/04 02:40:55 PID: 1 - FETCH - Program Counter : 6
+2024/05/04 02:40:55 Ejecutando: EXIT
+2024/05/04 02:40:55 PCB:  6
+2024/05/04 02:40:56 INTERRUPCION DE PROCESO
+2024/05/04 02:40:56 Motivo:  QUANTUM
+2024/05/04 02:41:09 Soy un log
+2024/05/04 02:41:09 Escuchando en puerto: :8003
+2024/05/04 02:41:24 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:41:24 Fetch
+2024/05/04 02:41:25 Instruccion jojo: SET AX 1
+
+2024/05/04 02:41:25 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:41:25 Ejecutando: SET AX 1
+
+2024/05/04 02:41:25 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:41:25 Fetch
+2024/05/04 02:41:26 Instruccion jojo: SET BX 1
+
+2024/05/04 02:41:26 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:41:26 Ejecutando: SET BX 1
+
+2024/05/04 02:41:26 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:41:26 Fetch
+2024/05/04 02:41:26 INTERRUPCION DE PROCESO
+2024/05/04 02:41:26 Motivo:  QUANTUM
+2024/05/04 02:41:27 Instruccion jojo: SUM AX BX
+
+2024/05/04 02:41:27 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 02:41:27 Ejecutando: SUM AX BX
+
+2024/05/04 02:41:27 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 02:41:27 Registro AX: 2
+2024/05/04 02:41:27 PCB:  3
+2024/05/04 02:56:40 Soy un log
+2024/05/04 02:56:40 Escuchando en puerto: :8003
+2024/05/04 02:56:53 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 02:56:53 Fetch
+2024/05/04 02:56:54 Instruccion jojo: SET AX 1
+
+2024/05/04 02:56:54 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 02:56:54 Ejecutando: SET AX 1
+
+2024/05/04 02:56:54 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 02:56:54 Fetch
+2024/05/04 02:56:55 INTERRUPCION DE PROCESO
+2024/05/04 02:56:55 Motivo:  QUANTUM
+2024/05/04 02:56:55 Instruccion jojo: SET BX 1
+
+2024/05/04 02:56:55 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 02:56:55 Ejecutando: SET BX 1
+
+2024/05/04 02:56:55 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 02:56:55 PCB:  2
+2024/05/04 03:02:14 Soy un log
+2024/05/04 03:02:14 Escuchando en puerto: :8003
+2024/05/04 03:02:29 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:29 Fetch
+2024/05/04 03:02:30 Instruccion jojo: SET AX 1
+
+2024/05/04 03:02:30 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 03:02:30 Ejecutando: SET AX 1
+
+2024/05/04 03:02:30 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 03:02:30 Fetch
+2024/05/04 03:02:31 INTERRUPCION DE PROCESO
+2024/05/04 03:02:31 Motivo:  QUANTUM
+2024/05/04 03:02:31 Instruccion jojo: SET BX 1
+
+2024/05/04 03:02:31 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 03:02:31 Ejecutando: SET BX 1
+
+2024/05/04 03:02:31 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 03:02:31 PCB:  2
+2024/05/04 03:02:33 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:33 Fetch
+2024/05/04 03:02:34 Instruccion jojo: SET AX 1
+
+2024/05/04 03:02:34 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 03:02:34 Ejecutando: SET AX 1
+
+2024/05/04 03:02:34 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 03:02:34 Fetch
+2024/05/04 03:02:35 INTERRUPCION DE PROCESO
+2024/05/04 03:02:35 Motivo:  QUANTUM
+2024/05/04 03:02:35 Instruccion jojo: SET BX 1
+
+2024/05/04 03:02:35 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 03:02:35 Ejecutando: SET BX 1
+
+2024/05/04 03:02:35 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 03:02:35 PCB:  2
+2024/05/04 03:02:37 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:37 Fetch
+2024/05/04 03:02:38 Instruccion jojo: SET AX 1
+
+2024/05/04 03:02:38 PID: 2 - FETCH - Program Counter : 0
+2024/05/04 03:02:38 Ejecutando: SET AX 1
+
+2024/05/04 03:02:38 PID: 2 - Ejecutando: SET - AX 1
+2024/05/04 03:02:38 Fetch
+2024/05/04 03:02:39 INTERRUPCION DE PROCESO
+2024/05/04 03:02:39 Motivo:  QUANTUM
+2024/05/04 03:02:39 Instruccion jojo: SET BX 1
+
+2024/05/04 03:02:39 PID: 2 - FETCH - Program Counter : 1
+2024/05/04 03:02:39 Ejecutando: SET BX 1
+
+2024/05/04 03:02:39 PID: 2 - Ejecutando: SET - BX 1
+2024/05/04 03:02:39 PCB:  2
+2024/05/04 03:02:41 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:41 Fetch
+2024/05/04 03:02:42 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:02:42 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 03:02:42 Ejecutando: SUM AX BX
+
+2024/05/04 03:02:42 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:02:42 Registro AX: 2
+2024/05/04 03:02:42 Fetch
+2024/05/04 03:02:43 INTERRUPCION DE PROCESO
+2024/05/04 03:02:43 Motivo:  QUANTUM
+2024/05/04 03:02:43 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:02:43 PID: 0 - FETCH - Program Counter : 3
+2024/05/04 03:02:43 Ejecutando: SUM AX BX
+
+2024/05/04 03:02:43 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:02:43 Registro AX: 3
+2024/05/04 03:02:43 PCB:  4
+2024/05/04 03:02:45 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:45 Fetch
+2024/05/04 03:02:46 Instruccion jojo: SET CX 1
+
+2024/05/04 03:02:46 PID: 1 - FETCH - Program Counter : 2
+2024/05/04 03:02:46 Ejecutando: SET CX 1
+
+2024/05/04 03:02:46 PID: 1 - Ejecutando: SET - CX 1
+2024/05/04 03:02:46 Fetch
+2024/05/04 03:02:47 INTERRUPCION DE PROCESO
+2024/05/04 03:02:47 Motivo:  QUANTUM
+2024/05/04 03:02:47 Instruccion jojo: SET DX 1
+
+2024/05/04 03:02:47 PID: 1 - FETCH - Program Counter : 3
+2024/05/04 03:02:47 Ejecutando: SET DX 1
+
+2024/05/04 03:02:47 PID: 1 - Ejecutando: SET - DX 1
+2024/05/04 03:02:47 PCB:  4
+2024/05/04 03:02:49 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:49 Fetch
+2024/05/04 03:02:50 Instruccion jojo: SET CX 1
+
+2024/05/04 03:02:50 PID: 2 - FETCH - Program Counter : 2
+2024/05/04 03:02:50 Ejecutando: SET CX 1
+
+2024/05/04 03:02:50 PID: 2 - Ejecutando: SET - CX 1
+2024/05/04 03:02:50 Fetch
+2024/05/04 03:02:51 INTERRUPCION DE PROCESO
+2024/05/04 03:02:51 Motivo:  QUANTUM
+2024/05/04 03:02:51 Instruccion jojo: SET DX 1
+
+2024/05/04 03:02:51 PID: 2 - FETCH - Program Counter : 3
+2024/05/04 03:02:51 Ejecutando: SET DX 1
+
+2024/05/04 03:02:51 PID: 2 - Ejecutando: SET - DX 1
+2024/05/04 03:02:51 PCB:  4
+2024/05/04 03:02:53 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:53 Fetch
+2024/05/04 03:02:54 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:02:54 PID: 0 - FETCH - Program Counter : 4
+2024/05/04 03:02:54 Ejecutando: SUM AX BX
+
+2024/05/04 03:02:54 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:02:54 Registro AX: 4
+2024/05/04 03:02:54 Fetch
+2024/05/04 03:02:55 INTERRUPCION DE PROCESO
+2024/05/04 03:02:55 Motivo:  QUANTUM
+2024/05/04 03:02:55 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:02:55 PID: 0 - FETCH - Program Counter : 5
+2024/05/04 03:02:55 Ejecutando: SUM AX BX
+
+2024/05/04 03:02:55 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:02:55 Registro AX: 5
+2024/05/04 03:02:55 PCB:  6
+2024/05/04 03:02:57 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:02:57 Fetch
+2024/05/04 03:02:58 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:02:58 PID: 1 - FETCH - Program Counter : 4
+2024/05/04 03:02:58 Ejecutando: SUM AX BX
+
+2024/05/04 03:02:58 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:02:58 Registro AX: 2
+2024/05/04 03:02:58 Fetch
+2024/05/04 03:02:59 INTERRUPCION DE PROCESO
+2024/05/04 03:02:59 Motivo:  QUANTUM
+2024/05/04 03:02:59 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:02:59 PID: 1 - FETCH - Program Counter : 5
+2024/05/04 03:02:59 Ejecutando: SUM CX DX
+
+2024/05/04 03:02:59 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:02:59 Registro AX: 2
+2024/05/04 03:02:59 PCB:  6
+2024/05/04 03:03:01 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:01 Fetch
+2024/05/04 03:03:02 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:02 PID: 2 - FETCH - Program Counter : 4
+2024/05/04 03:03:02 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:02 PID: 2 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:02 Registro AX: 2
+2024/05/04 03:03:02 Fetch
+2024/05/04 03:03:03 INTERRUPCION DE PROCESO
+2024/05/04 03:03:03 Motivo:  QUANTUM
+2024/05/04 03:03:03 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:03 PID: 2 - FETCH - Program Counter : 5
+2024/05/04 03:03:03 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:03 PID: 2 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:03 Registro AX: 2
+2024/05/04 03:03:03 PCB:  6
+2024/05/04 03:03:05 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:05 Fetch
+2024/05/04 03:03:06 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:06 PID: 0 - FETCH - Program Counter : 6
+2024/05/04 03:03:06 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:06 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:06 Registro AX: 6
+2024/05/04 03:03:06 Fetch
+2024/05/04 03:03:07 INTERRUPCION DE PROCESO
+2024/05/04 03:03:07 Motivo:  QUANTUM
+2024/05/04 03:03:07 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:07 PID: 0 - FETCH - Program Counter : 7
+2024/05/04 03:03:07 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:07 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:07 Registro AX: 7
+2024/05/04 03:03:07 PCB:  8
+2024/05/04 03:03:09 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:09 Fetch
+2024/05/04 03:03:10 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:10 PID: 1 - FETCH - Program Counter : 6
+2024/05/04 03:03:10 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:10 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:10 Registro AX: 3
+2024/05/04 03:03:10 Fetch
+2024/05/04 03:03:11 INTERRUPCION DE PROCESO
+2024/05/04 03:03:11 Motivo:  QUANTUM
+2024/05/04 03:03:11 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:11 PID: 1 - FETCH - Program Counter : 7
+2024/05/04 03:03:11 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:11 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:11 Registro AX: 3
+2024/05/04 03:03:11 PCB:  8
+2024/05/04 03:03:13 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:13 Fetch
+2024/05/04 03:03:14 Instruccion jojo: EXIT
+2024/05/04 03:03:14 PID: 2 - FETCH - Program Counter : 6
+2024/05/04 03:03:14 Ejecutando: EXIT
+2024/05/04 03:03:14 PCB:  6
+2024/05/04 03:03:15 INTERRUPCION DE PROCESO
+2024/05/04 03:03:15 Motivo:  QUANTUM
+2024/05/04 03:03:17 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:17 Fetch
+2024/05/04 03:03:18 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:18 PID: 0 - FETCH - Program Counter : 8
+2024/05/04 03:03:18 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:18 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:18 Registro AX: 8
+2024/05/04 03:03:18 Fetch
+2024/05/04 03:03:19 INTERRUPCION DE PROCESO
+2024/05/04 03:03:19 Motivo:  QUANTUM
+2024/05/04 03:03:19 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:19 PID: 0 - FETCH - Program Counter : 9
+2024/05/04 03:03:19 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:19 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:19 Registro AX: 9
+2024/05/04 03:03:19 PCB:  10
+2024/05/04 03:03:21 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:21 Fetch
+2024/05/04 03:03:22 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:22 PID: 1 - FETCH - Program Counter : 8
+2024/05/04 03:03:22 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:22 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:22 Registro AX: 4
+2024/05/04 03:03:22 Fetch
+2024/05/04 03:03:23 INTERRUPCION DE PROCESO
+2024/05/04 03:03:23 Motivo:  QUANTUM
+2024/05/04 03:03:23 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:23 PID: 1 - FETCH - Program Counter : 9
+2024/05/04 03:03:23 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:23 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:23 Registro AX: 4
+2024/05/04 03:03:23 PCB:  10
+2024/05/04 03:03:25 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:25 Fetch
+2024/05/04 03:03:26 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:26 PID: 0 - FETCH - Program Counter : 10
+2024/05/04 03:03:26 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:26 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:26 Registro AX: 10
+2024/05/04 03:03:26 Fetch
+2024/05/04 03:03:27 INTERRUPCION DE PROCESO
+2024/05/04 03:03:27 Motivo:  QUANTUM
+2024/05/04 03:03:27 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:27 PID: 0 - FETCH - Program Counter : 11
+2024/05/04 03:03:27 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:27 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:27 Registro AX: 11
+2024/05/04 03:03:27 PCB:  12
+2024/05/04 03:03:29 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:29 Fetch
+2024/05/04 03:03:30 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:30 PID: 1 - FETCH - Program Counter : 10
+2024/05/04 03:03:30 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:30 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:30 Registro AX: 5
+2024/05/04 03:03:30 Fetch
+2024/05/04 03:03:31 INTERRUPCION DE PROCESO
+2024/05/04 03:03:31 Motivo:  QUANTUM
+2024/05/04 03:03:31 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:31 PID: 1 - FETCH - Program Counter : 11
+2024/05/04 03:03:31 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:31 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:31 Registro AX: 5
+2024/05/04 03:03:31 PCB:  12
+2024/05/04 03:03:33 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:33 Fetch
+2024/05/04 03:03:34 Instruccion jojo: SET CX 1
+
+2024/05/04 03:03:34 PID: 0 - FETCH - Program Counter : 12
+2024/05/04 03:03:34 Ejecutando: SET CX 1
+
+2024/05/04 03:03:34 PID: 0 - Ejecutando: SET - CX 1
+2024/05/04 03:03:34 Fetch
+2024/05/04 03:03:35 INTERRUPCION DE PROCESO
+2024/05/04 03:03:35 Motivo:  QUANTUM
+2024/05/04 03:03:35 Instruccion jojo: SET DX 1
+
+2024/05/04 03:03:35 PID: 0 - FETCH - Program Counter : 13
+2024/05/04 03:03:35 Ejecutando: SET DX 1
+
+2024/05/04 03:03:35 PID: 0 - Ejecutando: SET - DX 1
+2024/05/04 03:03:35 PCB:  14
+2024/05/04 03:03:37 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:37 Fetch
+2024/05/04 03:03:38 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:38 PID: 1 - FETCH - Program Counter : 12
+2024/05/04 03:03:38 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:38 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:38 Registro AX: 6
+2024/05/04 03:03:38 Fetch
+2024/05/04 03:03:39 INTERRUPCION DE PROCESO
+2024/05/04 03:03:39 Motivo:  QUANTUM
+2024/05/04 03:03:39 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:39 PID: 1 - FETCH - Program Counter : 13
+2024/05/04 03:03:39 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:39 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:39 Registro AX: 6
+2024/05/04 03:03:39 PCB:  14
+2024/05/04 03:03:41 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:41 Fetch
+2024/05/04 03:03:42 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:42 PID: 0 - FETCH - Program Counter : 14
+2024/05/04 03:03:42 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:42 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:42 Registro AX: 11
+2024/05/04 03:03:42 Fetch
+2024/05/04 03:03:43 INTERRUPCION DE PROCESO
+2024/05/04 03:03:43 Motivo:  QUANTUM
+2024/05/04 03:03:43 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:43 PID: 0 - FETCH - Program Counter : 15
+2024/05/04 03:03:43 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:43 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:43 Registro AX: 11
+2024/05/04 03:03:43 PCB:  16
+2024/05/04 03:03:45 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:45 Fetch
+2024/05/04 03:03:46 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:46 PID: 1 - FETCH - Program Counter : 14
+2024/05/04 03:03:46 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:46 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:46 Registro AX: 7
+2024/05/04 03:03:46 Fetch
+2024/05/04 03:03:47 INTERRUPCION DE PROCESO
+2024/05/04 03:03:47 Motivo:  QUANTUM
+2024/05/04 03:03:47 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:47 PID: 1 - FETCH - Program Counter : 15
+2024/05/04 03:03:47 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:47 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:47 Registro AX: 7
+2024/05/04 03:03:47 PCB:  16
+2024/05/04 03:03:49 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:49 Fetch
+2024/05/04 03:03:50 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:50 PID: 0 - FETCH - Program Counter : 16
+2024/05/04 03:03:50 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:50 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:50 Registro AX: 11
+2024/05/04 03:03:50 Fetch
+2024/05/04 03:03:51 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:51 INTERRUPCION DE PROCESO
+2024/05/04 03:03:51 Motivo:  QUANTUM
+2024/05/04 03:03:51 PID: 0 - FETCH - Program Counter : 17
+2024/05/04 03:03:51 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:51 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:51 Registro AX: 11
+2024/05/04 03:03:51 PCB:  18
+2024/05/04 03:03:53 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:53 Fetch
+2024/05/04 03:03:54 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:03:54 PID: 1 - FETCH - Program Counter : 16
+2024/05/04 03:03:54 Ejecutando: SUM AX BX
+
+2024/05/04 03:03:54 PID: 1 - Ejecutando: SUM - AX BX
+2024/05/04 03:03:54 Registro AX: 8
+2024/05/04 03:03:54 Fetch
+2024/05/04 03:03:55 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:55 INTERRUPCION DE PROCESO
+2024/05/04 03:03:55 Motivo:  QUANTUM
+2024/05/04 03:03:55 PID: 1 - FETCH - Program Counter : 17
+2024/05/04 03:03:55 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:55 PID: 1 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:55 Registro AX: 8
+2024/05/04 03:03:55 PCB:  18
+2024/05/04 03:03:57 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:03:57 Fetch
+2024/05/04 03:03:58 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:58 PID: 0 - FETCH - Program Counter : 18
+2024/05/04 03:03:58 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:58 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:58 Registro AX: 11
+2024/05/04 03:03:58 Fetch
+2024/05/04 03:03:59 INTERRUPCION DE PROCESO
+2024/05/04 03:03:59 Motivo:  QUANTUM
+2024/05/04 03:03:59 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:03:59 PID: 0 - FETCH - Program Counter : 19
+2024/05/04 03:03:59 Ejecutando: SUM CX DX
+
+2024/05/04 03:03:59 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:03:59 Registro AX: 11
+2024/05/04 03:03:59 PCB:  20
+2024/05/04 03:04:01 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:01 Fetch
+2024/05/04 03:04:02 Instruccion jojo: EXIT
+2024/05/04 03:04:02 PID: 1 - FETCH - Program Counter : 18
+2024/05/04 03:04:02 Ejecutando: EXIT
+2024/05/04 03:04:02 PCB:  18
+2024/05/04 03:04:03 INTERRUPCION DE PROCESO
+2024/05/04 03:04:03 Motivo:  QUANTUM
+2024/05/04 03:04:05 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:05 Fetch
+2024/05/04 03:04:06 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:04:06 PID: 0 - FETCH - Program Counter : 20
+2024/05/04 03:04:06 Ejecutando: SUM CX DX
+
+2024/05/04 03:04:06 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:04:06 Registro AX: 11
+2024/05/04 03:04:06 Fetch
+2024/05/04 03:04:07 INTERRUPCION DE PROCESO
+2024/05/04 03:04:07 Motivo:  QUANTUM
+2024/05/04 03:04:07 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:04:07 PID: 0 - FETCH - Program Counter : 21
+2024/05/04 03:04:07 Ejecutando: SUM CX DX
+
+2024/05/04 03:04:07 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:04:07 Registro AX: 11
+2024/05/04 03:04:07 PCB:  22
+2024/05/04 03:04:10 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:10 Fetch
+2024/05/04 03:04:11 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:04:11 PID: 0 - FETCH - Program Counter : 22
+2024/05/04 03:04:11 Ejecutando: SUM CX DX
+
+2024/05/04 03:04:11 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:04:11 Registro AX: 11
+2024/05/04 03:04:11 Fetch
+2024/05/04 03:04:12 INTERRUPCION DE PROCESO
+2024/05/04 03:04:12 Motivo:  QUANTUM
+2024/05/04 03:04:12 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:04:12 PID: 0 - FETCH - Program Counter : 23
+2024/05/04 03:04:12 Ejecutando: SUM CX DX
+
+2024/05/04 03:04:12 PID: 0 - Ejecutando: SUM - CX DX
+2024/05/04 03:04:12 Registro AX: 11
+2024/05/04 03:04:12 PCB:  24
+2024/05/04 03:04:15 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:15 Fetch
+2024/05/04 03:04:16 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:16 PID: 0 - FETCH - Program Counter : 24
+2024/05/04 03:04:16 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:16 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:16 Registro AX: 11
+2024/05/04 03:04:16 Fetch
+2024/05/04 03:04:17 INTERRUPCION DE PROCESO
+2024/05/04 03:04:17 Motivo:  QUANTUM
+2024/05/04 03:04:17 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:17 PID: 0 - FETCH - Program Counter : 25
+2024/05/04 03:04:17 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:17 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:17 Registro AX: 11
+2024/05/04 03:04:17 PCB:  26
+2024/05/04 03:04:20 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:20 Fetch
+2024/05/04 03:04:21 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:21 PID: 0 - FETCH - Program Counter : 26
+2024/05/04 03:04:21 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:21 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:21 Registro AX: 11
+2024/05/04 03:04:21 Fetch
+2024/05/04 03:04:22 INTERRUPCION DE PROCESO
+2024/05/04 03:04:22 Motivo:  QUANTUM
+2024/05/04 03:04:22 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:22 PID: 0 - FETCH - Program Counter : 27
+2024/05/04 03:04:22 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:22 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:22 Registro AX: 11
+2024/05/04 03:04:22 PCB:  28
+2024/05/04 03:04:25 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:25 Fetch
+2024/05/04 03:04:26 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:26 PID: 0 - FETCH - Program Counter : 28
+2024/05/04 03:04:26 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:26 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:26 Registro AX: 11
+2024/05/04 03:04:26 Fetch
+2024/05/04 03:04:27 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:27 PID: 0 - FETCH - Program Counter : 29
+2024/05/04 03:04:27 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:27 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:27 Registro AX: 11
+2024/05/04 03:04:27 Fetch
+2024/05/04 03:04:27 INTERRUPCION DE PROCESO
+2024/05/04 03:04:27 Motivo:  QUANTUM
+2024/05/04 03:04:28 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:28 PID: 0 - FETCH - Program Counter : 30
+2024/05/04 03:04:28 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:28 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:28 Registro AX: 11
+2024/05/04 03:04:28 PCB:  31
+2024/05/04 03:04:31 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:31 Fetch
+2024/05/04 03:04:32 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:32 PID: 0 - FETCH - Program Counter : 31
+2024/05/04 03:04:32 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:32 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:32 Registro AX: 11
+2024/05/04 03:04:32 Fetch
+2024/05/04 03:04:33 INTERRUPCION DE PROCESO
+2024/05/04 03:04:33 Motivo:  QUANTUM
+2024/05/04 03:04:33 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:33 PID: 0 - FETCH - Program Counter : 32
+2024/05/04 03:04:33 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:33 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:33 Registro AX: 11
+2024/05/04 03:04:33 PCB:  33
+2024/05/04 03:04:36 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:04:36 Fetch
+2024/05/04 03:04:37 Instruccion jojo: SUM BX DX
+
+2024/05/04 03:04:37 PID: 0 - FETCH - Program Counter : 33
+2024/05/04 03:04:37 Ejecutando: SUM BX DX
+
+2024/05/04 03:04:37 PID: 0 - Ejecutando: SUM - BX DX
+2024/05/04 03:04:37 Registro AX: 11
+2024/05/04 03:04:37 Fetch
+2024/05/04 03:04:38 INTERRUPCION DE PROCESO
+2024/05/04 03:04:38 Motivo:  QUANTUM
+2024/05/04 03:04:39 Instruccion jojo: EXIT
+2024/05/04 03:04:39 PID: 0 - FETCH - Program Counter : 34
+2024/05/04 03:04:39 Ejecutando: EXIT
+2024/05/04 03:04:39 PCB:  34
+2024/05/04 03:05:04 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:05:04 Fetch
+2024/05/04 03:05:05 Instruccion jojo: SET AX 1
+
+2024/05/04 03:05:05 PID: 3 - FETCH - Program Counter : 0
+2024/05/04 03:05:05 Ejecutando: SET AX 1
+
+2024/05/04 03:05:05 PID: 3 - Ejecutando: SET - AX 1
+2024/05/04 03:05:05 Fetch
+2024/05/04 03:05:06 Instruccion jojo: SET BX 1
+
+2024/05/04 03:05:06 PID: 3 - FETCH - Program Counter : 1
+2024/05/04 03:05:06 Ejecutando: SET BX 1
+
+2024/05/04 03:05:06 PID: 3 - Ejecutando: SET - BX 1
+2024/05/04 03:05:06 Fetch
+2024/05/04 03:05:06 INTERRUPCION DE PROCESO
+2024/05/04 03:05:06 Motivo:  QUANTUM
+2024/05/04 03:05:07 Instruccion jojo: SET CX 1
+
+2024/05/04 03:05:07 PID: 3 - FETCH - Program Counter : 2
+2024/05/04 03:05:07 Ejecutando: SET CX 1
+
+2024/05/04 03:05:07 PID: 3 - Ejecutando: SET - CX 1
+2024/05/04 03:05:07 PCB:  3
+2024/05/04 03:05:10 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:05:10 Fetch
+2024/05/04 03:05:11 Instruccion jojo: SET DX 1
+
+2024/05/04 03:05:11 PID: 3 - FETCH - Program Counter : 3
+2024/05/04 03:05:11 Ejecutando: SET DX 1
+
+2024/05/04 03:05:11 PID: 3 - Ejecutando: SET - DX 1
+2024/05/04 03:05:11 Fetch
+2024/05/04 03:05:12 INTERRUPCION DE PROCESO
+2024/05/04 03:05:12 Motivo:  QUANTUM
+2024/05/04 03:05:12 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:05:12 PID: 3 - FETCH - Program Counter : 4
+2024/05/04 03:05:12 Ejecutando: SUM AX BX
+
+2024/05/04 03:05:12 PID: 3 - Ejecutando: SUM - AX BX
+2024/05/04 03:05:12 Registro AX: 2
+2024/05/04 03:05:12 PCB:  5
+2024/05/04 03:05:15 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:05:15 Fetch
+2024/05/04 03:05:16 Instruccion jojo: SUM CX DX
+
+2024/05/04 03:05:16 PID: 3 - FETCH - Program Counter : 5
+2024/05/04 03:05:16 Ejecutando: SUM CX DX
+
+2024/05/04 03:05:16 PID: 3 - Ejecutando: SUM - CX DX
+2024/05/04 03:05:16 Registro AX: 2
+2024/05/04 03:05:16 Fetch
+2024/05/04 03:05:17 INTERRUPCION DE PROCESO
+2024/05/04 03:05:17 Motivo:  QUANTUM
+2024/05/04 03:05:17 Instruccion jojo: EXIT
+2024/05/04 03:05:17 PID: 3 - FETCH - Program Counter : 6
+2024/05/04 03:05:17 Ejecutando: EXIT
+2024/05/04 03:05:17 PCB:  6
+2024/05/04 03:06:31 Soy un log
+2024/05/04 03:06:31 Escuchando en puerto: :8003
+2024/05/04 03:06:44 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:06:44 Fetch
+2024/05/04 03:06:45 Instruccion jojo: SET AX 1
+
+2024/05/04 03:06:45 PID: 0 - FETCH - Program Counter : 0
+2024/05/04 03:06:45 Ejecutando: SET AX 1
+
+2024/05/04 03:06:45 PID: 0 - Ejecutando: SET - AX 1
+2024/05/04 03:06:45 Fetch
+2024/05/04 03:06:46 INTERRUPCION DE PROCESO
+2024/05/04 03:06:46 Motivo:  QUANTUM
+2024/05/04 03:06:46 Instruccion jojo: SET BX 1
+
+2024/05/04 03:06:46 PID: 0 - FETCH - Program Counter : 1
+2024/05/04 03:06:46 Ejecutando: SET BX 1
+
+2024/05/04 03:06:46 PID: 0 - Ejecutando: SET - BX 1
+2024/05/04 03:06:46 PCB:  2
+2024/05/04 03:06:48 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:06:48 Fetch
+2024/05/04 03:06:49 Instruccion jojo: SET AX 1
+
+2024/05/04 03:06:49 PID: 1 - FETCH - Program Counter : 0
+2024/05/04 03:06:49 Ejecutando: SET AX 1
+
+2024/05/04 03:06:49 PID: 1 - Ejecutando: SET - AX 1
+2024/05/04 03:06:49 Fetch
+2024/05/04 03:06:50 INTERRUPCION DE PROCESO
+2024/05/04 03:06:50 Motivo:  QUANTUM
+2024/05/04 03:06:50 Instruccion jojo: SET BX 1
+
+2024/05/04 03:06:50 PID: 1 - FETCH - Program Counter : 1
+2024/05/04 03:06:50 Ejecutando: SET BX 1
+
+2024/05/04 03:06:50 PID: 1 - Ejecutando: SET - BX 1
+2024/05/04 03:06:50 PCB:  2
+2024/05/04 03:06:52 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:06:52 Fetch
+2024/05/04 03:06:53 Instruccion jojo: SET AX 1
+
+2024/05/04 03:06:53 PID: 2 - FETCH - Program Counter : 0
+2024/05/04 03:06:53 Ejecutando: SET AX 1
+
+2024/05/04 03:06:53 PID: 2 - Ejecutando: SET - AX 1
+2024/05/04 03:06:53 Fetch
+2024/05/04 03:06:54 Instruccion jojo: SET BX 1
+
+2024/05/04 03:06:54 PID: 2 - FETCH - Program Counter : 1
+2024/05/04 03:06:54 Ejecutando: SET BX 1
+
+2024/05/04 03:06:54 PID: 2 - Ejecutando: SET - BX 1
+2024/05/04 03:06:54 Fetch
+2024/05/04 03:06:54 INTERRUPCION DE PROCESO
+2024/05/04 03:06:54 Motivo:  QUANTUM
+2024/05/04 03:06:55 Instruccion jojo: SET CX 1
+
+2024/05/04 03:06:55 PID: 2 - FETCH - Program Counter : 2
+2024/05/04 03:06:55 Ejecutando: SET CX 1
+
+2024/05/04 03:06:55 PID: 2 - Ejecutando: SET - CX 1
+2024/05/04 03:06:55 PCB:  3
+2024/05/04 03:06:57 LLEGO UN PROCESO DEL KERNEL
+2024/05/04 03:06:57 Fetch
+2024/05/04 03:06:58 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:06:58 PID: 0 - FETCH - Program Counter : 2
+2024/05/04 03:06:58 Ejecutando: SUM AX BX
+
+2024/05/04 03:06:58 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:06:58 Registro AX: 2
+2024/05/04 03:06:58 Fetch
+2024/05/04 03:06:59 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:06:59 PID: 0 - FETCH - Program Counter : 3
+2024/05/04 03:06:59 Ejecutando: SUM AX BX
+
+2024/05/04 03:06:59 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:06:59 Registro AX: 3
+2024/05/04 03:06:59 Fetch
+2024/05/04 03:06:59 INTERRUPCION DE PROCESO
+2024/05/04 03:06:59 Motivo:  QUANTUM
+2024/05/04 03:07:00 Instruccion jojo: SUM AX BX
+
+2024/05/04 03:07:00 PID: 0 - FETCH - Program Counter : 4
+2024/05/04 03:07:00 Ejecutando: SUM AX BX
+
+2024/05/04 03:07:00 PID: 0 - Ejecutando: SUM - AX BX
+2024/05/04 03:07:00 Registro AX: 4
+2024/05/04 03:07:00 PCB:  5

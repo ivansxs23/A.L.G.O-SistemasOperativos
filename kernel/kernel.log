@@ -97167,3 +97167,1398 @@ created by net/http.(*Server).Serve
 2024/05/03 22:46:58 Error en la conexion
 2024/05/03 22:46:58 Error en la conexion
 2024/05/03 22:46:58 Finalizando proceso:  0
+2024/05/04 00:37:16 Soy un log
+2024/05/04 00:37:16 Escuchando en puerto: :8001
+2024/05/04 00:37:38 Se crea el Pid 0 en NEW
+2024/05/04 00:37:38 Proceso en Ready:  0
+2024/05/04 00:37:40 Se crea el Pid 1 en NEW
+2024/05/04 00:37:40 Proceso en Ready:  1
+2024/05/04 00:37:41 Se crea el Pid 2 en NEW
+2024/05/04 00:37:41 Proceso en Ready:  2
+2024/05/04 00:37:42 Se crea el Pid 3 en NEW
+2024/05/04 00:37:42 Proceso en Ready:  3
+2024/05/04 00:37:43 Se crea el Pid 4 en NEW
+2024/05/04 00:37:43 Proceso en Ready:  4
+2024/05/04 00:37:44 Se crea el Pid 5 en NEW
+2024/05/04 00:40:33 Soy un log
+2024/05/04 00:40:33 Escuchando en puerto: :8001
+2024/05/04 00:40:37 Se crea el Pid 0 en NEW
+2024/05/04 00:40:37 Proceso en Ready:  0
+2024/05/04 00:40:38 Se crea el Pid 1 en NEW
+2024/05/04 00:40:38 Proceso en Ready:  1
+2024/05/04 00:40:45 Se crea el Pid 2 en NEW
+2024/05/04 00:40:45 Proceso en Ready:  2
+2024/05/04 00:40:46 Se crea el Pid 3 en NEW
+2024/05/04 00:40:46 Proceso en Ready:  3
+2024/05/04 00:40:47 Se crea el Pid 4 en NEW
+2024/05/04 00:40:47 Proceso en Ready:  4
+2024/05/04 00:41:31 Soy un log
+2024/05/04 00:41:31 Escuchando en puerto: :8001
+2024/05/04 00:41:33 Se crea el Pid 0 en NEW
+2024/05/04 00:41:33 Proceso en Ready:  0
+2024/05/04 00:41:33 Se crea el Pid 1 en NEW
+2024/05/04 00:41:33 Proceso en Ready:  1
+2024/05/04 00:41:35 Se crea el Pid 2 en NEW
+2024/05/04 00:41:35 Proceso en Ready:  2
+2024/05/04 00:41:37 Se crea el Pid 3 en NEW
+2024/05/04 00:42:41 Soy un log
+2024/05/04 00:42:41 Escuchando en puerto: :8001
+2024/05/04 00:42:43 Se crea el Pid 0 en NEW
+2024/05/04 00:42:43 Proceso en Ready:  0
+2024/05/04 00:42:44 Se crea el Pid 1 en NEW
+2024/05/04 00:42:44 Proceso en Ready:  1
+2024/05/04 00:42:45 Proceso en Ready:  2
+2024/05/04 00:42:45 Se crea el Pid 2 en NEW
+2024/05/04 00:42:47 Se crea el Pid 3 en NEW
+2024/05/04 00:42:47 Proceso en Ready:  3
+2024/05/04 00:42:54 Se crea el Pid 4 en NEW
+2024/05/04 00:42:54 Proceso en Ready:  4
+2024/05/04 00:42:55 Se crea el Pid 5 en NEW
+2024/05/04 00:42:55 Proceso en Ready:  5
+2024/05/04 00:42:56 Proceso en Ready:  6
+2024/05/04 00:42:56 Se crea el Pid 6 en NEW
+2024/05/04 00:42:58 Proceso en Ready:  7
+2024/05/04 00:42:58 Se crea el Pid 7 en NEW
+2024/05/04 00:43:00 Proceso en Ready:  8
+2024/05/04 00:43:00 Se crea el Pid 8 en NEW
+2024/05/04 00:43:02 Proceso en Ready:  9
+2024/05/04 00:43:02 Se crea el Pid 9 en NEW
+2024/05/04 00:43:04 Proceso en Ready:  10
+2024/05/04 00:43:04 Se crea el Pid 10 en NEW
+2024/05/04 00:43:06 Proceso en Ready:  11
+2024/05/04 00:43:06 Se crea el Pid 11 en NEW
+2024/05/04 00:43:08 Se crea el Pid 12 en NEW
+2024/05/04 00:43:08 Proceso en Ready:  12
+2024/05/04 00:43:10 Proceso en Ready:  13
+2024/05/04 00:43:10 Se crea el Pid 13 en NEW
+2024/05/04 00:43:57 Soy un log
+2024/05/04 00:43:57 Escuchando en puerto: :8001
+2024/05/04 00:44:00 Se crea el Pid 0 en NEW
+2024/05/04 00:44:00 Proceso en Ready:  0
+2024/05/04 00:44:07 Se crea el Pid 1 en NEW
+2024/05/04 00:44:07 Proceso en Ready:  1
+2024/05/04 00:44:09 Se crea el Pid 2 en NEW
+2024/05/04 00:44:09 Proceso en Ready:  2
+2024/05/04 00:44:10 Se crea el Pid 3 en NEW
+2024/05/04 00:44:10 Proceso en Ready:  3
+2024/05/04 00:44:11 Se crea el Pid 4 en NEW
+2024/05/04 00:44:11 Proceso en Ready:  4
+2024/05/04 00:44:12 Se crea el Pid 5 en NEW
+2024/05/04 00:44:12 Proceso en Ready:  5
+2024/05/04 00:44:12 Se crea el Pid 6 en NEW
+2024/05/04 00:44:12 Proceso en Ready:  6
+2024/05/04 00:44:13 Se crea el Pid 7 en NEW
+2024/05/04 00:44:13 Proceso en Ready:  7
+2024/05/04 00:44:14 Se crea el Pid 8 en NEW
+2024/05/04 00:44:14 Proceso en Ready:  8
+2024/05/04 00:44:14 Se crea el Pid 9 en NEW
+2024/05/04 00:44:14 Proceso en Ready:  9
+2024/05/04 00:44:15 Se crea el Pid 10 en NEW
+2024/05/04 00:44:15 Proceso en Ready:  10
+2024/05/04 00:44:16 Se crea el Pid 11 en NEW
+2024/05/04 00:44:16 Proceso en Ready:  11
+2024/05/04 00:44:16 Se crea el Pid 12 en NEW
+2024/05/04 00:44:16 Proceso en Ready:  12
+2024/05/04 00:44:17 Se crea el Pid 13 en NEW
+2024/05/04 00:44:17 Proceso en Ready:  13
+2024/05/04 00:44:18 Se crea el Pid 14 en NEW
+2024/05/04 00:44:18 Proceso en Ready:  14
+2024/05/04 00:45:16 Soy un log
+2024/05/04 00:45:16 Escuchando en puerto: :8001
+2024/05/04 00:45:17 Se crea el Pid 0 en NEW
+2024/05/04 00:45:17 Proceso en Ready:  0
+2024/05/04 00:45:17 HOLA
+2024/05/04 00:45:23 Se crea el Pid 1 en NEW
+2024/05/04 00:45:23 Proceso en Ready:  1
+2024/05/04 00:45:23 HOLA
+2024/05/04 00:45:24 Se crea el Pid 2 en NEW
+2024/05/04 00:45:24 Proceso en Ready:  2
+2024/05/04 00:45:24 HOLA
+2024/05/04 00:45:24 Se crea el Pid 3 en NEW
+2024/05/04 00:45:24 Proceso en Ready:  3
+2024/05/04 00:45:24 HOLA
+2024/05/04 00:45:25 Se crea el Pid 4 en NEW
+2024/05/04 00:45:25 Proceso en Ready:  4
+2024/05/04 00:45:25 HOLA
+2024/05/04 00:45:26 Se crea el Pid 5 en NEW
+2024/05/04 00:45:26 Proceso en Ready:  5
+2024/05/04 00:45:26 HOLA
+2024/05/04 00:45:26 Se crea el Pid 6 en NEW
+2024/05/04 00:45:26 Proceso en Ready:  6
+2024/05/04 00:45:26 HOLA
+2024/05/04 00:45:27 Se crea el Pid 7 en NEW
+2024/05/04 00:45:27 Proceso en Ready:  7
+2024/05/04 00:45:27 HOLA
+2024/05/04 00:45:28 Se crea el Pid 8 en NEW
+2024/05/04 00:45:28 Proceso en Ready:  8
+2024/05/04 00:45:28 HOLA
+2024/05/04 00:45:28 Se crea el Pid 9 en NEW
+2024/05/04 00:45:28 Proceso en Ready:  9
+2024/05/04 00:45:28 HOLA
+2024/05/04 00:45:29 Se crea el Pid 10 en NEW
+2024/05/04 00:45:29 Proceso en Ready:  10
+2024/05/04 00:45:29 HOLA
+2024/05/04 00:45:31 Se crea el Pid 11 en NEW
+2024/05/04 00:45:31 Proceso en Ready:  11
+2024/05/04 00:45:31 HOLA
+2024/05/04 00:47:07 Soy un log
+2024/05/04 00:47:07 Escuchando en puerto: :8001
+2024/05/04 00:47:09 Se crea el Pid 0 en NEW
+2024/05/04 00:47:09 Proceso en Ready:  0
+2024/05/04 00:47:09 HOLA
+2024/05/04 00:47:09 Se crea el Pid 1 en NEW
+2024/05/04 00:47:09 Proceso en Ready:  1
+2024/05/04 00:47:09 HOLA
+2024/05/04 00:47:10 Se crea el Pid 2 en NEW
+2024/05/04 00:47:10 Proceso en Ready:  2
+2024/05/04 00:47:10 HOLA
+2024/05/04 00:47:11 Se crea el Pid 3 en NEW
+2024/05/04 00:47:11 Proceso en Ready:  3
+2024/05/04 00:47:11 HOLA
+2024/05/04 00:47:12 Se crea el Pid 4 en NEW
+2024/05/04 00:47:12 Proceso en Ready:  4
+2024/05/04 00:47:12 HOLA
+2024/05/04 00:47:13 Se crea el Pid 5 en NEW
+2024/05/04 00:47:13 Proceso en Ready:  5
+2024/05/04 00:47:13 HOLA
+2024/05/04 00:47:13 Se crea el Pid 6 en NEW
+2024/05/04 00:47:13 Proceso en Ready:  6
+2024/05/04 00:47:13 HOLA
+2024/05/04 00:47:14 Se crea el Pid 7 en NEW
+2024/05/04 00:47:14 Proceso en Ready:  7
+2024/05/04 00:47:14 HOLA
+2024/05/04 00:47:15 Se crea el Pid 8 en NEW
+2024/05/04 00:47:15 Proceso en Ready:  8
+2024/05/04 00:47:15 HOLA
+2024/05/04 00:47:15 Se crea el Pid 9 en NEW
+2024/05/04 00:47:15 Proceso en Ready:  9
+2024/05/04 00:47:15 HOLA
+2024/05/04 00:47:16 Se crea el Pid 10 en NEW
+2024/05/04 00:47:16 Proceso en Ready:  10
+2024/05/04 00:47:16 HOLA
+2024/05/04 00:47:23 Se crea el Pid 11 en NEW
+2024/05/04 00:47:23 Proceso en Ready:  11
+2024/05/04 00:47:23 HOLA
+2024/05/04 00:47:25 Se crea el Pid 12 en NEW
+2024/05/04 00:47:25 Proceso en Ready:  12
+2024/05/04 00:47:25 HOLA
+2024/05/04 00:47:26 Se crea el Pid 13 en NEW
+2024/05/04 00:47:26 Proceso en Ready:  13
+2024/05/04 00:47:26 HOLA
+2024/05/04 00:47:26 Se crea el Pid 14 en NEW
+2024/05/04 00:47:26 Proceso en Ready:  14
+2024/05/04 00:47:26 HOLA
+2024/05/04 00:47:27 Se crea el Pid 15 en NEW
+2024/05/04 00:47:27 Proceso en Ready:  15
+2024/05/04 00:47:27 HOLA
+2024/05/04 00:47:27 Se crea el Pid 16 en NEW
+2024/05/04 00:47:28 Proceso en Ready:  16
+2024/05/04 00:47:28 Se crea el Pid 17 en NEW
+2024/05/04 00:47:28 HOLA
+2024/05/04 00:47:28 Proceso en Ready:  17
+2024/05/04 00:47:28 Se crea el Pid 18 en NEW
+2024/05/04 00:47:28 HOLA
+2024/05/04 00:47:29 Proceso en Ready:  18
+2024/05/04 00:47:29 HOLA
+2024/05/04 00:48:44 Soy un log
+2024/05/04 00:48:44 Escuchando en puerto: :8001
+2024/05/04 00:48:47 Se crea el Pid 0 en NEW
+2024/05/04 00:48:47 Proceso en Ready:  0
+2024/05/04 00:48:47 HOLA
+2024/05/04 00:48:50 Se crea el Pid 1 en NEW
+2024/05/04 00:48:50 Proceso en Ready:  1
+2024/05/04 00:48:50 HOLA
+2024/05/04 00:48:51 Se crea el Pid 2 en NEW
+2024/05/04 00:48:51 Proceso en Ready:  2
+2024/05/04 00:48:51 HOLA
+2024/05/04 00:48:52 Se crea el Pid 3 en NEW
+2024/05/04 00:49:20 Soy un log
+2024/05/04 00:49:20 Escuchando en puerto: :8001
+2024/05/04 00:49:23 Se crea el Pid 0 en NEW
+2024/05/04 00:49:23 Proceso en Ready:  0
+2024/05/04 00:49:23 HOLA
+2024/05/04 00:49:23 Se crea el Pid 1 en NEW
+2024/05/04 00:49:23 Proceso en Ready:  1
+2024/05/04 00:49:23 HOLA
+2024/05/04 00:49:24 Se crea el Pid 2 en NEW
+2024/05/04 00:49:24 Proceso en Ready:  2
+2024/05/04 00:49:24 HOLA
+2024/05/04 00:49:25 Se crea el Pid 3 en NEW
+2024/05/04 00:49:33 Proceso en Ready:  3
+2024/05/04 00:49:33 Se crea el Pid 4 en NEW
+2024/05/04 00:49:33 HOLA
+2024/05/04 00:49:33 Proceso en Ready:  4
+2024/05/04 00:49:33 Se crea el Pid 5 en NEW
+2024/05/04 00:49:33 HOLA
+2024/05/04 00:49:34 Proceso en Ready:  5
+2024/05/04 00:49:34 Se crea el Pid 6 en NEW
+2024/05/04 00:49:34 HOLA
+2024/05/04 00:49:43 Proceso en Ready:  6
+2024/05/04 00:49:43 Se crea el Pid 7 en NEW
+2024/05/04 00:49:43 HOLA
+2024/05/04 00:49:43 Proceso en Ready:  7
+2024/05/04 00:49:43 Se crea el Pid 8 en NEW
+2024/05/04 00:49:43 HOLA
+2024/05/04 00:49:44 Proceso en Ready:  8
+2024/05/04 00:49:44 Se crea el Pid 9 en NEW
+2024/05/04 00:49:44 HOLA
+2024/05/04 00:49:53 Proceso en Ready:  9
+2024/05/04 00:49:53 HOLA
+2024/05/04 00:50:39 Soy un log
+2024/05/04 00:50:39 Escuchando en puerto: :8001
+2024/05/04 00:50:40 Se crea el Pid 0 en NEW
+2024/05/04 00:50:40 Proceso en Ready:  0
+2024/05/04 00:50:40 HOLA
+2024/05/04 00:50:41 Se crea el Pid 1 en NEW
+2024/05/04 00:50:41 Proceso en Ready:  1
+2024/05/04 00:50:41 HOLA
+2024/05/04 00:50:42 Se crea el Pid 2 en NEW
+2024/05/04 00:50:42 Proceso en Ready:  2
+2024/05/04 00:50:42 HOLA
+2024/05/04 00:50:43 Se crea el Pid 3 en NEW
+2024/05/04 00:50:43 Se crea el Pid 4 en NEW
+2024/05/04 00:50:44 Se crea el Pid 5 en NEW
+2024/05/04 00:50:45 Se crea el Pid 6 en NEW
+2024/05/04 00:50:45 Se crea el Pid 7 en NEW
+2024/05/04 00:50:46 Se crea el Pid 8 en NEW
+2024/05/04 00:50:50 Proceso en Ready:  3
+2024/05/04 00:50:50 HOLA
+2024/05/04 00:50:51 Proceso en Ready:  4
+2024/05/04 00:50:51 HOLA
+2024/05/04 00:50:52 Proceso en Ready:  5
+2024/05/04 00:50:52 HOLA
+2024/05/04 00:51:00 Proceso en Ready:  6
+2024/05/04 00:51:00 HOLA
+2024/05/04 00:51:01 Proceso en Ready:  7
+2024/05/04 00:51:01 HOLA
+2024/05/04 00:51:02 Proceso en Ready:  8
+2024/05/04 00:51:02 HOLA
+2024/05/04 00:56:32 Soy un log
+2024/05/04 00:56:32 Escuchando en puerto: :8001
+2024/05/04 00:57:17 Se crea el Pid 0 en NEW
+2024/05/04 00:57:17 respuesta del servidor: 200 OK
+2024/05/04 00:57:21 Se crea el Pid 1 en NEW
+2024/05/04 00:57:21 respuesta del servidor: 200 OK
+2024/05/04 00:57:24 Se crea el Pid 2 en NEW
+2024/05/04 00:57:24 respuesta del servidor: 200 OK
+2024/05/04 00:57:51 Proceso en Ready:  0
+2024/05/04 00:57:51 Proceso en Ready:  1
+2024/05/04 00:57:51 Proceso en Ready:  2
+2024/05/04 00:57:51 Proceso en ejecucion:  0
+2024/05/04 00:58:26 respuesta del servidor: 200 OK
+2024/05/04 00:58:26 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:58:26 Proceso finalizado:  0
+2024/05/04 00:58:26 Proceso en ejecucion:  1
+2024/05/04 00:58:38 Se crea el Pid 3 en NEW
+2024/05/04 00:58:38 Proceso en Ready:  3
+2024/05/04 00:58:38 respuesta del servidor: 200 OK
+2024/05/04 00:58:40 Se crea el Pid 4 en NEW
+2024/05/04 00:58:40 respuesta del servidor: 200 OK
+2024/05/04 00:58:41 Se crea el Pid 5 en NEW
+2024/05/04 00:58:41 respuesta del servidor: 200 OK
+2024/05/04 00:58:42 Se crea el Pid 6 en NEW
+2024/05/04 00:58:42 respuesta del servidor: 200 OK
+2024/05/04 00:58:45 respuesta del servidor: 200 OK
+2024/05/04 00:58:45 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:58:45 Proceso finalizado:  1
+2024/05/04 00:58:45 Proceso en ejecucion:  2
+2024/05/04 00:58:45 Proceso en Ready:  4
+2024/05/04 00:58:52 respuesta del servidor: 200 OK
+2024/05/04 00:58:52 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:58:52 Proceso finalizado:  2
+2024/05/04 00:58:52 Proceso en ejecucion:  3
+2024/05/04 00:58:52 Proceso en Ready:  5
+2024/05/04 00:58:59 respuesta del servidor: 200 OK
+2024/05/04 00:58:59 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:58:59 Proceso finalizado:  3
+2024/05/04 00:58:59 Proceso en ejecucion:  4
+2024/05/04 00:58:59 Proceso en Ready:  6
+2024/05/04 00:59:06 respuesta del servidor: 200 OK
+2024/05/04 00:59:06 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:59:06 Proceso finalizado:  4
+2024/05/04 00:59:06 Proceso en ejecucion:  5
+2024/05/04 00:59:13 respuesta del servidor: 200 OK
+2024/05/04 00:59:13 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:59:13 Proceso finalizado:  5
+2024/05/04 00:59:13 Proceso en ejecucion:  6
+2024/05/04 00:59:20 respuesta del servidor: 200 OK
+2024/05/04 00:59:20 respuesta del servidor MOtivo : EXIT
+2024/05/04 00:59:20 Proceso finalizado:  6
+2024/05/04 01:02:21 Soy un log
+2024/05/04 01:02:21 Escuchando en puerto: :8001
+2024/05/04 01:02:22 Interfaz:  Teclado
+2024/05/04 01:02:22 Tipo:  GENERICA
+2024/05/04 01:02:22 Ip:  127.0.0.1
+2024/05/04 01:02:22 Puerto:  8005
+2024/05/04 01:02:39 Se crea el Pid 0 en NEW
+2024/05/04 01:02:39 Proceso en Ready:  0
+2024/05/04 01:02:39 Proceso en ejecucion:  0
+2024/05/04 01:02:39 respuesta del servidor: 200 OK
+2024/05/04 01:02:40 respuesta del servidor: 200 OK
+2024/05/04 01:02:40 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:02:40 Existe este dispositivo:  Teclado
+2024/05/04 01:02:40 Ip:  127.0.0.1
+2024/05/04 01:02:40 Puerto:  8005
+2024/05/04 01:02:40 respuesta del servidor: 200 OK
+2024/05/04 01:02:40 Conexion exitosa
+2024/05/04 01:02:43 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:14 Soy un log
+2024/05/04 01:04:14 Escuchando en puerto: :8001
+2024/05/04 01:04:16 Interfaz:  Teclado
+2024/05/04 01:04:16 Tipo:  GENERICA
+2024/05/04 01:04:16 Ip:  127.0.0.1
+2024/05/04 01:04:16 Puerto:  8005
+2024/05/04 01:04:21 Se crea el Pid 0 en NEW
+2024/05/04 01:04:21 Proceso en Ready:  0
+2024/05/04 01:04:21 Proceso en ejecucion:  0
+2024/05/04 01:04:21 respuesta del servidor: 200 OK
+2024/05/04 01:04:22 respuesta del servidor: 200 OK
+2024/05/04 01:04:22 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:22 Existe este dispositivo:  Teclado
+2024/05/04 01:04:22 Ip:  127.0.0.1
+2024/05/04 01:04:22 Puerto:  8005
+2024/05/04 01:04:22 respuesta del servidor: 200 OK
+2024/05/04 01:04:22 Conexion exitosa
+2024/05/04 01:04:25 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:25 Proceso en ejecucion:  0
+2024/05/04 01:04:26 respuesta del servidor: 200 OK
+2024/05/04 01:04:26 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:26 Existe este dispositivo:  Teclado
+2024/05/04 01:04:26 Ip:  127.0.0.1
+2024/05/04 01:04:26 Puerto:  8005
+2024/05/04 01:04:26 respuesta del servidor: 200 OK
+2024/05/04 01:04:26 Conexion exitosa
+2024/05/04 01:04:29 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:29 Proceso en ejecucion:  0
+2024/05/04 01:04:30 respuesta del servidor: 200 OK
+2024/05/04 01:04:30 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:30 Existe este dispositivo:  Teclado
+2024/05/04 01:04:30 Ip:  127.0.0.1
+2024/05/04 01:04:30 Puerto:  8005
+2024/05/04 01:04:30 respuesta del servidor: 200 OK
+2024/05/04 01:04:30 Conexion exitosa
+2024/05/04 01:04:33 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:33 Proceso en ejecucion:  0
+2024/05/04 01:04:34 respuesta del servidor: 200 OK
+2024/05/04 01:04:34 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:34 Existe este dispositivo:  Teclado
+2024/05/04 01:04:34 Ip:  127.0.0.1
+2024/05/04 01:04:34 Puerto:  8005
+2024/05/04 01:04:34 respuesta del servidor: 200 OK
+2024/05/04 01:04:34 Conexion exitosa
+2024/05/04 01:04:37 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:37 Proceso en ejecucion:  0
+2024/05/04 01:04:38 respuesta del servidor: 200 OK
+2024/05/04 01:04:38 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:38 Existe este dispositivo:  Teclado
+2024/05/04 01:04:38 Ip:  127.0.0.1
+2024/05/04 01:04:38 Puerto:  8005
+2024/05/04 01:04:38 respuesta del servidor: 200 OK
+2024/05/04 01:04:38 Conexion exitosa
+2024/05/04 01:04:41 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:41 Proceso en ejecucion:  0
+2024/05/04 01:04:42 respuesta del servidor: 200 OK
+2024/05/04 01:04:42 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:42 Existe este dispositivo:  Teclado
+2024/05/04 01:04:42 Ip:  127.0.0.1
+2024/05/04 01:04:42 Puerto:  8005
+2024/05/04 01:04:42 respuesta del servidor: 200 OK
+2024/05/04 01:04:42 Conexion exitosa
+2024/05/04 01:04:45 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:45 Proceso en ejecucion:  0
+2024/05/04 01:04:46 respuesta del servidor: 200 OK
+2024/05/04 01:04:46 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:46 Existe este dispositivo:  Teclado
+2024/05/04 01:04:46 Ip:  127.0.0.1
+2024/05/04 01:04:46 Puerto:  8005
+2024/05/04 01:04:46 respuesta del servidor: 200 OK
+2024/05/04 01:04:46 Conexion exitosa
+2024/05/04 01:04:49 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:49 Proceso en ejecucion:  0
+2024/05/04 01:04:50 respuesta del servidor: 200 OK
+2024/05/04 01:04:50 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:50 Existe este dispositivo:  Teclado
+2024/05/04 01:04:50 Ip:  127.0.0.1
+2024/05/04 01:04:50 Puerto:  8005
+2024/05/04 01:04:50 respuesta del servidor: 200 OK
+2024/05/04 01:04:50 Conexion exitosa
+2024/05/04 01:04:53 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:53 Proceso en ejecucion:  0
+2024/05/04 01:04:54 respuesta del servidor: 200 OK
+2024/05/04 01:04:54 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:54 Existe este dispositivo:  Teclado
+2024/05/04 01:04:54 Ip:  127.0.0.1
+2024/05/04 01:04:54 Puerto:  8005
+2024/05/04 01:04:54 respuesta del servidor: 200 OK
+2024/05/04 01:04:54 Conexion exitosa
+2024/05/04 01:04:57 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:04:57 Proceso en ejecucion:  0
+2024/05/04 01:04:58 respuesta del servidor: 200 OK
+2024/05/04 01:04:58 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:04:58 Existe este dispositivo:  Teclado
+2024/05/04 01:04:58 Ip:  127.0.0.1
+2024/05/04 01:04:58 Puerto:  8005
+2024/05/04 01:04:58 respuesta del servidor: 200 OK
+2024/05/04 01:04:58 Conexion exitosa
+2024/05/04 01:05:01 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:01 Proceso en ejecucion:  0
+2024/05/04 01:05:02 respuesta del servidor: 200 OK
+2024/05/04 01:05:02 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:02 Existe este dispositivo:  Teclado
+2024/05/04 01:05:02 Ip:  127.0.0.1
+2024/05/04 01:05:02 Puerto:  8005
+2024/05/04 01:05:02 respuesta del servidor: 200 OK
+2024/05/04 01:05:02 Conexion exitosa
+2024/05/04 01:05:05 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:05 Proceso en ejecucion:  0
+2024/05/04 01:05:06 respuesta del servidor: 200 OK
+2024/05/04 01:05:06 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:06 Existe este dispositivo:  Teclado
+2024/05/04 01:05:06 Ip:  127.0.0.1
+2024/05/04 01:05:06 Puerto:  8005
+2024/05/04 01:05:06 respuesta del servidor: 200 OK
+2024/05/04 01:05:06 Conexion exitosa
+2024/05/04 01:05:09 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:09 Proceso en ejecucion:  0
+2024/05/04 01:05:10 respuesta del servidor: 200 OK
+2024/05/04 01:05:10 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:10 Existe este dispositivo:  Teclado
+2024/05/04 01:05:10 Ip:  127.0.0.1
+2024/05/04 01:05:10 Puerto:  8005
+2024/05/04 01:05:10 respuesta del servidor: 200 OK
+2024/05/04 01:05:10 Conexion exitosa
+2024/05/04 01:05:13 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:13 Proceso en ejecucion:  0
+2024/05/04 01:05:14 respuesta del servidor: 200 OK
+2024/05/04 01:05:14 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:14 Existe este dispositivo:  Teclado
+2024/05/04 01:05:14 Ip:  127.0.0.1
+2024/05/04 01:05:14 Puerto:  8005
+2024/05/04 01:05:14 respuesta del servidor: 200 OK
+2024/05/04 01:05:14 Conexion exitosa
+2024/05/04 01:05:17 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:17 Proceso en ejecucion:  0
+2024/05/04 01:05:18 respuesta del servidor: 200 OK
+2024/05/04 01:05:18 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:18 Existe este dispositivo:  Teclado
+2024/05/04 01:05:18 Ip:  127.0.0.1
+2024/05/04 01:05:18 Puerto:  8005
+2024/05/04 01:05:18 respuesta del servidor: 200 OK
+2024/05/04 01:05:18 Conexion exitosa
+2024/05/04 01:05:21 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:21 Proceso en ejecucion:  0
+2024/05/04 01:05:22 respuesta del servidor: 200 OK
+2024/05/04 01:05:22 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:22 Existe este dispositivo:  Teclado
+2024/05/04 01:05:22 Ip:  127.0.0.1
+2024/05/04 01:05:22 Puerto:  8005
+2024/05/04 01:05:22 respuesta del servidor: 200 OK
+2024/05/04 01:05:22 Conexion exitosa
+2024/05/04 01:05:25 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:25 Proceso en ejecucion:  0
+2024/05/04 01:05:26 respuesta del servidor: 200 OK
+2024/05/04 01:05:26 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:26 Existe este dispositivo:  Teclado
+2024/05/04 01:05:26 Ip:  127.0.0.1
+2024/05/04 01:05:26 Puerto:  8005
+2024/05/04 01:05:26 respuesta del servidor: 200 OK
+2024/05/04 01:05:26 Conexion exitosa
+2024/05/04 01:05:29 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:29 Proceso en ejecucion:  0
+2024/05/04 01:05:30 respuesta del servidor: 200 OK
+2024/05/04 01:05:30 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:30 Existe este dispositivo:  Teclado
+2024/05/04 01:05:30 Ip:  127.0.0.1
+2024/05/04 01:05:30 Puerto:  8005
+2024/05/04 01:05:30 respuesta del servidor: 200 OK
+2024/05/04 01:05:30 Conexion exitosa
+2024/05/04 01:05:33 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:33 Proceso en ejecucion:  0
+2024/05/04 01:05:34 respuesta del servidor: 200 OK
+2024/05/04 01:05:34 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:34 Existe este dispositivo:  Teclado
+2024/05/04 01:05:34 Ip:  127.0.0.1
+2024/05/04 01:05:34 Puerto:  8005
+2024/05/04 01:05:34 respuesta del servidor: 200 OK
+2024/05/04 01:05:34 Conexion exitosa
+2024/05/04 01:05:37 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:37 Proceso en ejecucion:  0
+2024/05/04 01:05:38 respuesta del servidor: 200 OK
+2024/05/04 01:05:38 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:38 Existe este dispositivo:  Teclado
+2024/05/04 01:05:38 Ip:  127.0.0.1
+2024/05/04 01:05:38 Puerto:  8005
+2024/05/04 01:05:38 respuesta del servidor: 200 OK
+2024/05/04 01:05:38 Conexion exitosa
+2024/05/04 01:05:41 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:05:41 Proceso en ejecucion:  0
+2024/05/04 01:05:42 respuesta del servidor: 200 OK
+2024/05/04 01:05:42 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:05:42 Existe este dispositivo:  Teclado
+2024/05/04 01:05:42 Ip:  127.0.0.1
+2024/05/04 01:05:42 Puerto:  8005
+2024/05/04 01:05:42 Se desconecto la IO
+2024/05/04 01:05:42 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/04 01:05:42 Error en la conexion
+2024/05/04 01:05:42 Error en la conexion
+2024/05/04 01:05:42 Finalizando proceso:  0
+2024/05/04 01:12:06 Soy un log
+2024/05/04 01:12:06 Escuchando en puerto: :8001
+2024/05/04 01:12:07 Interfaz:  Teclado
+2024/05/04 01:12:07 Tipo:  GENERICA
+2024/05/04 01:12:07 Ip:  127.0.0.1
+2024/05/04 01:12:07 Puerto:  8005
+2024/05/04 01:12:10 Se crea el Pid 0 en NEW
+2024/05/04 01:12:10 Proceso en Ready:  0
+2024/05/04 01:12:10 Proceso en ejecucion:  0
+2024/05/04 01:12:10 respuesta del servidor: 200 OK
+2024/05/04 01:12:11 respuesta del servidor: 200 OK
+2024/05/04 01:12:11 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:12:11 Existe este dispositivo:  Teclado
+2024/05/04 01:12:11 Ip:  127.0.0.1
+2024/05/04 01:12:11 Puerto:  8005
+2024/05/04 01:12:11 respuesta del servidor: 200 OK
+2024/05/04 01:12:11 Conexion exitosa
+2024/05/04 01:12:14 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:12:14 Proceso en ejecucion:  0
+2024/05/04 01:12:15 respuesta del servidor: 200 OK
+2024/05/04 01:12:15 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:12:15 Existe este dispositivo:  Teclado
+2024/05/04 01:12:15 Ip:  127.0.0.1
+2024/05/04 01:12:15 Puerto:  8005
+2024/05/04 01:12:15 respuesta del servidor: 200 OK
+2024/05/04 01:12:15 Conexion exitosa
+2024/05/04 01:12:18 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:12:18 Proceso en ejecucion:  0
+2024/05/04 01:12:19 respuesta del servidor: 200 OK
+2024/05/04 01:12:19 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/04 01:12:19 Existe este dispositivo:  Teclado
+2024/05/04 01:12:19 Ip:  127.0.0.1
+2024/05/04 01:12:19 Puerto:  8005
+2024/05/04 01:12:19 respuesta del servidor: 200 OK
+2024/05/04 01:12:19 Conexion exitosa
+2024/05/04 01:12:22 PASO TIEMPO DE BLOQUEO:  0
+2024/05/04 01:12:22 Proceso en ejecucion:  0
+2024/05/04 01:12:23 respuesta del servidor: 200 OK
+2024/05/04 01:12:23 respuesta del servidor MOtivo : EXIT
+2024/05/04 01:12:23 Proceso finalizado:  0
+2024/05/04 01:43:21 Soy un log
+2024/05/04 01:43:21 Escuchando en puerto: :8001
+2024/05/04 01:43:42 Se crea el Pid 0 en NEW
+2024/05/04 01:43:42 respuesta del servidor: 200 OK
+2024/05/04 01:43:45 Se crea el Pid 1 en NEW
+2024/05/04 01:43:45 respuesta del servidor: 200 OK
+2024/05/04 01:43:48 Se crea el Pid 2 en NEW
+2024/05/04 01:43:48 respuesta del servidor: 200 OK
+2024/05/04 01:43:55 Se crea el Pid 3 en NEW
+2024/05/04 01:43:55 respuesta del servidor: 200 OK
+2024/05/04 01:44:36 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:44:36 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:44:36 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:44:36 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 01:44:36 Proceso en ejecucion:  0
+2024/05/04 01:44:38 respuesta del servidor: 200 OK
+2024/05/04 01:44:38 respuesta del servidor: 200 OK
+2024/05/04 01:44:38 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 01:44:38 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 01:44:38 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 01:44:38 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 01:44:38 Proceso en ejecucion:  1
+2024/05/04 01:44:40 respuesta del servidor: 200 OK
+2024/05/04 01:44:41 respuesta del servidor: 200 OK
+2024/05/04 01:44:41 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 01:44:41 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 01:44:41 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 01:44:41 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 01:44:41 Proceso en ejecucion:  2
+2024/05/04 01:44:43 respuesta del servidor: 200 OK
+2024/05/04 01:44:43 respuesta del servidor: 200 OK
+2024/05/04 01:44:43 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 01:44:43 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 01:44:43 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 01:57:49 Soy un log
+2024/05/04 01:57:49 Escuchando en puerto: :8001
+2024/05/04 01:57:53 Se crea el Pid 0 en NEW
+2024/05/04 01:57:53 respuesta del servidor: 200 OK
+2024/05/04 01:57:54 Se crea el Pid 1 en NEW
+2024/05/04 01:57:54 respuesta del servidor: 200 OK
+2024/05/04 01:57:55 Se crea el Pid 2 en NEW
+2024/05/04 01:57:55 respuesta del servidor: 200 OK
+2024/05/04 01:57:56 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:57:56 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:57:56 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 01:57:56 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 01:57:56 Proceso en ejecucion:  0
+2024/05/04 01:57:58 respuesta del servidor: 200 OK
+2024/05/04 01:57:58 respuesta del servidor: 200 OK
+2024/05/04 01:57:58 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 01:57:58 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 01:57:58 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:01:31 Soy un log
+2024/05/04 02:01:31 Escuchando en puerto: :8001
+2024/05/04 02:01:37 Se crea el Pid 0 en NEW
+2024/05/04 02:01:37 respuesta del servidor: 200 OK
+2024/05/04 02:01:38 Se crea el Pid 1 en NEW
+2024/05/04 02:01:38 respuesta del servidor: 200 OK
+2024/05/04 02:01:39 Se crea el Pid 2 en NEW
+2024/05/04 02:01:39 respuesta del servidor: 200 OK
+2024/05/04 02:01:40 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:01:40 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:01:40 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:01:40 Proceso en ejecucion:  0
+2024/05/04 02:01:42 respuesta del servidor: 200 OK
+2024/05/04 02:01:42 respuesta del servidor: 200 OK
+2024/05/04 02:01:42 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:01:42 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:01:42 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:05:02 Soy un log
+2024/05/04 02:05:02 Escuchando en puerto: :8001
+2024/05/04 02:05:06 Se crea el Pid 0 en NEW
+2024/05/04 02:05:06 respuesta del servidor: 200 OK
+2024/05/04 02:05:07 Se crea el Pid 1 en NEW
+2024/05/04 02:05:07 respuesta del servidor: 200 OK
+2024/05/04 02:05:08 Se crea el Pid 2 en NEW
+2024/05/04 02:05:08 respuesta del servidor: 200 OK
+2024/05/04 02:05:09 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:05:09 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:05:09 Cantidad de procesos en Ready: 2
+2024/05/04 02:05:09 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:05:09 Proceso en ejecucion:  0
+2024/05/04 02:05:11 respuesta del servidor: 200 OK
+2024/05/04 02:05:11 respuesta del servidor: 200 OK
+2024/05/04 02:05:11 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:05:11 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:05:11 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:07:54 Soy un log
+2024/05/04 02:07:54 Escuchando en puerto: :8001
+2024/05/04 02:07:58 Se crea el Pid 0 en NEW
+2024/05/04 02:07:58 respuesta del servidor: 200 OK
+2024/05/04 02:07:59 Se crea el Pid 1 en NEW
+2024/05/04 02:07:59 respuesta del servidor: 200 OK
+2024/05/04 02:08:01 Se crea el Pid 2 en NEW
+2024/05/04 02:08:01 respuesta del servidor: 200 OK
+2024/05/04 02:08:02 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:08:02 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:08:02 Cantidad de procesos en Ready: 2
+2024/05/04 02:08:02 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:08:02 Proceso en ejecucion:  0
+2024/05/04 02:08:04 respuesta del servidor: 200 OK
+2024/05/04 02:08:04 respuesta del servidor: 200 OK
+2024/05/04 02:08:04 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:08:04 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:08:04 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:12:41 Soy un log
+2024/05/04 02:12:41 Escuchando en puerto: :8001
+2024/05/04 02:12:54 Se crea el Pid 0 en NEW
+2024/05/04 02:12:54 respuesta del servidor: 200 OK
+2024/05/04 02:12:56 Se crea el Pid 1 en NEW
+2024/05/04 02:12:56 respuesta del servidor: 200 OK
+2024/05/04 02:12:58 Se crea el Pid 2 en NEW
+2024/05/04 02:12:58 respuesta del servidor: 200 OK
+2024/05/04 02:13:00 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:13:00 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:13:00 Cantidad de procesos en Ready: 2
+2024/05/04 02:13:00 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:13:00 Proceso en ejecucion:  0
+2024/05/04 02:13:02 respuesta del servidor: 200 OK
+2024/05/04 02:13:02 respuesta del servidor: 200 OK
+2024/05/04 02:13:02 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:13:02 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:13:02 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:16:55 Soy un log
+2024/05/04 02:16:55 Escuchando en puerto: :8001
+2024/05/04 02:17:02 Se crea el Pid 0 en NEW
+2024/05/04 02:17:02 respuesta del servidor: 200 OK
+2024/05/04 02:17:04 Se crea el Pid 1 en NEW
+2024/05/04 02:17:04 respuesta del servidor: 200 OK
+2024/05/04 02:17:06 Se crea el Pid 2 en NEW
+2024/05/04 02:17:06 respuesta del servidor: 200 OK
+2024/05/04 02:17:08 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:17:08 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:17:08 Cantidad de procesos en Ready: 2
+2024/05/04 02:17:08 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:17:08 Proceso en ejecucion:  0
+2024/05/04 02:17:43 respuesta del servidor: 200 OK
+2024/05/04 02:17:43 respuesta del servidor MOtivo : EXIT
+2024/05/04 02:17:43 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 02:17:43 Finaliza el proceso 0 - Motivo: SUCCESS
+2024/05/04 02:17:43 Cantidad de procesos en Ready: 1
+2024/05/04 02:17:43 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:17:43 Proceso en ejecucion:  1
+2024/05/04 02:17:43 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:18:03 respuesta del servidor: 200 OK
+2024/05/04 02:18:03 respuesta del servidor MOtivo : EXIT
+2024/05/04 02:18:03 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 02:18:03 Finaliza el proceso 1 - Motivo: SUCCESS
+2024/05/04 02:18:03 Cantidad de procesos en Ready: 2
+2024/05/04 02:18:03 PID: 1 - Estado Anterior: EXIT - Estado Actual: EXECUTE
+2024/05/04 02:18:03 Proceso en ejecucion:  1
+2024/05/04 02:18:04 respuesta del servidor: 200 OK
+2024/05/04 02:18:04 respuesta del servidor MOtivo : EXIT
+2024/05/04 02:18:04 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 02:18:04 Finaliza el proceso 1 - Motivo: SUCCESS
+2024/05/04 02:22:26 Soy un log
+2024/05/04 02:22:26 Escuchando en puerto: :8001
+2024/05/04 02:22:33 Se crea el Pid 0 en NEW
+2024/05/04 02:22:33 respuesta del servidor: 200 OK
+2024/05/04 02:22:35 Se crea el Pid 1 en NEW
+2024/05/04 02:22:35 respuesta del servidor: 200 OK
+2024/05/04 02:22:37 Se crea el Pid 2 en NEW
+2024/05/04 02:22:37 respuesta del servidor: 200 OK
+2024/05/04 02:22:39 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:22:39 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:22:39 Cantidad de procesos en Ready: 2
+2024/05/04 02:22:39 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:22:39 Proceso en ejecucion:  0
+2024/05/04 02:22:41 respuesta del servidor: 200 OK
+2024/05/04 02:22:41 respuesta del servidor: 200 OK
+2024/05/04 02:22:41 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:22:41 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:22:41 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:24:58 Soy un log
+2024/05/04 02:24:58 Escuchando en puerto: :8001
+2024/05/04 02:25:05 Se crea el Pid 0 en NEW
+2024/05/04 02:25:05 respuesta del servidor: 200 OK
+2024/05/04 02:25:07 Se crea el Pid 1 en NEW
+2024/05/04 02:25:07 respuesta del servidor: 200 OK
+2024/05/04 02:25:09 Se crea el Pid 2 en NEW
+2024/05/04 02:25:09 respuesta del servidor: 200 OK
+2024/05/04 02:25:11 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:25:11 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:25:13 Cantidad de procesos en Ready: 2
+2024/05/04 02:25:13 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:25:13 Proceso en ejecucion:  0
+2024/05/04 02:25:15 respuesta del servidor: 200 OK
+2024/05/04 02:25:16 respuesta del servidor: 200 OK
+2024/05/04 02:25:16 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:25:16 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:25:16 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:26:08 Soy un log
+2024/05/04 02:26:08 Escuchando en puerto: :8001
+2024/05/04 02:26:18 Se crea el Pid 0 en NEW
+2024/05/04 02:26:18 respuesta del servidor: 200 OK
+2024/05/04 02:26:20 Se crea el Pid 1 en NEW
+2024/05/04 02:26:20 respuesta del servidor: 200 OK
+2024/05/04 02:26:22 Se crea el Pid 2 en NEW
+2024/05/04 02:26:22 respuesta del servidor: 200 OK
+2024/05/04 02:26:24 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:26:24 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:26:24 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:26:26 Cantidad de procesos en Ready: 3
+2024/05/04 02:26:26 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:26:26 Proceso en ejecucion:  0
+2024/05/04 02:26:28 respuesta del servidor: 200 OK
+2024/05/04 02:26:28 respuesta del servidor: 200 OK
+2024/05/04 02:26:28 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:26:28 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:26:28 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:28:08 Soy un log
+2024/05/04 02:28:08 Escuchando en puerto: :8001
+2024/05/04 02:28:08 Cantidad de procesos en Ready: 0
+2024/05/04 02:28:15 Se crea el Pid 0 en NEW
+2024/05/04 02:28:15 respuesta del servidor: 200 OK
+2024/05/04 02:28:17 Se crea el Pid 1 en NEW
+2024/05/04 02:28:17 respuesta del servidor: 200 OK
+2024/05/04 02:28:19 Se crea el Pid 2 en NEW
+2024/05/04 02:28:19 respuesta del servidor: 200 OK
+2024/05/04 02:28:21 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:28:21 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:28:21 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:28:23 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:28:23 Proceso en ejecucion:  0
+2024/05/04 02:28:25 respuesta del servidor: 200 OK
+2024/05/04 02:28:25 respuesta del servidor: 200 OK
+2024/05/04 02:28:25 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:28:25 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:28:25 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:28:25 Cantidad de procesos en Ready: 3
+2024/05/04 02:28:27 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:28:27 Proceso en ejecucion:  1
+2024/05/04 02:28:29 respuesta del servidor: 200 OK
+2024/05/04 02:28:29 respuesta del servidor: 200 OK
+2024/05/04 02:28:29 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:28:29 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 02:28:29 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:28:29 Cantidad de procesos en Ready: 3
+2024/05/04 02:28:31 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:28:31 Proceso en ejecucion:  2
+2024/05/04 02:28:33 respuesta del servidor: 200 OK
+2024/05/04 02:28:34 respuesta del servidor: 200 OK
+2024/05/04 02:28:34 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:28:34 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 02:28:34 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:28:34 Cantidad de procesos en Ready: 3
+2024/05/04 02:30:02 Soy un log
+2024/05/04 02:30:02 Escuchando en puerto: :8001
+2024/05/04 02:30:02 Cantidad de procesos en Ready: 0
+2024/05/04 02:30:09 Se crea el Pid 0 en NEW
+2024/05/04 02:30:09 respuesta del servidor: 200 OK
+2024/05/04 02:30:11 Se crea el Pid 1 en NEW
+2024/05/04 02:30:11 respuesta del servidor: 200 OK
+2024/05/04 02:30:13 Se crea el Pid 2 en NEW
+2024/05/04 02:30:13 respuesta del servidor: 200 OK
+2024/05/04 02:30:15 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:30:15 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:30:15 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:30:17 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:30:17 Proceso en ejecucion:  0
+2024/05/04 02:30:19 respuesta del servidor: 200 OK
+2024/05/04 02:30:19 respuesta del servidor: 200 OK
+2024/05/04 02:30:19 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:30:19 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:30:19 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:32:17 Se crea el Pid 3 en NEW
+2024/05/04 02:32:17 respuesta del servidor: 200 OK
+2024/05/04 02:32:19 Se crea el Pid 4 en NEW
+2024/05/04 02:32:19 respuesta del servidor: 200 OK
+2024/05/04 02:32:20 Se crea el Pid 5 en NEW
+2024/05/04 02:32:20 respuesta del servidor: 200 OK
+2024/05/04 02:32:24 Se crea el Pid 6 en NEW
+2024/05/04 02:32:24 respuesta del servidor: 200 OK
+2024/05/04 02:32:26 Se crea el Pid 7 en NEW
+2024/05/04 02:32:26 respuesta del servidor: 200 OK
+2024/05/04 02:32:28 Se crea el Pid 8 en NEW
+2024/05/04 02:32:28 respuesta del servidor: 200 OK
+2024/05/04 02:32:31 Se crea el Pid 9 en NEW
+2024/05/04 02:32:31 respuesta del servidor: 200 OK
+2024/05/04 02:32:32 Se crea el Pid 10 en NEW
+2024/05/04 02:32:32 respuesta del servidor: 200 OK
+2024/05/04 02:32:34 Se crea el Pid 11 en NEW
+2024/05/04 02:32:34 respuesta del servidor: 200 OK
+2024/05/04 02:39:09 Soy un log
+2024/05/04 02:39:09 Escuchando en puerto: :8001
+2024/05/04 02:39:09 Cantidad de procesos en Ready: 0
+2024/05/04 02:39:11 Se crea el Pid 0 en NEW
+2024/05/04 02:39:11 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:39:11 respuesta del servidor: 200 OK
+2024/05/04 02:39:13 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:39:13 Proceso en ejecucion:  0
+2024/05/04 02:39:15 respuesta del servidor: 200 OK
+2024/05/04 02:39:15 respuesta del servidor: 200 OK
+2024/05/04 02:39:15 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:39:15 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:39:15 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:39:16 DE ACA
+2024/05/04 02:39:16 NO PASE
+2024/05/04 02:39:16 Cantidad de procesos en Ready: 1
+2024/05/04 02:39:18 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:39:18 Proceso en ejecucion:  0
+2024/05/04 02:39:20 respuesta del servidor: 200 OK
+2024/05/04 02:39:21 respuesta del servidor: 200 OK
+2024/05/04 02:39:21 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:39:21 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:39:21 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:39:22 DE ACA
+2024/05/04 02:39:22 NO PASE
+2024/05/04 02:39:22 Cantidad de procesos en Ready: 1
+2024/05/04 02:39:24 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:39:24 Proceso en ejecucion:  0
+2024/05/04 02:39:26 respuesta del servidor: 200 OK
+2024/05/04 02:39:26 respuesta del servidor: 200 OK
+2024/05/04 02:39:26 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:39:26 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:39:26 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:39:27 DE ACA
+2024/05/04 02:39:27 NO PASE
+2024/05/04 02:39:27 Cantidad de procesos en Ready: 1
+2024/05/04 02:39:29 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:39:29 Proceso en ejecucion:  0
+2024/05/04 02:39:30 respuesta del servidor: 200 OK
+2024/05/04 02:39:30 respuesta del servidor MOtivo : EXIT
+2024/05/04 02:39:31 respuesta del servidor: 200 OK
+2024/05/04 02:39:31 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 02:39:31 Finaliza el proceso 0 - Motivo: SUCCESS
+2024/05/04 02:39:31 Cantidad de procesos en Ready: 0
+2024/05/04 02:40:37 Se crea el Pid 1 en NEW
+2024/05/04 02:40:37 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:40:37 respuesta del servidor: 200 OK
+2024/05/04 02:40:39 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:40:39 Proceso en ejecucion:  1
+2024/05/04 02:40:41 respuesta del servidor: 200 OK
+2024/05/04 02:40:41 respuesta del servidor: 200 OK
+2024/05/04 02:40:41 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:40:41 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 02:40:41 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:40:42 DE ACA
+2024/05/04 02:40:42 NO PASE
+2024/05/04 02:40:42 Cantidad de procesos en Ready: 1
+2024/05/04 02:40:44 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:40:44 Proceso en ejecucion:  1
+2024/05/04 02:40:46 respuesta del servidor: 200 OK
+2024/05/04 02:40:46 respuesta del servidor: 200 OK
+2024/05/04 02:40:46 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:40:46 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 02:40:46 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:40:47 DE ACA
+2024/05/04 02:40:47 NO PASE
+2024/05/04 02:40:47 Cantidad de procesos en Ready: 1
+2024/05/04 02:40:49 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:40:49 Proceso en ejecucion:  1
+2024/05/04 02:40:51 respuesta del servidor: 200 OK
+2024/05/04 02:40:51 respuesta del servidor: 200 OK
+2024/05/04 02:40:51 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:40:51 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 02:40:51 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:40:52 DE ACA
+2024/05/04 02:40:52 NO PASE
+2024/05/04 02:40:52 Cantidad de procesos en Ready: 1
+2024/05/04 02:40:54 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:40:54 Proceso en ejecucion:  1
+2024/05/04 02:40:55 respuesta del servidor: 200 OK
+2024/05/04 02:40:55 respuesta del servidor MOtivo : EXIT
+2024/05/04 02:40:56 respuesta del servidor: 200 OK
+2024/05/04 02:40:56 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 02:40:56 Finaliza el proceso 1 - Motivo: SUCCESS
+2024/05/04 02:40:56 Cantidad de procesos en Ready: 0
+2024/05/04 02:41:10 Soy un log
+2024/05/04 02:41:10 Escuchando en puerto: :8001
+2024/05/04 02:41:10 Cantidad de procesos en Ready: 0
+2024/05/04 02:41:19 Se crea el Pid 0 en NEW
+2024/05/04 02:41:19 respuesta del servidor: 200 OK
+2024/05/04 02:41:20 Se crea el Pid 1 en NEW
+2024/05/04 02:41:20 respuesta del servidor: 200 OK
+2024/05/04 02:41:21 Se crea el Pid 2 en NEW
+2024/05/04 02:41:21 respuesta del servidor: 200 OK
+2024/05/04 02:41:22 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:41:22 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:41:22 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:41:24 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:41:24 Proceso en ejecucion:  0
+2024/05/04 02:41:26 respuesta del servidor: 200 OK
+2024/05/04 02:41:27 respuesta del servidor: 200 OK
+2024/05/04 02:41:27 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:41:27 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:41:27 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:41:28 DE ACA
+2024/05/04 02:49:44 Se crea el Pid 3 en NEW
+2024/05/04 02:49:44 respuesta del servidor: 200 OK
+2024/05/04 02:49:46 Se crea el Pid 4 en NEW
+2024/05/04 02:49:46 respuesta del servidor: 200 OK
+2024/05/04 02:49:47 Se crea el Pid 5 en NEW
+2024/05/04 02:49:47 respuesta del servidor: 200 OK
+2024/05/04 02:49:48 Se crea el Pid 6 en NEW
+2024/05/04 02:49:48 respuesta del servidor: 200 OK
+2024/05/04 02:49:48 Se crea el Pid 7 en NEW
+2024/05/04 02:49:48 respuesta del servidor: 200 OK
+2024/05/04 02:56:41 Soy un log
+2024/05/04 02:56:41 Escuchando en puerto: :8001
+2024/05/04 02:56:41 Cantidad de procesos en Ready: 0
+2024/05/04 02:56:48 Se crea el Pid 0 en NEW
+2024/05/04 02:56:48 respuesta del servidor: 200 OK
+2024/05/04 02:56:49 Se crea el Pid 1 en NEW
+2024/05/04 02:56:49 respuesta del servidor: 200 OK
+2024/05/04 02:56:50 Se crea el Pid 2 en NEW
+2024/05/04 02:56:50 respuesta del servidor: 200 OK
+2024/05/04 02:56:51 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:56:51 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 02:56:53 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 02:56:53 Proceso en ejecucion:  0
+2024/05/04 02:56:55 respuesta del servidor: 200 OK
+2024/05/04 02:56:55 respuesta del servidor: 200 OK
+2024/05/04 02:56:55 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 02:56:55 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 02:56:55 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 02:56:56 DE ACA
+2024/05/04 02:57:15 Se crea el Pid 3 en NEW
+2024/05/04 02:57:15 respuesta del servidor: 200 OK
+2024/05/04 02:57:16 Se crea el Pid 4 en NEW
+2024/05/04 02:57:16 respuesta del servidor: 200 OK
+2024/05/04 03:02:15 Soy un log
+2024/05/04 03:02:15 Escuchando en puerto: :8001
+2024/05/04 03:02:15 Cantidad de procesos en Ready: 0
+2024/05/04 03:02:24 Se crea el Pid 0 en NEW
+2024/05/04 03:02:24 respuesta del servidor: 200 OK
+2024/05/04 03:02:25 Se crea el Pid 1 en NEW
+2024/05/04 03:02:25 respuesta del servidor: 200 OK
+2024/05/04 03:02:26 Se crea el Pid 2 en NEW
+2024/05/04 03:02:26 respuesta del servidor: 200 OK
+2024/05/04 03:02:27 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:02:27 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:02:27 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:02:29 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:29 Proceso en ejecucion:  0
+2024/05/04 03:02:31 respuesta del servidor: 200 OK
+2024/05/04 03:02:31 respuesta del servidor: 200 OK
+2024/05/04 03:02:31 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:31 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:02:31 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:31 DE ACA
+2024/05/04 03:02:31 NO PASE
+2024/05/04 03:02:31 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:33 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:33 Proceso en ejecucion:  1
+2024/05/04 03:02:35 respuesta del servidor: 200 OK
+2024/05/04 03:02:35 respuesta del servidor: 200 OK
+2024/05/04 03:02:35 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:35 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:02:35 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:35 DE ACA
+2024/05/04 03:02:35 NO PASE
+2024/05/04 03:02:35 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:37 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:37 Proceso en ejecucion:  2
+2024/05/04 03:02:39 respuesta del servidor: 200 OK
+2024/05/04 03:02:39 respuesta del servidor: 200 OK
+2024/05/04 03:02:39 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:39 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 03:02:39 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:39 DE ACA
+2024/05/04 03:02:39 NO PASE
+2024/05/04 03:02:39 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:41 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:41 Proceso en ejecucion:  0
+2024/05/04 03:02:43 respuesta del servidor: 200 OK
+2024/05/04 03:02:43 respuesta del servidor: 200 OK
+2024/05/04 03:02:43 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:43 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:02:43 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:43 DE ACA
+2024/05/04 03:02:43 NO PASE
+2024/05/04 03:02:43 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:45 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:45 Proceso en ejecucion:  1
+2024/05/04 03:02:47 respuesta del servidor: 200 OK
+2024/05/04 03:02:47 respuesta del servidor: 200 OK
+2024/05/04 03:02:47 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:47 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:02:47 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:47 DE ACA
+2024/05/04 03:02:47 NO PASE
+2024/05/04 03:02:47 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:49 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:49 Proceso en ejecucion:  2
+2024/05/04 03:02:51 respuesta del servidor: 200 OK
+2024/05/04 03:02:51 respuesta del servidor: 200 OK
+2024/05/04 03:02:51 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:51 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 03:02:51 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:51 DE ACA
+2024/05/04 03:02:51 NO PASE
+2024/05/04 03:02:51 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:53 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:53 Proceso en ejecucion:  0
+2024/05/04 03:02:55 respuesta del servidor: 200 OK
+2024/05/04 03:02:55 respuesta del servidor: 200 OK
+2024/05/04 03:02:55 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:55 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:02:55 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:55 DE ACA
+2024/05/04 03:02:55 NO PASE
+2024/05/04 03:02:55 Cantidad de procesos en Ready: 3
+2024/05/04 03:02:57 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:02:57 Proceso en ejecucion:  1
+2024/05/04 03:02:59 respuesta del servidor: 200 OK
+2024/05/04 03:02:59 respuesta del servidor: 200 OK
+2024/05/04 03:02:59 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:02:59 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:02:59 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:02:59 DE ACA
+2024/05/04 03:02:59 NO PASE
+2024/05/04 03:02:59 Cantidad de procesos en Ready: 3
+2024/05/04 03:03:01 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:01 Proceso en ejecucion:  2
+2024/05/04 03:03:03 respuesta del servidor: 200 OK
+2024/05/04 03:03:03 respuesta del servidor: 200 OK
+2024/05/04 03:03:03 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:03 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 03:03:03 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:03 DE ACA
+2024/05/04 03:03:03 NO PASE
+2024/05/04 03:03:03 Cantidad de procesos en Ready: 3
+2024/05/04 03:03:05 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:05 Proceso en ejecucion:  0
+2024/05/04 03:03:07 respuesta del servidor: 200 OK
+2024/05/04 03:03:07 respuesta del servidor: 200 OK
+2024/05/04 03:03:07 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:07 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:07 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:07 DE ACA
+2024/05/04 03:03:07 NO PASE
+2024/05/04 03:03:07 Cantidad de procesos en Ready: 3
+2024/05/04 03:03:09 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:09 Proceso en ejecucion:  1
+2024/05/04 03:03:11 respuesta del servidor: 200 OK
+2024/05/04 03:03:11 respuesta del servidor: 200 OK
+2024/05/04 03:03:11 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:11 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:11 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:11 DE ACA
+2024/05/04 03:03:11 NO PASE
+2024/05/04 03:03:11 Cantidad de procesos en Ready: 3
+2024/05/04 03:03:13 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:13 Proceso en ejecucion:  2
+2024/05/04 03:03:14 respuesta del servidor: 200 OK
+2024/05/04 03:03:14 respuesta del servidor MOtivo : EXIT
+2024/05/04 03:03:15 respuesta del servidor: 200 OK
+2024/05/04 03:03:15 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 03:03:15 Finaliza el proceso 2 - Motivo: SUCCESS
+2024/05/04 03:03:15 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:17 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:17 Proceso en ejecucion:  0
+2024/05/04 03:03:19 respuesta del servidor: 200 OK
+2024/05/04 03:03:19 respuesta del servidor: 200 OK
+2024/05/04 03:03:19 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:19 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:19 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:19 DE ACA
+2024/05/04 03:03:19 NO PASE
+2024/05/04 03:03:19 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:21 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:21 Proceso en ejecucion:  1
+2024/05/04 03:03:23 respuesta del servidor: 200 OK
+2024/05/04 03:03:23 respuesta del servidor: 200 OK
+2024/05/04 03:03:23 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:23 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:23 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:23 DE ACA
+2024/05/04 03:03:23 NO PASE
+2024/05/04 03:03:23 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:25 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:25 Proceso en ejecucion:  0
+2024/05/04 03:03:27 respuesta del servidor: 200 OK
+2024/05/04 03:03:27 respuesta del servidor: 200 OK
+2024/05/04 03:03:27 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:27 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:27 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:27 DE ACA
+2024/05/04 03:03:27 NO PASE
+2024/05/04 03:03:27 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:29 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:29 Proceso en ejecucion:  1
+2024/05/04 03:03:31 respuesta del servidor: 200 OK
+2024/05/04 03:03:31 respuesta del servidor: 200 OK
+2024/05/04 03:03:31 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:31 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:31 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:31 DE ACA
+2024/05/04 03:03:31 NO PASE
+2024/05/04 03:03:31 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:33 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:33 Proceso en ejecucion:  0
+2024/05/04 03:03:35 respuesta del servidor: 200 OK
+2024/05/04 03:03:35 respuesta del servidor: 200 OK
+2024/05/04 03:03:35 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:35 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:35 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:35 DE ACA
+2024/05/04 03:03:35 NO PASE
+2024/05/04 03:03:35 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:37 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:37 Proceso en ejecucion:  1
+2024/05/04 03:03:39 respuesta del servidor: 200 OK
+2024/05/04 03:03:39 respuesta del servidor: 200 OK
+2024/05/04 03:03:39 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:39 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:39 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:39 DE ACA
+2024/05/04 03:03:39 NO PASE
+2024/05/04 03:03:39 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:41 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:41 Proceso en ejecucion:  0
+2024/05/04 03:03:43 respuesta del servidor: 200 OK
+2024/05/04 03:03:43 respuesta del servidor: 200 OK
+2024/05/04 03:03:43 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:43 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:43 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:43 DE ACA
+2024/05/04 03:03:43 NO PASE
+2024/05/04 03:03:43 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:45 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:45 Proceso en ejecucion:  1
+2024/05/04 03:03:47 respuesta del servidor: 200 OK
+2024/05/04 03:03:47 respuesta del servidor: 200 OK
+2024/05/04 03:03:47 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:47 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:47 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:47 DE ACA
+2024/05/04 03:03:47 NO PASE
+2024/05/04 03:03:47 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:49 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:49 Proceso en ejecucion:  0
+2024/05/04 03:03:51 respuesta del servidor: 200 OK
+2024/05/04 03:03:51 respuesta del servidor: 200 OK
+2024/05/04 03:03:51 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:51 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:51 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:51 DE ACA
+2024/05/04 03:03:51 NO PASE
+2024/05/04 03:03:51 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:53 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:53 Proceso en ejecucion:  1
+2024/05/04 03:03:55 respuesta del servidor: 200 OK
+2024/05/04 03:03:55 respuesta del servidor: 200 OK
+2024/05/04 03:03:55 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:55 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:03:55 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:55 DE ACA
+2024/05/04 03:03:55 NO PASE
+2024/05/04 03:03:55 Cantidad de procesos en Ready: 2
+2024/05/04 03:03:57 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:03:57 Proceso en ejecucion:  0
+2024/05/04 03:03:59 respuesta del servidor: 200 OK
+2024/05/04 03:03:59 respuesta del servidor: 200 OK
+2024/05/04 03:03:59 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:03:59 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:03:59 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:03:59 DE ACA
+2024/05/04 03:03:59 NO PASE
+2024/05/04 03:03:59 Cantidad de procesos en Ready: 2
+2024/05/04 03:04:01 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:01 Proceso en ejecucion:  1
+2024/05/04 03:04:02 respuesta del servidor: 200 OK
+2024/05/04 03:04:02 respuesta del servidor MOtivo : EXIT
+2024/05/04 03:04:03 respuesta del servidor: 200 OK
+2024/05/04 03:04:03 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 03:04:03 Finaliza el proceso 1 - Motivo: SUCCESS
+2024/05/04 03:04:03 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:05 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:05 Proceso en ejecucion:  0
+2024/05/04 03:04:07 respuesta del servidor: 200 OK
+2024/05/04 03:04:07 respuesta del servidor: 200 OK
+2024/05/04 03:04:07 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:07 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:07 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:07 DE ACA
+2024/05/04 03:04:07 NO PASE
+2024/05/04 03:04:07 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:10 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:10 Proceso en ejecucion:  0
+2024/05/04 03:04:12 respuesta del servidor: 200 OK
+2024/05/04 03:04:12 respuesta del servidor: 200 OK
+2024/05/04 03:04:12 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:12 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:12 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:12 DE ACA
+2024/05/04 03:04:12 NO PASE
+2024/05/04 03:04:12 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:15 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:15 Proceso en ejecucion:  0
+2024/05/04 03:04:17 respuesta del servidor: 200 OK
+2024/05/04 03:04:17 respuesta del servidor: 200 OK
+2024/05/04 03:04:17 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:17 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:17 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:17 DE ACA
+2024/05/04 03:04:17 NO PASE
+2024/05/04 03:04:17 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:20 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:20 Proceso en ejecucion:  0
+2024/05/04 03:04:22 respuesta del servidor: 200 OK
+2024/05/04 03:04:22 respuesta del servidor: 200 OK
+2024/05/04 03:04:22 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:22 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:22 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:22 DE ACA
+2024/05/04 03:04:22 NO PASE
+2024/05/04 03:04:22 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:25 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:25 Proceso en ejecucion:  0
+2024/05/04 03:04:27 respuesta del servidor: 200 OK
+2024/05/04 03:04:28 respuesta del servidor: 200 OK
+2024/05/04 03:04:28 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:28 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:28 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:28 DE ACA
+2024/05/04 03:04:28 NO PASE
+2024/05/04 03:04:28 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:31 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:31 Proceso en ejecucion:  0
+2024/05/04 03:04:33 respuesta del servidor: 200 OK
+2024/05/04 03:04:33 respuesta del servidor: 200 OK
+2024/05/04 03:04:33 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:04:33 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:04:33 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:04:33 DE ACA
+2024/05/04 03:04:33 NO PASE
+2024/05/04 03:04:33 Cantidad de procesos en Ready: 1
+2024/05/04 03:04:36 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:04:36 Proceso en ejecucion:  0
+2024/05/04 03:04:38 respuesta del servidor: 200 OK
+2024/05/04 03:04:39 respuesta del servidor: 200 OK
+2024/05/04 03:04:39 respuesta del servidor MOtivo : EXIT
+2024/05/04 03:04:39 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 03:04:39 Finaliza el proceso 0 - Motivo: SUCCESS
+2024/05/04 03:04:39 Cantidad de procesos en Ready: 0
+2024/05/04 03:05:02 Se crea el Pid 3 en NEW
+2024/05/04 03:05:02 PID: 3 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:05:02 respuesta del servidor: 200 OK
+2024/05/04 03:05:04 PID: 3 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:05:04 Proceso en ejecucion:  3
+2024/05/04 03:05:06 respuesta del servidor: 200 OK
+2024/05/04 03:05:07 respuesta del servidor: 200 OK
+2024/05/04 03:05:07 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:05:07 PID: 3 - Desalojado por fin de Quantum
+2024/05/04 03:05:07 PID: 3 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:05:07 DE ACA
+2024/05/04 03:05:07 NO PASE
+2024/05/04 03:05:07 Cantidad de procesos en Ready: 1
+2024/05/04 03:05:10 PID: 3 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:05:10 Proceso en ejecucion:  3
+2024/05/04 03:05:12 respuesta del servidor: 200 OK
+2024/05/04 03:05:12 respuesta del servidor: 200 OK
+2024/05/04 03:05:12 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:05:12 PID: 3 - Desalojado por fin de Quantum
+2024/05/04 03:05:12 PID: 3 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:05:12 DE ACA
+2024/05/04 03:05:12 NO PASE
+2024/05/04 03:05:12 Cantidad de procesos en Ready: 1
+2024/05/04 03:05:15 PID: 3 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:05:15 Proceso en ejecucion:  3
+2024/05/04 03:05:17 respuesta del servidor: 200 OK
+2024/05/04 03:05:17 respuesta del servidor: 200 OK
+2024/05/04 03:05:17 respuesta del servidor MOtivo : EXIT
+2024/05/04 03:05:17 PID: 3 - Estado Anterior: EXECUTE - Estado Actual: EXIT
+2024/05/04 03:05:17 Finaliza el proceso 3 - Motivo: SUCCESS
+2024/05/04 03:05:17 Cantidad de procesos en Ready: 0
+2024/05/04 03:06:32 Soy un log
+2024/05/04 03:06:32 Escuchando en puerto: :8001
+2024/05/04 03:06:32 Cantidad de procesos en Ready: 0
+2024/05/04 03:06:39 Se crea el Pid 0 en NEW
+2024/05/04 03:06:39 respuesta del servidor: 200 OK
+2024/05/04 03:06:40 Se crea el Pid 1 en NEW
+2024/05/04 03:06:40 respuesta del servidor: 200 OK
+2024/05/04 03:06:41 Se crea el Pid 2 en NEW
+2024/05/04 03:06:41 respuesta del servidor: 200 OK
+2024/05/04 03:06:42 PID: 0 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:06:42 PID: 1 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:06:42 PID: 2 - Estado Anterior: NEW - Estado Actual: READY
+2024/05/04 03:06:44 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:06:44 Proceso en ejecucion:  0
+2024/05/04 03:06:46 respuesta del servidor: 200 OK
+2024/05/04 03:06:46 respuesta del servidor: 200 OK
+2024/05/04 03:06:46 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:06:46 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:06:46 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:06:46 DE ACA
+2024/05/04 03:06:46 NO PASE
+2024/05/04 03:06:46 Cantidad de procesos en Ready: 3
+2024/05/04 03:06:48 PID: 1 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:06:48 Proceso en ejecucion:  1
+2024/05/04 03:06:50 respuesta del servidor: 200 OK
+2024/05/04 03:06:50 respuesta del servidor: 200 OK
+2024/05/04 03:06:50 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:06:50 PID: 1 - Desalojado por fin de Quantum
+2024/05/04 03:06:50 PID: 1 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:06:50 DE ACA
+2024/05/04 03:06:50 NO PASE
+2024/05/04 03:06:50 Cantidad de procesos en Ready: 3
+2024/05/04 03:06:52 PID: 2 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:06:52 Proceso en ejecucion:  2
+2024/05/04 03:06:54 respuesta del servidor: 200 OK
+2024/05/04 03:06:55 respuesta del servidor: 200 OK
+2024/05/04 03:06:55 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:06:55 PID: 2 - Desalojado por fin de Quantum
+2024/05/04 03:06:55 PID: 2 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:06:55 DE ACA
+2024/05/04 03:06:55 NO PASE
+2024/05/04 03:06:55 Cantidad de procesos en Ready: 3
+2024/05/04 03:06:57 PID: 0 - Estado Anterior: READY - Estado Actual: EXECUTE
+2024/05/04 03:06:57 Proceso en ejecucion:  0
+2024/05/04 03:06:59 respuesta del servidor: 200 OK
+2024/05/04 03:07:00 respuesta del servidor: 200 OK
+2024/05/04 03:07:00 respuesta del servidor MOtivo : FIN_QUANTUM
+2024/05/04 03:07:00 PID: 0 - Desalojado por fin de Quantum
+2024/05/04 03:07:00 PID: 0 - Estado Anterior: EXECUTE - Estado Actual: READY
+2024/05/04 03:07:00 DE ACA
+2024/05/04 03:07:00 NO PASE
+2024/05/04 03:07:00 Cantidad de procesos en Ready: 3

@@ -26,8 +26,7 @@ func Interrupir_Proceso(w http.ResponseWriter, r *http.Request) {
 		w.Write([]byte("Error al decodificar motivo"))
 		return
 	}
-	log.Println("Me llego una interrupcion desde kernel")
-
+	log.Println("INTERRUPCION DE PROCESO")
 	log.Println("Motivo: ", motivo.Mensaje)
 
 	interruptor_quantum = 1
@@ -48,7 +47,7 @@ func Recibir_contexto(w http.ResponseWriter, r *http.Request) {
 		w.Write([]byte("Error al decodificar pcb"))
 		return
 	}
-	log.Println("Me llego un proceso desde kernel")
+	log.Println("LLEGO UN PROCESO DEL KERNEL")
 
 	pcb, err := Ejecutar_proceso(contexto)
 	if err != nil {
@@ -123,6 +122,8 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 		instruccion, err := Fetch(pcb)
 
+		log.Printf("PID: %d - FETCH - Program Counter : %d", pcb.Pid, pcb.Program_counter) //LOG OBLIGATORIO
+
 		if err != nil {
 			log.Println("Error al obtener instruccion")
 			return nil, err
@@ -143,6 +144,8 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			valor := strings.TrimRight(palabras[2], "\n")
 
+			log.Printf("PID: %d - Ejecutando: SET - %s %s", pcb.Pid, registro, valor) //LOG OBLIGATORIO
+
 			//pasar a entero valor
 			valorInt, err := strconv.Atoi(valor)
 			if err != nil {
@@ -161,11 +164,13 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				Obtener_setear_valor_registro8(pcb, registro, valor8)
 			}
 
-			log.Print("Registro BX: " + strconv.Itoa(int(pcb.BX)))
+			//log.Print("Registro BX: " + strconv.Itoa(int(pcb.BX)))
 
 		case "SUM":
 			primerRegistro := palabras[1]
 			segundoRegistro := strings.TrimRight(palabras[2], "\n")
+
+			log.Printf("PID: %d - Ejecutando: SUM - %s %s", pcb.Pid, primerRegistro, segundoRegistro) //LOG OBLIGATORIO
 
 			prefijo := primerRegistro[:1]
 
@@ -177,7 +182,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				}
 				Sumar_valor_registro32(pcb, primerRegistro, valor1)
 
-				log.Print("Registro EAX: " + strconv.Itoa(int(pcb.EAX)))
+				//log.Print("Registro EAX: " + strconv.Itoa(int(pcb.EAX)))
 
 			} else {
 				valor1, err := Obtener_valor_registro8(pcb, segundoRegistro)
@@ -193,6 +198,8 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 		case "SUB":
 			primerRegistro := palabras[1]
 			segundoRegistro := strings.TrimRight(palabras[2], "\n")
+
+			log.Printf("PID: %d - Ejecutando: SUB - %s %s", pcb.Pid, primerRegistro, segundoRegistro) //LOG OBLIGATORIO
 
 			prefijo := primerRegistro[:1]
 
@@ -214,14 +221,16 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				}
 				Restar_valor_registro8(pcb, primerRegistro, valor1)
 
-				log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
+				//log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
 			}
 
 		case "JNZ":
 			registro := palabras[1]
-			pcIntruccion := strings.TrimRight(palabras[2], "\n")
+			pcInstruccion := strings.TrimRight(palabras[2], "\n")
 
-			pcInstruccion, err := strconv.Atoi(pcIntruccion)
+			log.Printf("PID: %d - Ejecutando: JNZ - %s %s", pcb.Pid, registro, pcInstruccion) //LOG OBLIGATORIO
+
+			otroPC, err := strconv.Atoi(pcInstruccion)
 			if err != nil {
 				fmt.Println("Error al convertir el string a entero:", err)
 				return nil, err
@@ -234,7 +243,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			}
 
 			if verificador {
-				pcb.Program_counter = pcInstruccion
+				pcb.Program_counter = otroPC
 				log.Println("Instruccion a ejecutar: ", pcInstruccion)
 			} else {
 				log.Println("No se cumple la condicion")
@@ -246,9 +255,13 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			unidadesTrabajo := strings.TrimRight(palabras[2], "\n")
 
+			log.Printf("PID: %d - Ejecutando: IO_GEN_SLEEP - %s %s", pcb.Pid, nombreIO, unidadesTrabajo) //LOG OBLIGATORIO
+
 			pcb.Bloqueo.Motivo = "IO_GEN_SLEEP"
 			pcb.Bloqueo.Parametro1 = nombreIO
 			pcb.Bloqueo.Parametro2 = unidadesTrabajo
+
+			pcb.Program_counter++
 
 			return pcb, nil
 

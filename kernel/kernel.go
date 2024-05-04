@@ -43,6 +43,8 @@ func main() {
 
 	go planificador.IniciarPlanificadorLargoPlazo(sem_multiprogramacion)
 
+	go planificador.PlanificadorCortoPlazo(sem_multiprogramacion)
+
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)

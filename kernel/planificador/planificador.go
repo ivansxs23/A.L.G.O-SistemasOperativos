@@ -33,12 +33,11 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 		globales.ListaReady = append(globales.ListaReady, pcb)
 
 		CambiarEstadoPcb(pcb, "READY")
-
 		CambioEstadoProceso(pcb.Pid, "READY")
 
-		go PlanificadorCortoPlazo(chanMultiprogramacion)
+		//log.Println("Proceso en Ready: ", pcb.Pid)
 
-		log.Println("Proceso en Ready: ", pcb.Pid)
+		globales.CanalParaEjecutar <- 1
 
 	}
 
@@ -47,8 +46,14 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 	for {
-		globales.CanalBloqueado <- 1
-		globales.CanalExecute <- 1
+
+		log.Printf("Cantidad de procesos en Ready: %d", len(globales.ListaReady))
+
+		<-globales.CanalParaEjecutar
+
+		time.Sleep(2 * time.Second)
+
+		//log.Printf("Cantidad de procesos en Ready: %d", len(globales.ListaReady))
 
 		var pcb *estructuras.Pcb
 
@@ -104,30 +109,33 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			//cambio de estado
 			CambiarEstadoPcb(pcb, "EXIT")
 			CambioEstadoProceso(pcb.Pid, "EXIT")
-			log.Println("Proceso finalizado: ", pcb.Pid)
-			<-globales.CanalExecute
-			//salir del for
-			return
+			log.Printf("Finaliza el proceso %d - Motivo: SUCCESS", pcb.Pid)
+			<-chanMultiprogramacion
 		case "FIN_QUANTUM":
+			log.Printf("PID: %d - Desalojado por fin de Quantum", pcb.Pid)
 			//cambio de estado
 			CambiarEstadoPcb(pcb, "READY")
 			CambioEstadoProceso(pcb.Pid, "READY")
 			//agregar a ready
 			globales.ListaReady = append(globales.ListaReady, pcb)
-			log.Println("Proceso en Ready: ", pcb.Pid)
+
+			log.Println("DE ACA")
+			go func() {
+				globales.CanalParaEjecutar <- 1
+			}()
+			log.Println("NO PASE")
 		case "IO_GEN_SLEEP":
+			log.Printf("PID: %d - Bloqueado por: INTERFAZ", pcb.Pid)
 			//cambio de estado
 			CambiarEstadoPcb(pcb, "BLOCKED")
 			CambioEstadoProceso(pcb.Pid, "BLOCKED")
 			//agregar a blocked
 			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
-			<-globales.CanalExecute
 
 		default:
 			log.Println("Error en el motivo")
 		}
 
-		//<-globales.CanalExecute
 	}
 }
 
@@ -192,6 +200,7 @@ func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
 }
 
 func CambiarEstadoPcb(pcb *estructuras.Pcb, estado string) {
+	log.Printf("PID: %d - Estado Anterior: %s - Estado Actual: %s", pcb.Pid, pcb.Estado, estado)
 	pcb.Estado = estado
 }
 
@@ -211,13 +220,9 @@ func CrearProceso(pid int) {
 	globales.ListaNew = append(globales.ListaNew, Pcb)
 	//mutex.Unlock()
 
-	//ListarNew()
-
-	//enviar_pcb_a_cpu(Pcb) //para probar
+	log.Printf("Se crea el Pid %d en NEW\n", pid)
 
 	globales.HayPCBsEnNew <- 1
-
-	log.Printf("Se crea el Pid %d en NEW\n", pid)
 
 	//fmt.Println("Estados Por Proceso: ", globales.EstadoProceso)
 
@@ -268,10 +273,10 @@ func Bloqueo_IO_GENERICO(pcb *estructuras.Pcb, canal chan estructuras.Pcb, nombr
 				unidades := globales.ListaInterfacesGenericas[nombre]
 				time.Sleep(time.Duration(tiempo) * time.Duration(unidades) * time.Millisecond)
 				log.Println("PASO TIEMPO DE BLOQUEO: ", pcb.Pid)
-				<-globales.CanalBloqueado
 				CambiarEstadoPcb(pcb, "READY")
 				CambioEstadoProceso(pcb.Pid, "READY")
 				globales.ListaReady = append(globales.ListaReady, pcb)
+				globales.CanalParaEjecutar <- 1
 				return
 			} else {
 				log.Println("Error en la conexion")
