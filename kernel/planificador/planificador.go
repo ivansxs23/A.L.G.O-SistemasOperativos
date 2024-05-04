@@ -6,10 +6,12 @@ import (
 	"fmt"
 	"log"
 	"net/http"
+	"strconv"
 	"time"
 
 	"github.com/sisoputnfrba/tp-golang/kernel/config"
 	"github.com/sisoputnfrba/tp-golang/kernel/globales"
+	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
@@ -45,7 +47,7 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 	for {
-
+		globales.CanalBloqueado <- 1
 		globales.CanalExecute <- 1
 
 		var pcb *estructuras.Pcb
@@ -95,7 +97,7 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 		Actualizar_pcb(pcb, pcbContexto)
 
-		switch pcbContexto.Motivo {
+		switch pcbContexto.Bloqueo.Motivo {
 		case "EXIT":
 			//finalizar Proceso
 			//finalizar_proceso()
@@ -113,13 +115,19 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			//agregar a ready
 			globales.ListaReady = append(globales.ListaReady, pcb)
 			log.Println("Proceso en Ready: ", pcb.Pid)
-		case "IO_GENERICO":
+		case "IO_GEN_SLEEP":
+			//cambio de estado
+			CambiarEstadoPcb(pcb, "BLOCKED")
+			CambioEstadoProceso(pcb.Pid, "BLOCKED")
+			//agregar a blocked
+			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
+			<-globales.CanalExecute
 
 		default:
 			log.Println("Error en el motivo")
 		}
 
-		<-globales.CanalExecute
+		//<-globales.CanalExecute
 	}
 }
 
@@ -158,7 +166,8 @@ func Actualizar_pcb(pcb *estructuras.Pcb, pcbContexto *estructuras.Pcb_contexto)
 func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
 	contexto := estructuras.Pcb_contexto{Pid: pcb.Pid, Program_counter: pcb.Program_counter,
 		AX: pcb.AX, BX: pcb.BX, CX: pcb.CX, DX: pcb.DX,
-		EAX: pcb.EAX, EBX: pcb.EBX, ECX: pcb.ECX, EDX: pcb.EDX, SI: pcb.SI, DI: pcb.DI, Motivo: ""}
+		EAX: pcb.EAX, EBX: pcb.EBX, ECX: pcb.ECX, EDX: pcb.EDX, SI: pcb.SI, DI: pcb.DI,
+		Bloqueo: &estructuras.Motivo{Motivo: "", Parametro1: "", Parametro2: "", Parametro3: "", Parametro4: "", Parametro5: ""}}
 
 	body, err := json.Marshal(contexto)
 	if err != nil {
@@ -176,7 +185,7 @@ func enviar_pcb_a_cpu(pcb *estructuras.Pcb) {
 	json.NewDecoder(resp.Body).Decode(&pcbNuevo)
 
 	log.Printf("respuesta del servidor: %s", resp.Status)
-	log.Printf("respuesta del servidor MOtivo : %s", pcbNuevo.Motivo)
+	log.Printf("respuesta del servidor MOtivo : %s", pcbNuevo.Bloqueo.Motivo)
 
 	Contexto <- pcbNuevo
 
@@ -238,4 +247,70 @@ func ListarNew() {
 	}
 
 	fmt.Println("Lista de procesos en estado NEW: ", ListaPids)
+}
+
+func Bloqueo_IO_GENERICO(pcb *estructuras.Pcb, canal chan estructuras.Pcb, nombre string, tiempo string) {
+
+	//checkear que este exista en la lista de dispositivos
+	for _, io := range globales.ListaInterfacesGeneral {
+		if io.Nombre == nombre {
+			log.Println("Existe este dispositivo: ", nombre)
+			confirmacion, err := RequestConexion(io.Port, io.Ip)
+			if err != nil {
+				log.Println("Error en la conexion")
+			}
+			if confirmacion {
+				log.Println("Conexion exitosa")
+				tiempo, err := strconv.Atoi(tiempo)
+				if err != nil {
+					log.Println("Error al convertir el tiempo")
+				}
+				unidades := globales.ListaInterfacesGenericas[nombre]
+				time.Sleep(time.Duration(tiempo) * time.Duration(unidades) * time.Millisecond)
+				log.Println("PASO TIEMPO DE BLOQUEO: ", pcb.Pid)
+				<-globales.CanalBloqueado
+				CambiarEstadoPcb(pcb, "READY")
+				CambioEstadoProceso(pcb.Pid, "READY")
+				globales.ListaReady = append(globales.ListaReady, pcb)
+				return
+			} else {
+				log.Println("Error en la conexion")
+				log.Println("Finalizando proceso: ", pcb.Pid)
+				CambiarEstadoPcb(pcb, "EXIT")
+				CambioEstadoProceso(pcb.Pid, "EXIT")
+				<-canal
+				return
+			}
+		}
+	}
+	log.Println("No existe este dispositivo: ", nombre)
+	log.Println("Finalizando proceso: ", pcb.Pid)
+	CambiarEstadoPcb(pcb, "EXIT")
+	CambioEstadoProceso(pcb.Pid, "EXIT")
+	<-canal
+}
+
+func RequestConexion(puerto int, ip string) (bool, error) {
+
+	log.Println("Ip: ", ip)
+	log.Println("Puerto: ", puerto)
+
+	mensaje := cliente.Mensaje{Mensaje: "hola"}
+
+	body, err := json.Marshal(mensaje)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/kernel", ip, puerto)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("Se desconecto la IO")
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", ip, puerto)
+		return false, err
+	}
+
+	log.Printf("respuesta del servidor: %s", resp.Status)
+	return true, nil
+
 }

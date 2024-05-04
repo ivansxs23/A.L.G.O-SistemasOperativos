@@ -96450,3 +96450,39 @@ created by net/http.(*Server).Serve
 2024/05/01 22:28:20 Instruccion jojo: EXIT
 2024/05/01 22:28:20 Ejecutando: EXIT
 2024/05/01 22:28:20 PCB:  6
+2024/05/03 22:30:04 Soy un log
+2024/05/03 22:30:04 Escuchando en puerto: :8003
+2024/05/03 22:32:07 Me llego un proceso desde kernel
+2024/05/03 22:32:07 Fetch
+2024/05/03 22:32:08 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:32:08 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:32:08 PCB:  0
+2024/05/03 22:32:53 Soy un log
+2024/05/03 22:32:53 Escuchando en puerto: :8003
+2024/05/03 22:33:00 Me llego un proceso desde kernel
+2024/05/03 22:33:00 Fetch
+2024/05/03 22:33:01 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:33:01 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:33:01 PCB:  0
+2024/05/03 22:35:52 Soy un log
+2024/05/03 22:35:52 Escuchando en puerto: :8003
+2024/05/03 22:35:57 Me llego un proceso desde kernel
+2024/05/03 22:35:57 Fetch
+2024/05/03 22:35:58 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:35:58 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:35:58 PCB:  0
+2024/05/03 22:46:20 Soy un log
+2024/05/03 22:46:20 Escuchando en puerto: :8003
+2024/05/03 22:46:57 Me llego un proceso desde kernel
+2024/05/03 22:46:57 Fetch
+2024/05/03 22:46:58 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:46:58 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/03 22:46:58 PCB:  0

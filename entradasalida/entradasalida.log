@@ -2,3 +2,207 @@
 2024/04/17 18:57:50 Configuracion cargada: &{Port:8005 Type:STDOUT Unit_work_time:250 Ip_kernel:127.0.0.1 Port_kernel:8001 Ip_memory:127.0.0.1 Port_memory:8002 Dialfs_path:/home/utnso/dialfs Dialfs_block_size:64 Dialfs_block_count:1024}
 2024/04/17 18:58:08 Me llego un mensaje de un cliente
 2024/04/17 18:58:08 {Mensaje:Hola}
+2024/05/02 00:01:41 Soy un log
+2024/05/02 00:01:41 Configuracion cargada: &{Port:8005 Type:STDOUT Unit_work_time:250 Ip_kernel:127.0.0.1 Port_kernel:8001 Ip_memory:127.0.0.1 Port_memory:8002 Dialfs_path:/home/utnso/dialfs Dialfs_block_size:64 Dialfs_block_count:1024}
+2024/05/02 00:02:03 Soy un log
+2024/05/02 00:02:03 Configuracion cargada: &{Port:8005 Type:STDOUT Unit_work_time:250 Ip_kernel:127.0.0.1 Port_kernel:8001 Ip_memory:127.0.0.1 Port_memory:8002 Dialfs_path:/home/utnso/dialfs Dialfs_block_size:64 Dialfs_block_count:1024}
+2024/05/02 00:02:41 Soy un log
+2024/05/02 00:02:41 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+2024/05/02 00:02:41 Configuracion cargada: &{Port:8005 Type:STDOUT Unit_work_time:250 Ip_kernel:127.0.0.1 Port_kernel:8001 Ip_memory:127.0.0.1 Port_memory:8002 Dialfs_path:/home/utnso/dialfs Dialfs_block_size:64 Dialfs_block_count:1024}
+2024/05/02 00:04:59 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 00:04:59 Nombre IO: Teclado
+: 
+2024/05/02 01:00:01 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:00:01 Nombre IO: Teclado
+: 
+2024/05/02 01:01:19 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:01:19 Nombre IO: Teclado
+: 
+2024/05/02 01:01:19 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/02 01:01:26 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:01:26 Nombre IO: Teclado
+: 
+2024/05/02 01:01:55 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:01:55 Nombre IO: Teclado
+: 
+2024/05/02 01:02:55 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:02:55 Nombre IO: Teclado
+: 
+2024/05/02 01:04:21 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:04:21 Nombre IO: Teclado
+: 
+2024/05/02 01:04:21 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/02 01:04:25 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:04:25 Nombre IO: Teclado
+: 
+2024/05/02 01:05:19 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/02 01:05:19 Nombre IO: Teclado
+: 
+2024/05/03 19:38:16 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:38:16 Nombre IO: Teclado
+: 
+2024/05/03 19:39:15 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:39:15 Nombre IO: Teclado
+: 
+2024/05/03 19:41:18 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:41:18 Nombre IO: Teclado
+: 
+2024/05/03 19:41:37 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:41:37 Nombre IO: Teclado
+: 
+2024/05/03 19:41:37 PAseeeee
+2024/05/03 19:42:25 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:42:25 Nombre IO: Teclado
+: 
+2024/05/03 19:42:25 Config :  <nil>
+2024/05/03 19:42:25 PAseeeee
+2024/05/03 19:42:35 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:42:35 Nombre IO: Teclado
+: 
+2024/05/03 19:42:35 Config :  <nil>
+2024/05/03 19:42:35 PAseeeee
+2024/05/03 19:43:33 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/
+ 
+2024/05/03 19:43:33 Nombre IO: Teclado
+: 
+2024/05/03 19:44:42 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 19:44:42 Nombre IO: Teclado
+: 
+2024/05/03 19:44:42 Config : 127.0.0.1
+2024/05/03 19:44:42 PAseeeee
+2024/05/03 19:44:42 PAseeeee
+2024/05/03 19:44:42 respuesta del servidor: 200 OK
+2024/05/03 19:51:48 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 19:51:48 Nombre IO: Teclado
+: 
+2024/05/03 19:51:48 Config : 127.0.0.1
+2024/05/03 19:51:53 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 19:52:30 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 19:52:30 Nombre IO: Teclado
+: 
+2024/05/03 19:52:30 Config : 127.0.0.1
+2024/05/03 19:52:35 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 19:55:24 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 19:55:24 Nombre IO: Teclado
+: 
+2024/05/03 19:55:24 Config : 127.0.0.1
+2024/05/03 19:55:29 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:00:28 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:00:28 Nombre IO: Teclado
+: 
+2024/05/03 20:00:28 Config : 127.0.0.1
+2024/05/03 20:00:33 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:02:19 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:02:19 Nombre IO: Teclado
+: 
+2024/05/03 20:02:24 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:02:40 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:02:40 Nombre IO: Teclado
+: 
+2024/05/03 20:15:24 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:15:24 Nombre IO: Teclado
+: 
+2024/05/03 20:15:29 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:17:18 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:17:18 Nombre IO: Teclado
+: 
+2024/05/03 20:17:23 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:28:06 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:28:06 Nombre IO: Teclado
+: 
+2024/05/03 20:28:11 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 20:30:41 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:30:41 Nombre IO: Teclado
+: 
+2024/05/03 20:30:41 respuesta del servidor: 200 OK
+2024/05/03 20:31:48 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:31:48 Nombre IO: Teclado
+: 
+2024/05/03 20:31:48 respuesta del servidor: 200 OK
+2024/05/03 20:32:11 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:32:11 Nombre IO: Teclado
+: 
+2024/05/03 20:32:11 respuesta del servidor: 200 OK
+2024/05/03 20:33:16 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:33:16 Nombre IO: Teclado
+: 
+2024/05/03 20:33:16 respuesta del servidor: 200 OK
+2024/05/03 20:34:08 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:34:08 Nombre IO: Teclado
+: 
+2024/05/03 20:34:08 respuesta del servidor: 200 OK
+2024/05/03 20:34:24 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 20:34:24 Nombre IO: Teclado
+: 
+2024/05/03 20:34:24 respuesta del servidor: 200 OK
+2024/05/03 21:07:53 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 21:07:53 Nombre IO: Teclado
+: 
+2024/05/03 21:07:53 respuesta del servidor: 200 OK
+2024/05/03 21:16:22 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 21:16:22 Nombre IO: Teclado
+: 
+2024/05/03 21:16:22 error enviando mensaje a ip:127.0.0.1 puerto:8001
+2024/05/03 21:16:34 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 21:16:34 Nombre IO: Teclado
+: 
+2024/05/03 21:16:34 respuesta del servidor: 200 OK
+2024/05/03 21:16:40 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 21:16:40 Nombre IO: Teclado
+: 
+2024/05/03 21:16:40 respuesta del servidor: 400 Bad Request
+2024/05/03 22:31:49 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 22:31:49 Nombre IO: Teclado
+: 
+2024/05/03 22:31:49 respuesta del servidor: 200 OK
+2024/05/03 22:32:58 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 22:32:58 Nombre IO: Teclado
+: 
+2024/05/03 22:32:58 respuesta del servidor: 200 OK
+2024/05/03 22:35:55 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 22:35:55 Nombre IO: Teclado
+: 
+2024/05/03 22:35:55 respuesta del servidor: 200 OK
+2024/05/03 22:46:48 Path: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json
+ 
+2024/05/03 22:46:48 Nombre IO: Teclado
+: 
+2024/05/03 22:46:48 respuesta del servidor: 200 OK

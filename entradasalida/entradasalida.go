@@ -1,6 +1,8 @@
 package main
 
 import (
+	"bytes"
+	"encoding/json"
 	"fmt"
 	"log"
 	"net/http"
@@ -9,10 +11,13 @@ import (
 
 	"github.com/sisoputnfrba/tp-golang/entradasalida/config"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
+	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
 
 func main() {
+
+	//fmt.Print(os.Args)
 
 	directorioActual, erro := os.Getwd()
 	if erro != nil {
@@ -21,23 +26,20 @@ func main() {
 	}
 
 	cliente.ConfigurarLogger("entradasalida", directorioActual)
-	log.Println("Soy un log")
 
-	path_json := directorioActual + "/config.json"
+	nombreIO := os.Args[1]
+	pathIo := os.Args[2]
 
-	config.Io = config.IniciarConfiguracion(path_json) //path hardcodeado
+	log.Printf("Path: %s\n ", pathIo)
+	log.Printf("Nombre IO: %s\n: ", nombreIO)
 
-	log.Printf("Configuracion cargada: %+v\n", config.Io)
-	// validar que la config este cargada correctamente
+	config.Io = config.IniciarConfiguracion(pathIo) // "/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/entradasalida/config.json"
 
-	if config.Io == nil {
-		log.Println("Error al cargar la configuración")
-		return
-	}
+	ConectarseConKernel(nombreIO)
 
 	mux := http.NewServeMux()
-
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
+	mux.HandleFunc("/kernel", PeticionKernel)
 
 	puerto := strconv.Itoa(config.Io.Port)
 	puerto = ":" + puerto
@@ -48,6 +50,42 @@ func main() {
 		panic(err)
 	}
 
-	//crear un channel para recibir mensajes de otros modulos
+}
 
+func ConectarseConKernel(nombreIO string) {
+
+	interfaz := estructuras.Interfaz{
+		Nombre: nombreIO, Tipo: config.Io.Type, UnidadesTrabajo: config.Io.Unit_work_time,
+		Ip: "127.0.0.1", Port: config.Io.Port,
+	}
+
+	body, err := json.Marshal(interfaz)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/interfaz", config.Io.Ip_kernel, config.Io.Port_kernel)
+
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Io.Ip_kernel, config.Io.Port_kernel)
+	}
+
+	log.Printf("respuesta del servidor: %s", resp.Status)
+
+}
+
+func PeticionKernel(w http.ResponseWriter, r *http.Request) {
+
+	decoder := json.NewDecoder(r.Body)
+	var mensaje cliente.Mensaje
+	err := decoder.Decode(&mensaje)
+	if err != nil {
+		w.WriteHeader(http.StatusBadRequest)
+		w.Write([]byte("Error al decodificar mensaje"))
+		return
+	}
+
+	w.WriteHeader(http.StatusOK)
+	w.Write([]byte("ok"))
 }

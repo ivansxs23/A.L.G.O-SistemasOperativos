@@ -55,6 +55,8 @@ func main() {
 
 	mux.HandleFunc("/plani", apis.HandleIniciar_Pausar_Planificacion) //Implementacion de reanudar planificacion Probado o pausar planificacion Probado
 
+	mux.HandleFunc("/interfaz", apis.Interfaz_Conexion) //Interfaz IO
+
 	puerto := strconv.Itoa(config.Kernel.Port)
 	puerto = ":" + puerto
 

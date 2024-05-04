@@ -96795,3 +96795,375 @@ created by net/http.(*Server).Serve
 2024/05/01 22:28:20 respuesta del servidor: 200 OK
 2024/05/01 22:28:20 respuesta del servidor MOtivo : EXIT
 2024/05/01 22:28:20 Proceso finalizado:  2
+2024/05/02 00:59:53 Soy un log
+2024/05/02 00:59:53 Escuchando en puerto: :8001
+2024/05/02 01:01:25 Soy un log
+2024/05/02 01:01:25 Escuchando en puerto: :8001
+2024/05/02 01:01:26 Conexión exitosa
+2024/05/02 01:01:54 Soy un log
+2024/05/02 01:01:54 Escuchando en puerto: :8001
+2024/05/02 01:01:55 Conexión exitosa
+2024/05/02 01:02:54 Soy un log
+2024/05/02 01:02:54 Escuchando en puerto: :8001
+2024/05/02 01:02:55 Conexión exitosa
+2024/05/02 01:04:24 Soy un log
+2024/05/02 01:04:24 Escuchando en puerto: :8001
+2024/05/02 01:04:25 Conexión exitosa
+2024/05/02 01:04:30 http: superfluous response.WriteHeader call from github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion (apis.go:258)
+2024/05/02 01:05:18 Soy un log
+2024/05/02 01:05:18 Escuchando en puerto: :8001
+2024/05/02 01:05:19 Conexión exitosa
+2024/05/03 19:36:47 Soy un log
+2024/05/03 19:36:47 Escuchando en puerto: :8001
+2024/05/03 19:44:42 Interfaz:  Teclado
+2024/05/03 19:44:42 Tipo:  STDOUT
+2024/05/03 19:44:42 Ip:  127.0.0.1
+2024/05/03 19:44:42 Puerto:  8005
+2024/05/03 19:51:39 Soy un log
+2024/05/03 19:51:39 Escuchando en puerto: :8001
+2024/05/03 19:51:48 Interfaz:  Teclado
+2024/05/03 19:51:48 Tipo:  STDOUT
+2024/05/03 19:51:48 Ip:  127.0.0.1
+2024/05/03 19:51:48 Puerto:  8005
+2024/05/03 19:51:53 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/05/03 19:51:53 http: panic serving 127.0.0.1:50806: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129bda0, 0x14fa2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:274 +0x4eb
+net/http.HandlerFunc.ServeHTTP(0xc000138000?, {0x135e700?, 0xc000138000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e700, 0xc000138000}, 0xc000136000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135d8e0?}, {0x135e700, 0xc000138000}, 0xc000136000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc00012a1b0, {0x135e8c8, 0xc000068e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 19:52:27 Soy un log
+2024/05/03 19:52:27 Escuchando en puerto: :8001
+2024/05/03 19:52:30 Interfaz:  Teclado
+2024/05/03 19:52:30 Tipo:  STDOUT
+2024/05/03 19:52:30 Ip:  127.0.0.1
+2024/05/03 19:52:30 Puerto:  8005
+2024/05/03 19:52:35 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/05/03 19:52:35 http: panic serving 127.0.0.1:50810: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129bda0, 0x14fa2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:274 +0x4eb
+net/http.HandlerFunc.ServeHTTP(0xc000186000?, {0x135e700?, 0xc000186000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e700, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135d8e0?}, {0x135e700, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc00016e1b0, {0x135e8c8, 0xc00010ce10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 19:55:22 Soy un log
+2024/05/03 19:55:22 Escuchando en puerto: :8001
+2024/05/03 19:55:24 Interfaz:  Teclado
+2024/05/03 19:55:24 Tipo:  STDOUT
+2024/05/03 19:55:24 Ip:  127.0.0.1
+2024/05/03 19:55:24 Puerto:  8005
+2024/05/03 19:55:29 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/05/03 19:55:29 http: panic serving 127.0.0.1:50822: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129be60, 0x14fa2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:277 +0x521
+net/http.HandlerFunc.ServeHTTP(0xc000106000?, {0x135e840?, 0xc000106000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e840, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135da20?}, {0x135e840, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f61b0, {0x135ea08, 0xc0000a0e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:00:26 Soy un log
+2024/05/03 20:00:26 Escuchando en puerto: :8001
+2024/05/03 20:00:28 Interfaz:  Teclado
+2024/05/03 20:00:28 Tipo:  STDOUT
+2024/05/03 20:00:28 Ip:  127.0.0.1
+2024/05/03 20:00:28 Puerto:  8005
+2024/05/03 20:00:33 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/05/03 20:00:33 http: panic serving 127.0.0.1:50838: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129be60, 0x14fa2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:277 +0x521
+net/http.HandlerFunc.ServeHTTP(0xc000106000?, {0x135e840?, 0xc000106000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e840, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135da20?}, {0x135e840, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f61b0, {0x135ea08, 0xc0000a0e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:02:19 Interfaz:  Teclado
+2024/05/03 20:02:19 Tipo:  STDOUT
+2024/05/03 20:02:19 Ip:  127.0.0.1
+2024/05/03 20:02:19 Puerto:  8005
+2024/05/03 20:02:24 error enviando mensaje a ip:127.0.0.1 puerto:8003
+2024/05/03 20:02:24 http: panic serving 127.0.0.1:50928: runtime error: invalid memory address or nil pointer dereference
+goroutine 33 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129be60, 0x14fa2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:277 +0x521
+net/http.HandlerFunc.ServeHTTP(0xc0001c4000?, {0x135e840?, 0xc0001c4000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e840, 0xc0001c4000}, 0xc0001ba000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135da20?}, {0x135e840, 0xc0001c4000}, 0xc0001ba000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0001b0000, {0x135ea08, 0xc0000a0e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:15:22 Soy un log
+2024/05/03 20:15:22 Escuchando en puerto: :8001
+2024/05/03 20:15:24 Interfaz:  Teclado
+2024/05/03 20:15:24 Tipo:  STDOUT
+2024/05/03 20:15:24 Ip:  127.0.0.1
+2024/05/03 20:15:24 Puerto:  8005
+2024/05/03 20:15:29 Ip:  127.0.0.1
+2024/05/03 20:15:29 Puerto:  8005
+2024/05/03 20:15:29 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 20:15:29 http: panic serving 127.0.0.1:50989: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129bf20, 0x14fb2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Mensaje(0x12a05f200?, {0xc0000b2586, 0x9})
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:285 +0x33c
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x0?, 0x3b?}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:261 +0x271
+net/http.HandlerFunc.ServeHTTP(0xc000186000?, {0x135e8e0?, 0xc000186000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e8e0, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135dac0?}, {0x135e8e0, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f61b0, {0x135eaa8, 0xc0000a0e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:17:17 Soy un log
+2024/05/03 20:17:17 Escuchando en puerto: :8001
+2024/05/03 20:17:18 Interfaz:  Teclado
+2024/05/03 20:17:18 Tipo:  STDOUT
+2024/05/03 20:17:18 Ip:  127.0.0.1
+2024/05/03 20:17:18 Puerto:  8005
+2024/05/03 20:17:18 http: superfluous response.WriteHeader call from github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion (apis.go:260)
+2024/05/03 20:17:23 Ip:  127.0.0.1
+2024/05/03 20:17:23 Puerto:  8005
+2024/05/03 20:17:23 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 20:17:23 http: panic serving 127.0.0.1:51000: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129bf60, 0x14fb2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Mensaje(0x12a05f200?, {0xc0000ac586, 0x9})
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:288 +0x33c
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x135e920, 0xc000106000}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:264 +0x2cc
+net/http.HandlerFunc.ServeHTTP(0xc000106000?, {0x135e920?, 0xc000106000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e920, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135db00?}, {0x135e920, 0xc000106000}, 0xc000104000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc0000f61b0, {0x135eae8, 0xc000098e10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:28:04 Soy un log
+2024/05/03 20:28:04 Escuchando en puerto: :8001
+2024/05/03 20:28:06 Interfaz:  Teclado
+2024/05/03 20:28:06 Tipo:  STDOUT
+2024/05/03 20:28:06 Ip:  127.0.0.1
+2024/05/03 20:28:06 Puerto:  8005
+2024/05/03 20:28:11 Ip:  127.0.0.1
+2024/05/03 20:28:11 Puerto:  8005
+2024/05/03 20:28:11 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 20:28:11 http: panic serving 127.0.0.1:51042: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1854 +0xbf
+panic({0x129bf40, 0x14fb2f0})
+	/usr/local/go/src/runtime/panic.go:890 +0x263
+github.com/sisoputnfrba/tp-golang/kernel/apis.Mensaje(0x12a05f200?, {0xc000122586, 0x9})
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:288 +0x33c
+github.com/sisoputnfrba/tp-golang/kernel/apis.Interfaz_Conexion({0x135e900, 0xc000186000}, 0xffffffffffffffff?)
+	/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/kernel/apis/apis.go:263 +0x29b
+net/http.HandlerFunc.ServeHTTP(0xc000186000?, {0x135e900?, 0xc000186000?}, 0x10663a0?)
+	/usr/local/go/src/net/http/server.go:2122 +0x2f
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x135e900, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2500 +0x149
+net/http.serverHandler.ServeHTTP({0x135dae0?}, {0x135e900, 0xc000186000}, 0xc000184000)
+	/usr/local/go/src/net/http/server.go:2936 +0x316
+net/http.(*conn).serve(0xc00016e1b0, {0x135eac8, 0xc00010ce10})
+	/usr/local/go/src/net/http/server.go:1995 +0x612
+created by net/http.(*Server).Serve
+	/usr/local/go/src/net/http/server.go:3089 +0x5ed
+2024/05/03 20:30:39 Soy un log
+2024/05/03 20:30:39 Escuchando en puerto: :8001
+2024/05/03 20:30:41 Interfaz:  Teclado
+2024/05/03 20:30:41 Tipo:  STDOUT
+2024/05/03 20:30:41 Ip:  127.0.0.1
+2024/05/03 20:30:41 Puerto:  8005
+2024/05/03 20:31:46 Soy un log
+2024/05/03 20:31:46 Escuchando en puerto: :8001
+2024/05/03 20:31:48 Interfaz:  Teclado
+2024/05/03 20:31:48 Tipo:  STDOUT
+2024/05/03 20:31:48 Ip:  127.0.0.1
+2024/05/03 20:31:48 Puerto:  8005
+2024/05/03 20:31:53 Ip:  127.0.0.1
+2024/05/03 20:31:53 Puerto:  8005
+2024/05/03 20:31:53 respuesta del servidor: 200 OK
+2024/05/03 20:32:09 Soy un log
+2024/05/03 20:32:09 Escuchando en puerto: :8001
+2024/05/03 20:32:11 Interfaz:  Teclado
+2024/05/03 20:32:11 Tipo:  STDOUT
+2024/05/03 20:32:11 Ip:  127.0.0.1
+2024/05/03 20:32:11 Puerto:  8005
+2024/05/03 20:32:16 Ip:  127.0.0.1
+2024/05/03 20:32:16 Puerto:  8005
+2024/05/03 20:32:16 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 20:33:15 Soy un log
+2024/05/03 20:33:15 Escuchando en puerto: :8001
+2024/05/03 20:33:16 Interfaz:  Teclado
+2024/05/03 20:33:16 Tipo:  STDOUT
+2024/05/03 20:33:16 Ip:  127.0.0.1
+2024/05/03 20:33:16 Puerto:  8005
+2024/05/03 20:33:21 Ip:  127.0.0.1
+2024/05/03 20:33:21 Puerto:  8005
+2024/05/03 20:33:21 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 20:34:06 Soy un log
+2024/05/03 20:34:06 Escuchando en puerto: :8001
+2024/05/03 20:34:08 Interfaz:  Teclado
+2024/05/03 20:34:08 Tipo:  STDOUT
+2024/05/03 20:34:08 Ip:  127.0.0.1
+2024/05/03 20:34:08 Puerto:  8005
+2024/05/03 20:34:13 Ip:  127.0.0.1
+2024/05/03 20:34:13 Puerto:  8005
+2024/05/03 20:34:13 respuesta del servidor: 200 OK
+2024/05/03 20:34:22 Soy un log
+2024/05/03 20:34:22 Escuchando en puerto: :8001
+2024/05/03 20:34:24 Interfaz:  Teclado
+2024/05/03 20:34:24 Tipo:  STDOUT
+2024/05/03 20:34:24 Ip:  127.0.0.1
+2024/05/03 20:34:24 Puerto:  8005
+2024/05/03 20:34:29 Ip:  127.0.0.1
+2024/05/03 20:34:29 Puerto:  8005
+2024/05/03 20:34:29 Se desconecto la IO
+2024/05/03 20:34:29 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 21:07:51 Soy un log
+2024/05/03 21:07:51 Escuchando en puerto: :8001
+2024/05/03 21:07:53 Interfaz:  Teclado
+2024/05/03 21:07:53 Tipo:  STDOUT
+2024/05/03 21:07:53 Ip:  127.0.0.1
+2024/05/03 21:07:53 Puerto:  8005
+2024/05/03 21:16:31 Soy un log
+2024/05/03 21:16:31 Escuchando en puerto: :8001
+2024/05/03 21:16:34 Interfaz:  Teclado
+2024/05/03 21:16:34 Tipo:  STDOUT
+2024/05/03 21:16:34 Ip:  127.0.0.1
+2024/05/03 21:16:34 Puerto:  8005
+2024/05/03 21:16:40 Interfaz:  Teclado
+2024/05/03 21:16:40 Tipo:  STDOUT
+2024/05/03 21:16:40 Ip:  127.0.0.1
+2024/05/03 21:16:40 Puerto:  8005
+2024/05/03 21:16:40 Ya existe una interfaz con el nombre:  Teclado
+2024/05/03 22:30:07 Soy un log
+2024/05/03 22:30:07 Escuchando en puerto: :8001
+2024/05/03 22:31:49 Interfaz:  Teclado
+2024/05/03 22:31:49 Tipo:  GENERICA
+2024/05/03 22:31:49 Ip:  127.0.0.1
+2024/05/03 22:31:49 Puerto:  8005
+2024/05/03 22:32:07 Se crea el Pid 0 en NEW
+2024/05/03 22:32:07 Proceso en Ready:  0
+2024/05/03 22:32:07 Proceso en ejecucion:  0
+2024/05/03 22:32:07 respuesta del servidor: 200 OK
+2024/05/03 22:32:08 respuesta del servidor: 200 OK
+2024/05/03 22:32:08 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/03 22:32:08 Error en el motivo
+2024/05/03 22:32:55 Soy un log
+2024/05/03 22:32:55 Escuchando en puerto: :8001
+2024/05/03 22:32:58 Interfaz:  Teclado
+2024/05/03 22:32:58 Tipo:  GENERICA
+2024/05/03 22:32:58 Ip:  127.0.0.1
+2024/05/03 22:32:58 Puerto:  8005
+2024/05/03 22:33:00 Se crea el Pid 0 en NEW
+2024/05/03 22:33:00 Proceso en Ready:  0
+2024/05/03 22:33:00 Proceso en ejecucion:  0
+2024/05/03 22:33:00 respuesta del servidor: 200 OK
+2024/05/03 22:33:01 respuesta del servidor: 200 OK
+2024/05/03 22:33:01 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/03 22:33:01 Existe este dispositivo:  Teclado
+2024/05/03 22:33:01 Ip:  127.0.0.1
+2024/05/03 22:33:01 Puerto:  8005
+2024/05/03 22:33:01 respuesta del servidor: 200 OK
+2024/05/03 22:33:01 Conexion exitosa
+2024/05/03 22:35:54 Soy un log
+2024/05/03 22:35:54 Escuchando en puerto: :8001
+2024/05/03 22:35:55 Interfaz:  Teclado
+2024/05/03 22:35:55 Tipo:  GENERICA
+2024/05/03 22:35:55 Ip:  127.0.0.1
+2024/05/03 22:35:55 Puerto:  8005
+2024/05/03 22:35:57 Se crea el Pid 0 en NEW
+2024/05/03 22:35:57 Proceso en Ready:  0
+2024/05/03 22:35:57 Proceso en ejecucion:  0
+2024/05/03 22:35:57 respuesta del servidor: 200 OK
+2024/05/03 22:35:58 respuesta del servidor: 200 OK
+2024/05/03 22:35:58 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/03 22:35:58 Existe este dispositivo:  Teclado
+2024/05/03 22:35:58 Ip:  127.0.0.1
+2024/05/03 22:35:58 Puerto:  8005
+2024/05/03 22:35:58 respuesta del servidor: 200 OK
+2024/05/03 22:35:58 Conexion exitosa
+2024/05/03 22:36:01 PASO TIEMPO DE BLOQUEO:  0
+2024/05/03 22:46:24 Soy un log
+2024/05/03 22:46:24 Escuchando en puerto: :8001
+2024/05/03 22:46:48 Interfaz:  Teclado
+2024/05/03 22:46:48 Tipo:  GENERICA
+2024/05/03 22:46:48 Ip:  127.0.0.1
+2024/05/03 22:46:48 Puerto:  8005
+2024/05/03 22:46:57 Se crea el Pid 0 en NEW
+2024/05/03 22:46:57 Proceso en Ready:  0
+2024/05/03 22:46:57 Proceso en ejecucion:  0
+2024/05/03 22:46:57 respuesta del servidor: 200 OK
+2024/05/03 22:46:58 respuesta del servidor: 200 OK
+2024/05/03 22:46:58 respuesta del servidor MOtivo : IO_GEN_SLEEP
+2024/05/03 22:46:58 Existe este dispositivo:  Teclado
+2024/05/03 22:46:58 Ip:  127.0.0.1
+2024/05/03 22:46:58 Puerto:  8005
+2024/05/03 22:46:58 Se desconecto la IO
+2024/05/03 22:46:58 error enviando mensaje a ip:127.0.0.1 puerto:8005
+2024/05/03 22:46:58 Error en la conexion
+2024/05/03 22:46:58 Error en la conexion
+2024/05/03 22:46:58 Finalizando proceso:  0

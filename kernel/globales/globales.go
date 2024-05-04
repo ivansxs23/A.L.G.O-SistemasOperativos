@@ -16,3 +16,14 @@ var HayPCBsEnNew = make(chan int)
 var ReadyQueue = make(chan estructuras.Pcb, 10)
 var EstadoProceso = make(map[int]string)
 var CanalExecute = make(chan int, 1)
+var CanalBloqueado = make(chan int, 1)
+
+var ListaInterfacesGenericas = make(map[string]int)
+var ListaInterfacesGeneral []*Io = make([]*Io, 0)
+
+type Io struct {
+	Nombre string
+	Tipo   string
+	Ip     string
+	Port   int
+}

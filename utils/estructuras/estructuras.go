@@ -18,19 +18,28 @@ type Pcb struct {
 }
 
 type Pcb_contexto struct {
-	Pid             int    `json:"Pid"`
-	Program_counter int    `json:"Program_counter"`
-	AX              uint8  `json:"AX"`
-	BX              uint8  `json:"BX"`
-	CX              uint8  `json:"CX"`
-	DX              uint8  `json:"DX"`
-	EAX             uint32 `json:"EAX"`
-	EBX             uint32 `json:"EBX"`
-	ECX             uint32 `json:"ECX"`
-	EDX             uint32 `json:"EDX"`
-	SI              uint32 `json:"SI"`
-	DI              uint32 `json:"DI"`
-	Motivo          string `json:"Motivo"`
+	Pid             int     `json:"Pid"`
+	Program_counter int     `json:"Program_counter"`
+	AX              uint8   `json:"AX"`
+	BX              uint8   `json:"BX"`
+	CX              uint8   `json:"CX"`
+	DX              uint8   `json:"DX"`
+	EAX             uint32  `json:"EAX"`
+	EBX             uint32  `json:"EBX"`
+	ECX             uint32  `json:"ECX"`
+	EDX             uint32  `json:"EDX"`
+	SI              uint32  `json:"SI"`
+	DI              uint32  `json:"DI"`
+	Bloqueo         *Motivo `json:"Motivo"`
+}
+
+type Motivo struct {
+	Motivo     string `json:"Motivo"`
+	Parametro1 string `json:"Parametro1"`
+	Parametro2 string `json:"Parametro2"`
+	Parametro3 string `json:"Parametro3"`
+	Parametro4 string `json:"Parametro4"`
+	Parametro5 string `json:"Parametro5"`
 }
 
 type Pedir_instruccion_memoria struct {
@@ -59,4 +68,12 @@ type Registros struct {
 	EDX             uint32
 	SI              uint32
 	DI              uint32
+}
+
+type Interfaz struct {
+	Nombre          string
+	Tipo            string `json:"Type"`
+	UnidadesTrabajo int    `json:"Unit_work_time"`
+	Ip              string `json:"Ip"`
+	Port            int    `json:"Port"`
 }

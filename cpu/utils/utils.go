@@ -50,8 +50,6 @@ func Recibir_contexto(w http.ResponseWriter, r *http.Request) {
 	}
 	log.Println("Me llego un proceso desde kernel")
 
-	log.Print("Motivo: ", contexto.Motivo)
-
 	pcb, err := Ejecutar_proceso(contexto)
 	if err != nil {
 		log.Println("Error al ejecutar proceso")
@@ -119,7 +117,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 	for {
 
 		if interruptor_quantum != 0 {
-			pcb.Motivo = "FIN_QUANTUM"
+			pcb.Bloqueo.Motivo = "FIN_QUANTUM"
 			return pcb, nil
 		}
 
@@ -243,24 +241,23 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			}
 
 		case "IO_GEN_SLEEP":
-			//falta implementar
-			/*
-				nombreIO := palabras[1]
-				unidadesTrabajo := strings.TrimRight(palabras[2], "\n")
-				unidadesTrabajo, err := strconv.Atoi(unidadesTrabajo)
-				if err != nil {
-					fmt.Println("Error al convertir el string a entero:", err)
-					return
-				}
-			*/
-			//pasar nombreIO y unidadesTrabajo al kernel
+
+			nombreIO := palabras[1]
+
+			unidadesTrabajo := strings.TrimRight(palabras[2], "\n")
+
+			pcb.Bloqueo.Motivo = "IO_GEN_SLEEP"
+			pcb.Bloqueo.Parametro1 = nombreIO
+			pcb.Bloqueo.Parametro2 = unidadesTrabajo
+
+			return pcb, nil
 
 		}
 
 		pcb.Program_counter++
 
 	}
-	pcb.Motivo = "EXIT"
+	pcb.Bloqueo.Motivo = "EXIT"
 	return pcb, nil
 
 }
