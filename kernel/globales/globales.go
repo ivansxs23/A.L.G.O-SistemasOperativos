@@ -10,6 +10,10 @@ var Pid int = 0 //Process ID
 
 var ListaNew []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaReady []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
+var ListaReadyAux []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
+
+// podria cambiarse la declaración
+var ListaTiemposAux []int = make([]int, 0)
 var ListaExecute []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaBlocked []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaExit []*estructuras.Pcb = make([]*estructuras.Pcb, 0)

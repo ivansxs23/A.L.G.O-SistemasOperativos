@@ -60,6 +60,31 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 		//Se fija cual proceso mandar a execute
 		if config.Kernel.Planning_algorithm == "VRR" {
 			// Virtual Round Robin
+			if len(globales.ListaReadyAux) != 0 { // revisa si la cola prioritaria tiene elementos, si es asi arranca por esta, sino la normal
+				pcb = globales.ListaReadyAux[0]
+				globales.ListaReadyAux = globales.ListaReadyAux[1:]
+				//  deberia buscar el pcb en globales.listaready y eliminarlo de aca tambien porque estaría duplicado
+				//var indice int
+				//for i, v := range globales.ListaReady{
+				//	if v == pcb {
+				//		indice = i
+				//		break
+				//}	}
+
+				// Eliminar el elemento
+				//	if indice < len(miVector) {
+				//		miVector = append(globales.ListaReady[:indice], globales.ListaReady[indice+1:]...)
+
+				CambiarEstadoPcb(pcb, "EXECUTE")
+				log.Println("Proceso en ejecucion: ", pcb.Pid)
+
+			} else {
+
+				pcb = globales.ListaReady[0]
+				globales.ListaReady = globales.ListaReady[1:]
+				CambiarEstadoPcb(pcb, "EXECUTE")
+				log.Println("Proceso en ejecucion: ", pcb.Pid)
+			}
 			//logica de VRR
 			//Hacer una lista de ready aux
 		} else { //FIFO o RR
@@ -83,6 +108,28 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			InterrumpirProceso("QUANTUM")
 
 		case "VRR":
+			var quantum int
+			// Antes de asignar tiempo de rafaga al quantum me fijo si tengo procesos en la cola auxiliar (prioritaria), si es asi uso ese tiempo
+			if len(globales.ListaTiemposAux) != 0 {
+				quantum = globales.ListaTiemposAux[0]
+				globales.ListaTiemposAux = globales.ListaTiemposAux[1:] //quito el tiempo utilizado de la lista de tiempos
+			} else {
+				quantum = config.Kernel.Quantum
+			} // Obtengo el quantum del archivo de configuración si no tengo quantums auxiliares
+			start := time.Now()
+			time.Sleep(time.Duration(quantum) * time.Millisecond)
+			if pcb.Estado == "BLOQUEADO" { // no supe bien como planteara esta condicion, pero la idea es que si se pone en block realice la cuenta de cuanto ejecutó y le reste al quantum
+				end := time.Now()
+				elapsed := int(end.Sub(start))
+				quantumEspecial := quantum - elapsed
+				//w.mutex
+				globales.ListaTiemposAux = append(globales.ListaTiemposAux, quantumEspecial) //aasigno en la misma posicion los tiempos de ejecucion restantes de q´ y de el proceso prioritario
+				globales.ListaReadyAux = append(globales.ListaReadyAux, pcb)
+				//s.mutex
+			} else {
+				InterrumpirProceso("QUANTUM")
+			}
+
 			// Virtual Round Robin
 			//Hacer una lista de ready aux
 
