@@ -31,6 +31,14 @@ var CanalBloqueado = make(chan int, 1)
 var ListaInterfacesGenericas = make(map[string]int)
 var ListaInterfacesGeneral []*Io = make([]*Io, 0)
 
+var MutexNew sync.Mutex
+var MutexReady sync.Mutex
+var MutexProcesos sync.Mutex
+
+//var MutexExecute sync.Mutex
+//var MutexBlocked sync.Mutex
+//var MutexExit sync.Mutex
+
 type Io struct {
 	Nombre string
 	Tipo   string

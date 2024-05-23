@@ -28,9 +28,13 @@ func IniciarPlanificadorLargoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 		chanMultiprogramacion <- *pcb
 
+		globales.MutexNew.Lock()
 		globales.ListaNew = globales.ListaNew[1:]
+		globales.MutexNew.Unlock()
 
+		globales.MutexReady.Lock()
 		globales.ListaReady = append(globales.ListaReady, pcb)
+		globales.MutexReady.Unlock()
 
 		CambiarEstadoPcb(pcb, "READY")
 		CambioEstadoProceso(pcb.Pid, "READY")
@@ -81,7 +85,9 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			} else {
 
 				pcb = globales.ListaReady[0]
+				globales.MutexReady.Lock()
 				globales.ListaReady = globales.ListaReady[1:]
+				globales.MutexReady.Unlock()
 				CambiarEstadoPcb(pcb, "EXECUTE")
 				log.Println("Proceso en ejecucion: ", pcb.Pid)
 			}
@@ -89,7 +95,9 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			//Hacer una lista de ready aux
 		} else { //FIFO o RR
 			pcb = globales.ListaReady[0]
+			globales.MutexReady.Lock()
 			globales.ListaReady = globales.ListaReady[1:]
+			globales.MutexReady.Unlock()
 			CambiarEstadoPcb(pcb, "EXECUTE")
 			log.Println("Proceso en ejecucion: ", pcb.Pid)
 
@@ -106,7 +114,6 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			// Esperar hasta que el quantum termine
 			time.Sleep(time.Duration(quantum) * time.Millisecond)
 			InterrumpirProceso("QUANTUM")
-
 		case "VRR":
 			var quantum int
 			// Antes de asignar tiempo de rafaga al quantum me fijo si tengo procesos en la cola auxiliar (prioritaria), si es asi uso ese tiempo
@@ -164,13 +171,12 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			CambiarEstadoPcb(pcb, "READY")
 			CambioEstadoProceso(pcb.Pid, "READY")
 			//agregar a ready
+			globales.MutexReady.Lock()
 			globales.ListaReady = append(globales.ListaReady, pcb)
-
-			log.Println("DE ACA")
+			globales.MutexReady.Unlock()
 			go func() {
 				globales.CanalParaEjecutar <- 1
 			}()
-			log.Println("NO PASE")
 		case "IO_GEN_SLEEP":
 			log.Printf("PID: %d - Bloqueado por: INTERFAZ", pcb.Pid)
 			//cambio de estado
@@ -263,9 +269,9 @@ func CrearProceso(pid int) {
 	CambioEstadoProceso(pid, "NEW")
 
 	// Agregar el proceso a la lista de new
-	//mutex.Lock()
+	globales.MutexNew.Lock()
 	globales.ListaNew = append(globales.ListaNew, Pcb)
-	//mutex.Unlock()
+	globales.MutexNew.Unlock()
 
 	log.Printf("Se crea el Pid %d en NEW\n", pid)
 
@@ -276,9 +282,9 @@ func CrearProceso(pid int) {
 }
 
 func CambioEstadoProceso(pid int, estado string) {
-	//mutex.Lock()
+	globales.MutexProcesos.Lock()
 	globales.EstadoProceso[pid] = estado
-	//mutex.Unlock()
+	globales.MutexProcesos.Unlock()
 }
 
 func ListarReady() {
@@ -322,7 +328,9 @@ func Bloqueo_IO_GENERICO(pcb *estructuras.Pcb, canal chan estructuras.Pcb, nombr
 				log.Println("PASO TIEMPO DE BLOQUEO: ", pcb.Pid)
 				CambiarEstadoPcb(pcb, "READY")
 				CambioEstadoProceso(pcb.Pid, "READY")
+				globales.MutexReady.Lock()
 				globales.ListaReady = append(globales.ListaReady, pcb)
+				globales.MutexReady.Unlock()
 				globales.CanalParaEjecutar <- 1
 				return
 			} else {
