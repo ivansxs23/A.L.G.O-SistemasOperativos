@@ -9,6 +9,7 @@ import (
 
 	"github.com/sisoputnfrba/tp-golang/kernel/apis"
 	"github.com/sisoputnfrba/tp-golang/kernel/config"
+	"github.com/sisoputnfrba/tp-golang/kernel/globales"
 	"github.com/sisoputnfrba/tp-golang/kernel/planificador"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
@@ -38,6 +39,8 @@ func main() {
 		log.Println("Error al cargar la configuración")
 		return
 	}
+
+	cargarRecursosDisponibles()
 
 	sem_multiprogramacion := make(chan estructuras.Pcb, config.Kernel.Multiprogramming)
 
@@ -70,4 +73,14 @@ func main() {
 		panic(err)
 	}
 
+}
+
+func cargarRecursosDisponibles() {
+	for _, recurso := range config.Kernel.Resources {
+		for _, instancia := range config.Kernel.Resources_instances {
+
+			globales.Recursos_disponibles = append(globales.Recursos_disponibles, &globales.Recurso{Nombre: recurso, Instancia: instancia})
+
+		}
+	}
 }

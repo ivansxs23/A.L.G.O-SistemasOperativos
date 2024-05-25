@@ -265,6 +265,41 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			return pcb, nil
 
+		case "WAIT":
+
+			recurso := palabras[1]
+
+			log.Printf("PID: %d - Ejecutando: WAIT - %s", pcb.Pid, recurso) //LOG OBLIGATORIO
+
+			pcb.Bloqueo.Motivo = "WAIT"
+			pcb.Bloqueo.Parametro1 = recurso
+
+			pcb.Program_counter++
+
+			return pcb, nil
+
+		case "SIGNAL":
+
+			recurso := palabras[1]
+
+			log.Printf("PID: %d - Ejecutando: SIGNAL - %s", pcb.Pid, recurso) //LOG OBLIGATORIO
+
+			pcb.Bloqueo.Motivo = "SIGNAL"
+			pcb.Bloqueo.Parametro1 = recurso
+
+			pcb.Program_counter++
+
+			return pcb, nil
+
+		case "MOV_IN":
+
+			registro_datos := palabras[1]
+			registro_direccion_logica := palabras[2]
+
+			log.Printf("PID: %d - Ejecutando: MOV_IN - %s %s", pcb.Pid, registro_datos, registro_direccion_logica) //LOG OBLIGATORIO
+
+			//numero_pagina, dezplazamiento := Mmu(registro_datos, registro_direccion_logica)
+
 		}
 
 		pcb.Program_counter++
@@ -426,4 +461,10 @@ func Verificar_registro_distinto_cero(pcb *estructuras.Pcb_contexto, registro st
 	default:
 		return false, fmt.Errorf("Registro no válido: %s", registro)
 	}
+}
+
+func Mmu(registro_datos string, registro_direccion_logica string) (int, int) {
+
+	return 0, 0
+
 }

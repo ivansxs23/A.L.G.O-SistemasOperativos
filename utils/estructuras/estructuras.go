@@ -3,7 +3,7 @@ package estructuras
 type Pcb struct {
 	Pid             int
 	Program_counter int
-	Quantum         int
+	QuantumRestante int
 	AX              uint8
 	BX              uint8
 	CX              uint8

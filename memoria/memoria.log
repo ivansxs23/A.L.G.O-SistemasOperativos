@@ -6986,3 +6986,147 @@
 2024/05/22 20:53:04 PC: 34
 2024/05/22 20:53:04 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/PLANI_1
 2024/05/22 20:53:04 Instruccion:  EXIT
+2024/05/25 16:43:13 Soy un log
+2024/05/25 16:43:13 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/25 16:43:13 Escuchando en puerto: :8002
+2024/05/25 16:44:04 Me llego un proceso desde kernel
+2024/05/25 16:44:04 Pid: 0
+2024/05/25 16:44:04 Path: DEADLOCK_A
+2024/05/25 16:44:06 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:44:06 Pid: 0
+2024/05/25 16:44:06 PC: 0
+2024/05/25 16:44:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:44:06 Instruccion:  SET BX 1
+
+2024/05/25 16:44:07 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:44:07 Pid: 0
+2024/05/25 16:44:07 PC: 1
+2024/05/25 16:44:07 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:44:07 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:04 Me llego un proceso desde kernel
+2024/05/25 16:53:04 Pid: 0
+2024/05/25 16:53:04 Path: DEADLOCK_A
+2024/05/25 16:53:06 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:53:06 Pid: 0
+2024/05/25 16:53:06 PC: 0
+2024/05/25 16:53:06 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:53:06 Instruccion:  SET BX 1
+
+2024/05/25 16:53:07 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:53:07 Pid: 0
+2024/05/25 16:53:07 PC: 1
+2024/05/25 16:53:07 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:53:07 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:42 Me llego un proceso desde kernel
+2024/05/25 16:53:42 Pid: 0
+2024/05/25 16:53:42 Path: DEADLOCK_A
+2024/05/25 16:53:44 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:53:44 Pid: 0
+2024/05/25 16:53:44 PC: 0
+2024/05/25 16:53:44 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:53:44 Instruccion:  SET BX 1
+
+2024/05/25 16:53:45 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:53:45 Pid: 0
+2024/05/25 16:53:45 PC: 1
+2024/05/25 16:53:45 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:53:45 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:54:25 Me llego un proceso desde kernel
+2024/05/25 16:54:25 Pid: 0
+2024/05/25 16:54:25 Path: DEADLOCK_A
+2024/05/25 16:54:27 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:54:27 Pid: 0
+2024/05/25 16:54:27 PC: 0
+2024/05/25 16:54:27 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:54:27 Instruccion:  SET BX 1
+
+2024/05/25 16:54:28 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:54:28 Pid: 0
+2024/05/25 16:54:28 PC: 1
+2024/05/25 16:54:28 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:54:28 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:56:18 Me llego un proceso desde kernel
+2024/05/25 16:56:18 Pid: 0
+2024/05/25 16:56:18 Path: DEADLOCK_A
+2024/05/25 16:56:20 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:56:20 Pid: 0
+2024/05/25 16:56:20 PC: 0
+2024/05/25 16:56:20 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:56:20 Instruccion:  SET BX 1
+
+2024/05/25 16:56:21 Me llego un pedido de instruccion desde cpu
+2024/05/25 16:56:21 Pid: 0
+2024/05/25 16:56:21 PC: 1
+2024/05/25 16:56:21 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 16:56:21 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:05:10 Soy un log
+2024/05/25 17:05:10 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/25 17:05:10 Escuchando en puerto: :8002
+2024/05/25 17:05:14 Me llego un proceso desde kernel
+2024/05/25 17:05:14 Pid: 0
+2024/05/25 17:05:14 Path: DEADLOCK_A
+2024/05/25 17:05:16 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:05:16 Pid: 0
+2024/05/25 17:05:16 PC: 0
+2024/05/25 17:05:16 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:05:16 Instruccion:  SET BX 1
+
+2024/05/25 17:05:17 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:05:17 Pid: 0
+2024/05/25 17:05:17 PC: 1
+2024/05/25 17:05:17 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:05:17 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:08:16 Me llego un proceso desde kernel
+2024/05/25 17:08:16 Pid: 0
+2024/05/25 17:08:16 Path: DEADLOCK_A
+2024/05/25 17:08:18 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:08:18 Pid: 0
+2024/05/25 17:08:18 PC: 0
+2024/05/25 17:08:18 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:08:18 Instruccion:  SET BX 1
+
+2024/05/25 17:08:19 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:08:19 Pid: 0
+2024/05/25 17:08:19 PC: 1
+2024/05/25 17:08:19 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:08:19 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:09:35 Me llego un proceso desde kernel
+2024/05/25 17:09:35 Pid: 0
+2024/05/25 17:09:35 Path: DEADLOCK_A
+2024/05/25 17:09:37 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:09:37 Pid: 0
+2024/05/25 17:09:37 PC: 0
+2024/05/25 17:09:37 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:09:37 Instruccion:  SET BX 1
+
+2024/05/25 17:09:38 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:09:38 Pid: 0
+2024/05/25 17:09:38 PC: 1
+2024/05/25 17:09:38 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:09:38 Instruccion:  IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:19:32 Soy un log
+2024/05/25 17:19:32 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/05/25 17:19:32 Escuchando en puerto: :8002
+2024/05/25 17:19:39 Me llego un proceso desde kernel
+2024/05/25 17:19:39 Pid: 0
+2024/05/25 17:19:39 Path: DEADLOCK_A
+2024/05/25 17:19:41 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:19:41 Pid: 0
+2024/05/25 17:19:41 PC: 0
+2024/05/25 17:19:41 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:19:41 Instruccion:  SET BX 1
+
+2024/05/25 17:19:42 Me llego un pedido de instruccion desde cpu
+2024/05/25 17:19:42 Pid: 0
+2024/05/25 17:19:42 PC: 1
+2024/05/25 17:19:42 Path de instrucciones: /Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas/DEADLOCK_A
+2024/05/25 17:19:42 Instruccion:  IO_GEN_SLEEP Teclado 12
+

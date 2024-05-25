@@ -13,10 +13,13 @@ var ListaReady []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaReadyAux []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 
 // podria cambiarse la declaración
-var ListaTiemposAux []int = make([]int, 0)
+var ListaTiemposAux = make(map[int]int) //[pid]tiempo
+
 var ListaExecute []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaBlocked []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
 var ListaExit []*estructuras.Pcb = make([]*estructuras.Pcb, 0)
+
+var ListaBlockedRecursos = make(map[string][]*estructuras.Pcb) // [recurso]pcb
 
 var Semaforo sync.WaitGroup
 var SemMulti chan estructuras.Pcb
@@ -35,6 +38,8 @@ var MutexNew sync.Mutex
 var MutexReady sync.Mutex
 var MutexProcesos sync.Mutex
 
+var Recursos_disponibles []*Recurso = make([]*Recurso, 0)
+
 //var MutexExecute sync.Mutex
 //var MutexBlocked sync.Mutex
 //var MutexExit sync.Mutex
@@ -44,4 +49,9 @@ type Io struct {
 	Tipo   string
 	Ip     string
 	Port   int
+}
+
+type Recurso struct {
+	Nombre    string
+	Instancia int
 }

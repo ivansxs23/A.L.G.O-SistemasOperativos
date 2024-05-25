@@ -99448,3 +99448,171 @@ created by net/http.(*Server).Serve
 2024/05/22 20:53:05 PID: 0 - FETCH - Program Counter : 34
 2024/05/22 20:53:05 Ejecutando: EXIT
 2024/05/22 20:53:05 PCB:  34
+2024/05/25 16:43:19 Soy un log
+2024/05/25 16:43:19 Escuchando en puerto: :8003
+2024/05/25 16:44:06 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 16:44:06 Fetch
+2024/05/25 16:44:07 Instruccion jojo: SET BX 1
+
+2024/05/25 16:44:07 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 16:44:07 Ejecutando: SET BX 1
+
+2024/05/25 16:44:07 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 16:44:07 Fetch
+2024/05/25 16:44:08 INTERRUPCION DE PROCESO
+2024/05/25 16:44:08 Motivo:  QUANTUM
+2024/05/25 16:44:08 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:44:08 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 16:44:08 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:44:08 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 16:44:08 PCB:  2
+2024/05/25 16:52:53 Soy un log
+2024/05/25 16:52:53 Escuchando en puerto: :8003
+2024/05/25 16:53:06 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 16:53:06 Fetch
+2024/05/25 16:53:07 Instruccion jojo: SET BX 1
+
+2024/05/25 16:53:07 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 16:53:07 Ejecutando: SET BX 1
+
+2024/05/25 16:53:07 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 16:53:07 Fetch
+2024/05/25 16:53:08 INTERRUPCION DE PROCESO
+2024/05/25 16:53:08 Motivo:  QUANTUM
+2024/05/25 16:53:08 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:08 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 16:53:08 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:08 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 16:53:08 PCB:  2
+2024/05/25 16:53:36 Soy un log
+2024/05/25 16:53:36 Escuchando en puerto: :8003
+2024/05/25 16:53:44 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 16:53:44 Fetch
+2024/05/25 16:53:45 Instruccion jojo: SET BX 1
+
+2024/05/25 16:53:45 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 16:53:45 Ejecutando: SET BX 1
+
+2024/05/25 16:53:45 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 16:53:45 Fetch
+2024/05/25 16:53:46 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:46 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 16:53:46 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:53:46 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 16:53:46 PCB:  2
+2024/05/25 16:54:22 Soy un log
+2024/05/25 16:54:22 Escuchando en puerto: :8003
+2024/05/25 16:54:27 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 16:54:27 Fetch
+2024/05/25 16:54:28 Instruccion jojo: SET BX 1
+
+2024/05/25 16:54:28 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 16:54:28 Ejecutando: SET BX 1
+
+2024/05/25 16:54:28 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 16:54:28 Fetch
+2024/05/25 16:54:29 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:54:29 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 16:54:29 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:54:29 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 16:54:29 PCB:  2
+2024/05/25 16:56:12 Soy un log
+2024/05/25 16:56:12 Escuchando en puerto: :8003
+2024/05/25 16:56:20 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 16:56:20 Fetch
+2024/05/25 16:56:21 Instruccion jojo: SET BX 1
+
+2024/05/25 16:56:21 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 16:56:21 Ejecutando: SET BX 1
+
+2024/05/25 16:56:21 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 16:56:21 Fetch
+2024/05/25 16:56:22 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:56:22 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 16:56:22 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 16:56:22 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 16:56:22 PCB:  2
+2024/05/25 17:05:11 Soy un log
+2024/05/25 17:05:11 Escuchando en puerto: :8003
+2024/05/25 17:05:16 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 17:05:16 Fetch
+2024/05/25 17:05:17 Instruccion jojo: SET BX 1
+
+2024/05/25 17:05:17 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 17:05:17 Ejecutando: SET BX 1
+
+2024/05/25 17:05:17 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 17:05:17 Fetch
+2024/05/25 17:05:18 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:05:18 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 17:05:18 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:05:18 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 17:05:18 PCB:  2
+2024/05/25 17:05:36 Soy un log
+2024/05/25 17:05:36 Escuchando en puerto: :8003
+2024/05/25 17:06:30 Soy un log
+2024/05/25 17:06:30 Escuchando en puerto: :8003
+2024/05/25 17:08:18 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 17:08:18 Fetch
+2024/05/25 17:08:19 Instruccion jojo: SET BX 1
+
+2024/05/25 17:08:19 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 17:08:19 Ejecutando: SET BX 1
+
+2024/05/25 17:08:19 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 17:08:19 Fetch
+2024/05/25 17:08:20 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:08:20 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 17:08:20 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:08:20 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 17:08:20 PCB:  2
+2024/05/25 17:09:37 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 17:09:37 Fetch
+2024/05/25 17:09:38 Instruccion jojo: SET BX 1
+
+2024/05/25 17:09:38 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 17:09:38 Ejecutando: SET BX 1
+
+2024/05/25 17:09:38 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 17:09:38 Fetch
+2024/05/25 17:09:39 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:09:39 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 17:09:39 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:09:39 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 17:09:39 PCB:  2
+2024/05/25 17:19:33 Soy un log
+2024/05/25 17:19:33 Escuchando en puerto: :8003
+2024/05/25 17:19:41 LLEGO UN PROCESO DEL KERNEL
+2024/05/25 17:19:41 Fetch
+2024/05/25 17:19:42 Instruccion jojo: SET BX 1
+
+2024/05/25 17:19:42 PID: 0 - FETCH - Program Counter : 0
+2024/05/25 17:19:42 Ejecutando: SET BX 1
+
+2024/05/25 17:19:42 PID: 0 - Ejecutando: SET - BX 1
+2024/05/25 17:19:42 Fetch
+2024/05/25 17:19:43 INTERRUPCION DE PROCESO
+2024/05/25 17:19:43 Motivo:  QUANTUM
+2024/05/25 17:19:43 Instruccion jojo: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:19:43 PID: 0 - FETCH - Program Counter : 1
+2024/05/25 17:19:43 Ejecutando: IO_GEN_SLEEP Teclado 12
+
+2024/05/25 17:19:43 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
+2024/05/25 17:19:43 PCB:  2

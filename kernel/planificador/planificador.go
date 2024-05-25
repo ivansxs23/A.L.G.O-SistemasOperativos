@@ -67,18 +67,6 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			if len(globales.ListaReadyAux) != 0 { // revisa si la cola prioritaria tiene elementos, si es asi arranca por esta, sino la normal
 				pcb = globales.ListaReadyAux[0]
 				globales.ListaReadyAux = globales.ListaReadyAux[1:]
-				//  deberia buscar el pcb en globales.listaready y eliminarlo de aca tambien porque estaría duplicado
-				//var indice int
-				//for i, v := range globales.ListaReady{
-				//	if v == pcb {
-				//		indice = i
-				//		break
-				//}	}
-
-				// Eliminar el elemento
-				//	if indice < len(miVector) {
-				//		miVector = append(globales.ListaReady[:indice], globales.ListaReady[indice+1:]...)
-
 				CambiarEstadoPcb(pcb, "EXECUTE")
 				log.Println("Proceso en ejecucion: ", pcb.Pid)
 
@@ -105,56 +93,48 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 
 		go enviar_pcb_a_cpu(pcb)
 
+		var pcbContexto *estructuras.Pcb_contexto
+
 		switch config.Kernel.Planning_algorithm {
 		case "FIFO":
 			// FIFO
+			pcbContexto = <-Contexto
+			Actualizar_pcb(pcb, pcbContexto)
 
 		case "RR":
 			quantum := config.Kernel.Quantum // Obtengo el quantum del archivo de configuración
 			// Esperar hasta que el quantum termine
 			time.Sleep(time.Duration(quantum) * time.Millisecond)
 			InterrumpirProceso("QUANTUM")
+			pcbContexto = <-Contexto
+			Actualizar_pcb(pcb, pcbContexto)
+
 		case "VRR":
-			var quantum int
-			// Antes de asignar tiempo de rafaga al quantum me fijo si tengo procesos en la cola auxiliar (prioritaria), si es asi uso ese tiempo
-			if len(globales.ListaTiemposAux) != 0 {
-				quantum = globales.ListaTiemposAux[0]
-				globales.ListaTiemposAux = globales.ListaTiemposAux[1:] //quito el tiempo utilizado de la lista de tiempos
-			} else {
-				quantum = config.Kernel.Quantum
-			} // Obtengo el quantum del archivo de configuración si no tengo quantums auxiliares
-			start := time.Now()
-			time.Sleep(time.Duration(quantum) * time.Millisecond)
-			if pcb.Estado == "BLOQUEADO" { // no supe bien como planteara esta condicion, pero la idea es que si se pone en block realice la cuenta de cuanto ejecutó y le reste al quantum
-				end := time.Now()
-				elapsed := int(end.Sub(start))
-				quantumEspecial := quantum - elapsed
-				//w.mutex
-				globales.ListaTiemposAux = append(globales.ListaTiemposAux, quantumEspecial) //aasigno en la misma posicion los tiempos de ejecucion restantes de q´ y de el proceso prioritario
-				globales.ListaReadyAux = append(globales.ListaReadyAux, pcb)
-				//s.mutex
-			} else {
+
+			quantum := pcb.QuantumRestante
+			timer := time.NewTimer(time.Duration(quantum) * time.Millisecond)
+			star := time.Now()
+			select {
+			case <-timer.C:
 				InterrumpirProceso("QUANTUM")
+				pcbContexto = <-Contexto
+				Actualizar_pcb(pcb, pcbContexto)
+				pcb.QuantumRestante = config.Kernel.Quantum
+
+			case pcbContexto = <-Contexto:
+				elapsed := int(time.Since(star).Milliseconds())
+				quantumRestante := quantum - elapsed
+				if quantumRestante > 0 {
+					pcb.QuantumRestante = quantumRestante
+				}
+				Actualizar_pcb(pcb, pcbContexto)
+
+				fmt.Print("Quantum Restante: ", quantumRestante, "\n")
+
 			}
-
-			// Virtual Round Robin
-			//Hacer una lista de ready aux
-
-			//esperar 2 segundos
-
-			//pero se ejecuto 1
-
-			// if q - q* = 0
-			//else pcb->aux
-
-			//recibo_contexto()
 
 		default:
 		}
-
-		pcbContexto := <-Contexto
-
-		Actualizar_pcb(pcb, pcbContexto)
 
 		switch pcbContexto.Bloqueo.Motivo {
 		case "EXIT":
@@ -184,6 +164,73 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			CambioEstadoProceso(pcb.Pid, "BLOCKED")
 			//agregar a blocked
 			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
+
+		case "SIGNAL":
+			recurso := pcbContexto.Bloqueo.Parametro1
+
+			if !ExisteRecurso(recurso) {
+				//eliminar proceso
+				log.Printf("PID: %d - No existe el recurso", pcb.Pid)
+				CambiarEstadoPcb(pcb, "EXIT")
+				CambioEstadoProceso(pcb.Pid, "EXIT")
+				go func() {
+					globales.CanalParaEjecutar <- 1
+				}()
+				<-chanMultiprogramacion
+				break
+			}
+
+			if globales.ListaBlockedRecursos[recurso] != nil {
+
+				//globales.MutexBlocked.Lock()
+				pcb_bloqueado := globales.ListaBlockedRecursos[recurso][0]
+				globales.ListaBlockedRecursos[recurso] = globales.ListaBlockedRecursos[recurso][1:]
+				//globales.MutexBlocked.Unlock()
+
+				//cambio de estado
+				CambiarEstadoPcb(pcb, "READY")
+				CambioEstadoProceso(pcb.Pid, "READY")
+				//agregar a ready
+				globales.MutexReady.Lock()
+				globales.ListaReady = append(globales.ListaReady, pcb_bloqueado)
+				globales.MutexReady.Unlock()
+				go func() {
+					globales.CanalParaEjecutar <- 1
+				}()
+				break
+
+			}
+
+			log.Println("No hay procesos bloqueados por este recurso")
+			SignalRecurso(recurso)
+
+		case "WAIT":
+			recursoConsumir := pcbContexto.Bloqueo.Parametro1
+
+			instancias_recurso := Instancias_recurso(recursoConsumir)
+
+			if instancias_recurso == -1 {
+				//eliminar proceso
+				log.Printf("PID: %d - No existe el recurso", pcb.Pid)
+				CambiarEstadoPcb(pcb, "EXIT")
+				CambioEstadoProceso(pcb.Pid, "EXIT")
+				go func() {
+					globales.CanalParaEjecutar <- 1
+				}()
+				<-chanMultiprogramacion
+			}
+
+			if instancias_recurso > 0 {
+				WaitRecurso(recursoConsumir)
+			} else {
+				//cambio de estado
+				CambiarEstadoPcb(pcb, "BLOCKED")
+				CambioEstadoProceso(pcb.Pid, "BLOCKED")
+				//agregar a blocked
+				//globales.MutexBlocked.Lock()
+				globales.ListaBlockedRecursos[recursoConsumir] = append(globales.ListaBlockedRecursos[recursoConsumir], pcb)
+				//globales.MutexBlocked.Unlock()
+			}
 
 		default:
 			log.Println("Error en el motivo")
@@ -263,7 +310,7 @@ func CrearProceso(pid int) {
 
 	Pcb.Pid = pid
 	Pcb.Program_counter = 0
-	Pcb.Quantum = config.Kernel.Quantum
+	Pcb.QuantumRestante = config.Kernel.Quantum
 	Pcb.Estado = "NEW"
 
 	CambioEstadoProceso(pid, "NEW")
@@ -326,13 +373,25 @@ func Bloqueo_IO_GENERICO(pcb *estructuras.Pcb, canal chan estructuras.Pcb, nombr
 				unidades := globales.ListaInterfacesGenericas[nombre]
 				time.Sleep(time.Duration(tiempo) * time.Duration(unidades) * time.Millisecond)
 				log.Println("PASO TIEMPO DE BLOQUEO: ", pcb.Pid)
-				CambiarEstadoPcb(pcb, "READY")
-				CambioEstadoProceso(pcb.Pid, "READY")
-				globales.MutexReady.Lock()
-				globales.ListaReady = append(globales.ListaReady, pcb)
-				globales.MutexReady.Unlock()
-				globales.CanalParaEjecutar <- 1
-				return
+
+				if pcb.QuantumRestante < config.Kernel.Quantum {
+					CambiarEstadoPcb(pcb, "READY")
+					CambioEstadoProceso(pcb.Pid, "READY")
+					//Agregar Mutex
+					globales.ListaReadyAux = append(globales.ListaReady, pcb)
+					//Agregar Mutex
+					globales.CanalParaEjecutar <- 1
+					return
+				} else {
+
+					CambiarEstadoPcb(pcb, "READY")
+					CambioEstadoProceso(pcb.Pid, "READY")
+					globales.MutexReady.Lock()
+					globales.ListaReady = append(globales.ListaReady, pcb)
+					globales.MutexReady.Unlock()
+					globales.CanalParaEjecutar <- 1
+					return
+				}
 			} else {
 				log.Println("Error en la conexion")
 				log.Println("Finalizando proceso: ", pcb.Pid)
@@ -373,4 +432,38 @@ func RequestConexion(puerto int, ip string) (bool, error) {
 	log.Printf("respuesta del servidor: %s", resp.Status)
 	return true, nil
 
+}
+
+func ExisteRecurso(recurso string) bool {
+	for _, recursoDisponible := range globales.Recursos_disponibles {
+		if recursoDisponible.Nombre == recurso {
+			return true
+		}
+	}
+	return false
+}
+
+func SignalRecurso(recurso string) {
+	for _, recursoDisponible := range globales.Recursos_disponibles {
+		if recursoDisponible.Nombre == recurso {
+			recursoDisponible.Instancia = recursoDisponible.Instancia + 1
+		}
+	}
+}
+
+func WaitRecurso(recurso string) {
+	for _, recursoDisponible := range globales.Recursos_disponibles {
+		if recursoDisponible.Nombre == recurso {
+			recursoDisponible.Instancia = recursoDisponible.Instancia - 1
+		}
+	}
+}
+
+func Instancias_recurso(recurso string) int {
+	for _, recursoDisponible := range globales.Recursos_disponibles {
+		if recursoDisponible.Nombre == recurso {
+			return recursoDisponible.Instancia
+		}
+	}
+	return -1
 }
