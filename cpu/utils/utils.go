@@ -2,6 +2,7 @@ package utils
 
 import (
 	"bytes"
+	"container/list"
 	"encoding/json"
 	"fmt"
 	"log"
@@ -224,6 +225,15 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				//log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
 			}
 
+		case "RESIZE":
+			tamanio, err := strconv.Atoi(palabras[1])
+			if err != nil {
+				fmt.Println("Error al convertir el string a entero:", err)
+				return nil, err
+			}
+			log.Printf("PID: %d - Ejecutando: RESIZE - %d", pcb.Pid, tamanio) //LOG OBLIGATORIO
+			ajustarMemoria(tamanio)
+
 		case "JNZ":
 			registro := palabras[1]
 			pcInstruccion := strings.TrimRight(palabras[2], "\n")
@@ -258,6 +268,33 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			log.Printf("PID: %d - Ejecutando: IO_GEN_SLEEP - %s %s", pcb.Pid, nombreIO, unidadesTrabajo) //LOG OBLIGATORIO
 
 			pcb.Bloqueo.Motivo = "IO_GEN_SLEEP"
+			pcb.Bloqueo.Parametro1 = nombreIO
+			pcb.Bloqueo.Parametro2 = unidadesTrabajo
+
+			pcb.Program_counter++
+
+			return pcb, nil
+
+		case "IO_STDIN_READ":
+			// Esta instrucción solicita al Kernel que mediante la interfaz ingresada se lea desde el STDIN (Teclado) un valor cuyo
+			//tamaño está delimitado por el valor del Registro Tamaño y el mismo se guarde a partir de la Dirección Lógica almacenada en el Registro Dirección.
+			nombreIO := palabras[1]
+			registro_direccion := palabras[2]
+			registro_tamanio := palabras[3]
+			log.Printf("PID: %d - Ejecutando: IO_STDIN_READ - %s %s %s", pcb.Pid, nombreIO, registro_direccion, registro_tamanio)
+			pcb.Bloqueo.Motivo = "IO_STDIN_READ"
+			pcb.Bloqueo.Parametro1 = nombreIO
+			pcb.Program_counter++
+
+			return pcb, nil
+
+		case "IO_STDOUT_WRITE":
+			nombreIO := palabras[1]
+			registro_direccion := palabras[2]
+			registro_tamanio := palabras[3]
+			unidadesTrabajo := "1"
+			log.Printf("PID: %d - Ejecutando: IO_STDOUT_WRITE - %s %s %s", pcb.Pid, nombreIO, registro_direccion, registro_tamanio)
+			pcb.Bloqueo.Motivo = "IO_STDOUT_WRITE"
 			pcb.Bloqueo.Parametro1 = nombreIO
 			pcb.Bloqueo.Parametro2 = unidadesTrabajo
 
@@ -467,4 +504,58 @@ func Mmu(registro_datos string, registro_direccion_logica string) (int, int) {
 
 	return 0, 0
 
+}
+
+func NewTLB(maxEntries int, replacementAlgo string) *TLB {
+	return &TLB{
+		Entries:         make(map[int]*list.Element),
+		List:            list.New(),
+		MaxEntries:      maxEntries,
+		ReplacementAlgo: replacementAlgo,
+	}
+}
+
+// Función para agregar una entrada a la TLB
+func (tlb *TLB) AddEntry(pid int, pagina int, marco int) {
+	if tlb.MaxEntries == 0 {
+		log.Printf("TLB esta desabilitado")
+	}
+
+	entry := &TLBEntry{PID: pid, Pagina: pagina, Marco: marco}
+	element := tlb.List.PushFront(entry)
+	tlb.Entries[pid] = element
+
+	if tlb.List.Len() > tlb.MaxEntries {
+		tlb.reemplazarEntrada()
+	}
+}
+
+// Función para buscar una entrada en la TLB
+func (tlb *TLB) FindEntry(pid int, pagina int) (int, bool) {
+	if element, found := tlb.Entries[pid]; found {
+		entry := element.Value.(*TLBEntry)
+		if entry.Pagina == pagina {
+			if tlb.ReplacementAlgo == "LRU" {
+				tlb.List.MoveToFront(element)
+			}
+			return entry.Marco, true
+		}
+	}
+	return 0, false
+}
+
+// Función para reemplazar una entrada en la TLB según el algoritmo
+func (tlb *TLB) reemplazarEntrada() {
+	var element *list.Element
+	if tlb.ReplacementAlgo == "FIFO" {
+		element = tlb.List.Back()
+	} else if tlb.ReplacementAlgo == "LRU" {
+		element = tlb.List.Back()
+	}
+
+	if element != nil {
+		entry := element.Value.(*TLBEntry)
+		delete(tlb.Entries, entry.PID)
+		tlb.List.Remove(element)
+	}
 }

@@ -1,6 +1,7 @@
 package config
 
 import (
+	"container/list"
 	"encoding/json"
 	"log"
 	"os"
@@ -15,6 +16,21 @@ type Config_cpu struct {
 }
 
 var Cpu *Config_cpu
+
+// Estructura para representar una entrada en la TLB
+type TLBEntry struct {
+	PID    int
+	Pagina int
+	Marco  int
+}
+
+// Estructura para representar la TLB
+type TLB struct {
+	Entries         map[int]*list.Element // Mapa para acceso rápido
+	List            *list.List            // Lista para manejar orden de entradas
+	MaxEntries      int
+	ReplacementAlgo string
+}
 
 func IniciarConfiguracion(filePath string) *Config_cpu {
 	var config *Config_cpu

@@ -95,6 +95,16 @@ func Buscar_instruccion(w http.ResponseWriter, r *http.Request) {
 
 }
 
+func ajustarMemoria(tamanio int, pcb *estructuras.Pcb_contexto) *estructuras.Pcb_contexto {
+	if Memoria.Memory_size-tamanio < 0 {
+		log.Println("Out of Memory")
+		return pcb
+	} else {
+		Memoria.Memory_size -= tamanio
+		return pcb //modificado
+	}
+}
+
 func Buscar_en_path(instruccion estructuras.Pedir_instruccion_memoria) (string, error) {
 
 	algo := config.Memoria.Instruction_path

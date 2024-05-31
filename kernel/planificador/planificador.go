@@ -165,6 +165,22 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 			//agregar a blocked
 			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
 
+		case "IO_STDIN_READ":
+			log.Printf("PID: %d - Bloqueado por: INTERFAZ", pcb.Pid)
+			//cambio de estado
+			CambiarEstadoPcb(pcb, "BLOCKED")
+			CambioEstadoProceso(pcb.Pid, "BLOCKED")
+			//agregar a blocked
+			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
+
+		case "IO_STDOUT_WRITE":
+			log.Printf("PID: %d - Bloqueado por: INTERFAZ", pcb.Pid)
+			//cambio de estado
+			CambiarEstadoPcb(pcb, "BLOCKED")
+			CambioEstadoProceso(pcb.Pid, "BLOCKED")
+			//agregar a blocked
+			go Bloqueo_IO_GENERICO(pcb, chanMultiprogramacion, pcbContexto.Bloqueo.Parametro1, pcbContexto.Bloqueo.Parametro2)
+
 		case "SIGNAL":
 			recurso := pcbContexto.Bloqueo.Parametro1
 
