@@ -2,7 +2,6 @@ package utils
 
 import (
 	"bytes"
-	"container/list"
 	"encoding/json"
 	"fmt"
 	"log"
@@ -232,7 +231,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				return nil, err
 			}
 			log.Printf("PID: %d - Ejecutando: RESIZE - %d", pcb.Pid, tamanio) //LOG OBLIGATORIO
-			ajustarMemoria(tamanio)
+			//ajustarMemoria(tamanio)
 
 		case "JNZ":
 			registro := palabras[1]
@@ -506,7 +505,9 @@ func Mmu(registro_datos string, registro_direccion_logica string) (int, int) {
 
 }
 
-func NewTLB(maxEntries int, replacementAlgo string) *TLB {
+/*
+
+func NewTLB(maxEntries int, replacementAlgo string) config.TLB {
 	return &TLB{
 		Entries:         make(map[int]*list.Element),
 		List:            list.New(),
@@ -559,3 +560,4 @@ func (tlb *TLB) reemplazarEntrada() {
 		tlb.List.Remove(element)
 	}
 }
+*/

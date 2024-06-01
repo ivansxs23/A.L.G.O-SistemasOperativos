@@ -15,6 +15,7 @@ import (
 
 type Pagina struct {
 	Numero int
+	Marco  int
 	// Otros campos según sea necesario
 }
 
@@ -46,6 +47,8 @@ func Crear_proceso(w http.ResponseWriter, r *http.Request) {
 	log.Println("Me llego un proceso desde kernel")
 
 	InstruccionesProceso[proceso.Pid] = proceso.Path_proceso
+
+	TablaDePaginasPorProceso[proceso.Pid] = make([]Pagina, 0) //nuevo probar despues
 
 	log.Print("Pid: ", proceso.Pid)
 	log.Print("Path: ", proceso.Path_proceso)
@@ -95,14 +98,26 @@ func Buscar_instruccion(w http.ResponseWriter, r *http.Request) {
 
 }
 
-func ajustarMemoria(tamanio int, pcb *estructuras.Pcb_contexto) *estructuras.Pcb_contexto {
-	if Memoria.Memory_size-tamanio < 0 {
-		log.Println("Out of Memory")
-		return pcb
-	} else {
-		Memoria.Memory_size -= tamanio
-		return pcb //modificado
+func Reajustar_proceso_memoria(w http.ResponseWriter, r *http.Request) {
+	decoder := json.NewDecoder(r.Body)
+	var instruccion estructuras.Resize
+	err := decoder.Decode(&instruccion)
+	if err != nil {
+		w.WriteHeader(http.StatusBadRequest)
+		w.Write([]byte("Error al decodificar pcb"))
+		return
 	}
+
+	log.Println("Me llego un pedido de instruccion desde cpu")
+	log.Print("Reajustar Proceso: ", instruccion.Pid)
+
+	Ajustar_proceso(instruccion.Pid, instruccion.Ajuste)
+
+	time.Sleep(time.Duration(config.Memoria.Delay_response) * time.Millisecond)
+	//time.Sleep(5 * time.Second)
+
+	w.WriteHeader(http.StatusOK)
+
 }
 
 func Buscar_en_path(instruccion estructuras.Pedir_instruccion_memoria) (string, error) {
@@ -171,4 +186,20 @@ func ReadLineFromFile(filePath string, lineNumber int) (string, error) {
 
 	// Si la línea deseada no se encontró, devolver un error
 	return "", fmt.Errorf("No se encontró la línea %d en el archivo", lineNumber)
+}
+
+func Ajustar_proceso(pid int, tamanio int) {
+
+	//Hacer chequeo en la memoria si hay espacio para mas paginas
+
+	paginasActuales := len(TablaDePaginasPorProceso[pid])
+
+	paginasNecesarias := tamanio / config.Memoria.Page_size
+
+	if paginasNecesarias > paginasActuales {
+		//Agregar paginas
+	} else {
+		//Sacar paginas
+	}
+
 }

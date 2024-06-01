@@ -77,3 +77,8 @@ type Interfaz struct {
 	Ip              string `json:"Ip"`
 	Port            int    `json:"Port"`
 }
+
+type Resize struct {
+	Pid    int `json:"Pid"`
+	Ajuste int `json:"Ajuste"`
+}

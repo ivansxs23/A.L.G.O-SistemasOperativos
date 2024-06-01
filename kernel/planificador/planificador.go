@@ -130,7 +130,6 @@ func PlanificadorCortoPlazo(chanMultiprogramacion chan estructuras.Pcb) {
 				Actualizar_pcb(pcb, pcbContexto)
 
 				fmt.Print("Quantum Restante: ", quantumRestante, "\n")
-
 			}
 
 		default:

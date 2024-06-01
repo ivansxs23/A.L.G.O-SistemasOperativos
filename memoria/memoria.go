@@ -51,9 +51,10 @@ func main() {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
-
 	mux.HandleFunc("/pedido_instruccion", utils.Buscar_instruccion)
 	mux.HandleFunc("/crear_proceso", utils.Crear_proceso)
+
+	mux.HandleFunc("/escribir_memoria", utils.Reajustar_proceso_memoria)
 
 	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto
