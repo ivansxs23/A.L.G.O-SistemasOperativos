@@ -25,10 +25,20 @@ var InstruccionesProceso = make(map[int]string)
 
 var Escribir_memoria = make(chan string, 1)
 
+var Leer_Memoria = make(chan int, 1)
+
+var Borrar_memoria = make(chan int, 1)
+
 func InicializarMemoria(memoria []byte, marcos_libres []bool) {
 	for {
-		<-Escribir_memoria
-
+		select {
+		case escritura := <-Escribir_memoria:
+			Escribir_en_memoria(escritura)
+		case a_leer := <-Leer_Memoria:
+			Leer_en_Memoria(a_leer)
+		case a_borrar := <-Borrar_memoria:
+			Borrar_en_memoria(a_borrar)
+		}
 	}
 
 }
@@ -201,5 +211,17 @@ func Ajustar_proceso(pid int, tamanio int) {
 	} else {
 		//Sacar paginas
 	}
+
+}
+
+func Escribir_en_memoria(escritura string) {
+
+}
+
+func Leer_en_Memoria(marco int) {
+
+}
+
+func Borrar_en_memoria(marco int) {
 
 }

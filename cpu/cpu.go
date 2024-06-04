@@ -29,6 +29,8 @@ func main() {
 	config.Cpu = config.IniciarConfiguracion(path_json) //path hardcodeado
 	// validar que la config este cargada correctamente
 
+	config.Pedir_Tamaño_Pagina()
+
 	if config.Cpu == nil {
 		log.Println("Error al cargar la configuración")
 		return

@@ -3,7 +3,10 @@ package config
 import (
 	"encoding/json"
 	"log"
+	"net/http"
 	"os"
+
+	"github.com/sisoputnfrba/tp-golang/utils/cliente"
 )
 
 type Config_memoria struct {
@@ -28,4 +31,34 @@ func IniciarConfiguracion(filePath string) *Config_memoria {
 	jsonParser.Decode(&config)
 
 	return config
+}
+
+func Dar_Tamaño_pagina(w http.ResponseWriter, r *http.Request) {
+	decoder := json.NewDecoder(r.Body)
+	var mensaje *cliente.Mensaje
+	err := decoder.Decode(&mensaje)
+	if err != nil {
+		w.WriteHeader(http.StatusBadRequest)
+		w.Write([]byte("Error al decodificar pcb"))
+		return
+	}
+
+	tamaño_pagina := Tamaño_pagina{
+		Tamaño: Memoria.Page_size,
+	}
+
+	respuesta, err := json.Marshal(tamaño_pagina)
+
+	if err != nil {
+		log.Println("Error al codificar respuesta")
+		return
+	}
+
+	w.WriteHeader(http.StatusOK)
+	w.Write(respuesta)
+
+}
+
+type Tamaño_pagina struct {
+	Tamaño int
 }

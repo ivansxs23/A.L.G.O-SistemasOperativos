@@ -99616,3 +99616,6 @@ created by net/http.(*Server).Serve
 
 2024/05/25 17:19:43 PID: 0 - Ejecutando: IO_GEN_SLEEP - Teclado 12
 2024/05/25 17:19:43 PCB:  2
+2024/06/04 00:56:35 Soy un log
+2024/06/04 00:56:35 Tamaño de paginas: 16
+2024/06/04 00:56:35 Escuchando en puerto: :8003

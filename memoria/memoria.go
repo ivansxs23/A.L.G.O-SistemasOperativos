@@ -56,6 +56,8 @@ func main() {
 
 	mux.HandleFunc("/escribir_memoria", utils.Reajustar_proceso_memoria)
 
+	mux.HandleFunc("/tamaño_pagina", config.Dar_Tamaño_pagina)
+
 	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto
 
