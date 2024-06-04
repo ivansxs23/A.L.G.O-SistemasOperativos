@@ -501,6 +501,9 @@ func Verificar_registro_distinto_cero(pcb *estructuras.Pcb_contexto, registro st
 
 func Mmu(registro_datos string, registro_direccion_logica string) (int, int) {
 
+	tamaño_pagina := config.Tamaño_pagina_memoria.Tamaño
+	fmt.Print(tamaño_pagina)
+
 	return 0, 0
 
 }

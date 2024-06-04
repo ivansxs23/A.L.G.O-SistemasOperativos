@@ -77,7 +77,7 @@ func Pedir_Tamaño_Pagina() *Tamaño_pagina {
 }
 
 type Tamaño_pagina struct {
-	Tamaño int
+	Tamaño int `json:"tamaño"`
 }
 
 var Tamaño_pagina_memoria *Tamaño_pagina

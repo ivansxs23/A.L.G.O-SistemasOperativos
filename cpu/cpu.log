@@ -99619,3 +99619,6 @@ created by net/http.(*Server).Serve
 2024/06/04 00:56:35 Soy un log
 2024/06/04 00:56:35 Tamaño de paginas: 16
 2024/06/04 00:56:35 Escuchando en puerto: :8003
+2024/06/04 01:06:37 Soy un log
+2024/06/04 01:06:37 Tamaño de paginas: 16
+2024/06/04 01:06:37 Escuchando en puerto: :8003

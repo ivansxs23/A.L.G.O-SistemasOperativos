@@ -60,5 +60,5 @@ func Dar_Tamaño_pagina(w http.ResponseWriter, r *http.Request) {
 }
 
 type Tamaño_pagina struct {
-	Tamaño int
+	Tamaño int `json:"tamaño"`
 }

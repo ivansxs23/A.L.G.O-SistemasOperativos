@@ -7133,3 +7133,6 @@
 2024/06/04 00:56:29 Soy un log
 2024/06/04 00:56:29 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
 2024/06/04 00:56:29 Escuchando en puerto: :8002
+2024/06/04 01:06:24 Soy un log
+2024/06/04 01:06:24 Configuracion cargada: &{Port:8002 Memory_size:4096 Page_size:16 Instruction_path:/Users/adriangil/tp-2024-1c-Los-Pre-Alfa/utils/mappa-pruebas Delay_response:1000}
+2024/06/04 01:06:24 Escuchando en puerto: :8002
