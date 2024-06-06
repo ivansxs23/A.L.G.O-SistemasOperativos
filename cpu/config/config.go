@@ -2,7 +2,6 @@ package config
 
 import (
 	"bytes"
-	"container/list"
 	"encoding/json"
 	"fmt"
 	"log"
@@ -27,14 +26,6 @@ type TLBEntry struct {
 	PID    int
 	Pagina int
 	Marco  int
-}
-
-// Estructura para representar la TLB
-type TLB struct {
-	Entries         map[int]*list.Element // Mapa para acceso rápido
-	List            *list.List            // Lista para manejar orden de entradas
-	MaxEntries      int
-	ReplacementAlgo string
 }
 
 func IniciarConfiguracion(filePath string) *Config_cpu {

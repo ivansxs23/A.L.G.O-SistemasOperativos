@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"math"
 	"net/http"
 	"strconv"
 	"strings"
@@ -13,6 +14,8 @@ import (
 	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
 	"github.com/sisoputnfrba/tp-golang/utils/servidor"
 )
+
+var TLB []*config.TLBEntry = make([]*config.TLBEntry, 0)
 
 var interruptor_quantum = 0
 
@@ -155,7 +158,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			prefijo := registro[:1]
 
-			if prefijo == "E" {
+			if prefijo == "E" || registro == "SI" || registro == "DI" {
 				valor32 := uint32(valorInt)
 				Obtener_setear_valor_registro32(pcb, registro, uint32(valor32))
 
@@ -163,8 +166,6 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				valor8 := uint8(valorInt)
 				Obtener_setear_valor_registro8(pcb, registro, valor8)
 			}
-
-			//log.Print("Registro BX: " + strconv.Itoa(int(pcb.BX)))
 
 		case "SUM":
 			primerRegistro := palabras[1]
@@ -174,7 +175,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			prefijo := primerRegistro[:1]
 
-			if prefijo == "E" {
+			if prefijo == "E" || segundoRegistro == "SI" || segundoRegistro == "DI" {
 				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
@@ -203,7 +204,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			prefijo := primerRegistro[:1]
 
-			if prefijo == "E" {
+			if prefijo == "E" || segundoRegistro == "SI" || segundoRegistro == "DI" {
 				valor1, err := Obtener_valor_registro32(pcb, segundoRegistro)
 				if err != nil {
 					log.Println("Error al obtener valor de registro")
@@ -221,7 +222,6 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 				}
 				Restar_valor_registro8(pcb, primerRegistro, valor1)
 
-				//log.Print("Registro AX: " + strconv.Itoa(int(pcb.AX)))
 			}
 
 		case "RESIZE":
@@ -334,7 +334,11 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			log.Printf("PID: %d - Ejecutando: MOV_IN - %s %s", pcb.Pid, registro_datos, registro_direccion_logica) //LOG OBLIGATORIO
 
-			//numero_pagina, dezplazamiento := Mmu(registro_datos, registro_direccion_logica)
+			numero_pagina, dezplazamiento := Mmu(pcb, registro_direccion_logica)
+
+			Pedido_lectura(pcb.Pid, numero_pagina, dezplazamiento)
+
+		case "MOV_OUT":
 
 		}
 
@@ -374,6 +378,10 @@ func Obtener_setear_valor_registro32(pcb *estructuras.Pcb_contexto, registro str
 		pcb.ECX = valor
 	case "EDX":
 		pcb.EDX = valor
+	case "SI":
+		pcb.SI = valor
+	case "DI":
+		pcb.DI = valor
 	default:
 		fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -406,6 +414,10 @@ func Sumar_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, valo
 		pcb.ECX += valor
 	case "EDX":
 		pcb.EDX += valor
+	case "SI":
+		pcb.SI += valor
+	case "DI":
+		pcb.DI += valor
 	default:
 		fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -438,6 +450,10 @@ func Restar_valor_registro32(pcb *estructuras.Pcb_contexto, registro string, val
 		pcb.ECX -= valor
 	case "EDX":
 		pcb.EDX -= valor
+	case "SI":
+		pcb.SI -= valor
+	case "DI":
+		pcb.DI -= valor
 	default:
 		fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -470,6 +486,10 @@ func Obtener_valor_registro32(pcb *estructuras.Pcb_contexto, registro string) (u
 		return pcb.ECX, nil
 	case "EDX":
 		return pcb.EDX, nil
+	case "SI":
+		return pcb.SI, nil
+	case "DI":
+		return pcb.DI, nil
 	default:
 		return 0, fmt.Errorf("Registro no válido: %s", registro)
 	}
@@ -494,73 +514,67 @@ func Verificar_registro_distinto_cero(pcb *estructuras.Pcb_contexto, registro st
 		return pcb.ECX != 0, nil
 	case "EDX":
 		return pcb.EDX != 0, nil
+	case "SI":
+		return pcb.SI != 0, nil
+	case "DI":
+		return pcb.DI != 0, nil
 	default:
 		return false, fmt.Errorf("Registro no válido: %s", registro)
 	}
 }
 
-func Mmu(registro_datos string, registro_direccion_logica string) (int, int) {
+func Mmu(pcb *estructuras.Pcb_contexto, registro_direccion_logica string) (int, int) {
 
 	tamaño_pagina := config.Tamaño_pagina_memoria.Tamaño
 	fmt.Print(tamaño_pagina)
 
-	return 0, 0
+	valorRegistro, err := Obtener_valor_registro32(pcb, registro_direccion_logica)
+
+	if err != nil {
+		log.Println("Error al obtener valor de registro")
+	}
+
+	valorDireccionLogica := int(valorRegistro)
+
+	numero_pagina := math.Floor(float64(valorDireccionLogica / tamaño_pagina))
+
+	dezplazamiento := valorDireccionLogica - (int(numero_pagina) * tamaño_pagina)
+
+	return int(numero_pagina), dezplazamiento
 
 }
 
-/*
+func Pedido_lectura(pid_proceso int, numero_pagina int, dezplazamiento int) {
 
-func NewTLB(maxEntries int, replacementAlgo string) config.TLB {
-	return &TLB{
-		Entries:         make(map[int]*list.Element),
-		List:            list.New(),
-		MaxEntries:      maxEntries,
-		ReplacementAlgo: replacementAlgo,
+	pedido := estructuras.Pedido_lectura_memoria{
+		Pid:            pid_proceso,
+		Numero_pagina:  numero_pagina,
+		Dezplazamiento: dezplazamiento,
 	}
+
+	body, err := json.Marshal(pedido)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/pedido_lectura", config.Cpu.Ip_memory, config.Cpu.Port_memory)
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Cpu.Ip_memory, config.Cpu.Port_memory)
+	}
+
+	var respuesta estructuras.Respuesta_lectura_memoria
+
+	json.NewDecoder(resp.Body).Decode(&respuesta)
+
+	log.Println("Valor leido:", respuesta.Valor)
+
 }
 
-// Función para agregar una entrada a la TLB
-func (tlb *TLB) AddEntry(pid int, pagina int, marco int) {
-	if tlb.MaxEntries == 0 {
-		log.Printf("TLB esta desabilitado")
-	}
+func Agregar_a_tlb() {
 
-	entry := &TLBEntry{PID: pid, Pagina: pagina, Marco: marco}
-	element := tlb.List.PushFront(entry)
-	tlb.Entries[pid] = element
-
-	if tlb.List.Len() > tlb.MaxEntries {
-		tlb.reemplazarEntrada()
-	}
 }
 
-// Función para buscar una entrada en la TLB
-func (tlb *TLB) FindEntry(pid int, pagina int) (int, bool) {
-	if element, found := tlb.Entries[pid]; found {
-		entry := element.Value.(*TLBEntry)
-		if entry.Pagina == pagina {
-			if tlb.ReplacementAlgo == "LRU" {
-				tlb.List.MoveToFront(element)
-			}
-			return entry.Marco, true
-		}
-	}
-	return 0, false
-}
+func Buscar_en_tlb() {
 
-// Función para reemplazar una entrada en la TLB según el algoritmo
-func (tlb *TLB) reemplazarEntrada() {
-	var element *list.Element
-	if tlb.ReplacementAlgo == "FIFO" {
-		element = tlb.List.Back()
-	} else if tlb.ReplacementAlgo == "LRU" {
-		element = tlb.List.Back()
-	}
-
-	if element != nil {
-		entry := element.Value.(*TLBEntry)
-		delete(tlb.Entries, entry.PID)
-		tlb.List.Remove(element)
-	}
 }
-*/

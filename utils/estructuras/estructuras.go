@@ -82,3 +82,13 @@ type Resize struct {
 	Pid    int `json:"Pid"`
 	Ajuste int `json:"Ajuste"`
 }
+
+type Pedido_lectura_memoria struct {
+	Pid            int `json:"Pid"`
+	Numero_pagina  int `json:"Numero_pagina"`
+	Dezplazamiento int `json:"Dezplazamiento"`
+}
+
+type Respuesta_lectura_memoria struct {
+	Valor string `json:"Valor"`
+}
