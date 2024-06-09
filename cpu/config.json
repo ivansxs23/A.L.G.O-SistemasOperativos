@@ -3,5 +3,32 @@
     "ip_memory": "127.0.0.1",
     "port_memory": 8002,
     "number_felling_tlb": 32,
-    "algorithm_tlb": "FIFO"
+    "algorithm_tlb": "FIFO",
+
+    "interfaces": [
+        {
+            "name": "GenericIO",
+            "type": "generic",
+            "unit_work_time": 1,
+            "ip_kernel": "127.0.0.1",
+            "port_kernel": 8000
+        },
+        {
+            "name": "StdIn",
+            "type": "stdin",
+            "ip_kernel": "127.0.0.1",
+            "port_kernel": 8001,
+            "ip_memory": "127.0.0.1",
+            "port_memory": 8002
+        },
+        {
+            "name": "StdOut",
+            "type": "stdout",
+            "unit_work_time": 2,
+            "ip_kernel": "127.0.0.1",
+            "port_kernel": 8003,
+            "ip_memory": "127.0.0.1",
+            "port_memory": 8004
+        }
+    ]
 }

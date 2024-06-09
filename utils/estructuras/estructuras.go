@@ -78,6 +78,16 @@ type Interfaz struct {
 	Port            int    `json:"Port"`
 }
 
+const (
+	Generic = "generic"
+	Stdin   = "stdin"
+	Stdout  = "stdout"
+)
+
+type IOConfig struct {
+	Interfaces []Interfaz `json:"interfaces"`
+}
+
 type Resize struct {
 	Pid    int `json:"Pid"`
 	Ajuste int `json:"Ajuste"`

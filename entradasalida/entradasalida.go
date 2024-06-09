@@ -24,9 +24,10 @@ func main() {
 		fmt.Println("Error al obtener el directorio actual:", erro)
 		return
 	}
+	path_json := directorioActual + "/config.json"
 
+	config.Io = config.IniciarConfiguracion(path_json)
 	cliente.ConfigurarLogger("entradasalida", directorioActual)
-
 	nombreIO := os.Args[1]
 	pathIo := os.Args[2]
 
