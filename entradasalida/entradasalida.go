@@ -89,3 +89,28 @@ func PeticionKernel(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusOK)
 	w.Write([]byte("ok"))
 }
+
+//DialFS
+
+func ConectarseConMemoria(nombreIO string) {
+
+	interfaz := estructuras.Interfaz{
+		Nombre: nombreIO, Tipo: config.Io.Type, UnidadesTrabajo: config.Io.Unit_work_time,
+		Ip: "127.0.0.1", Port: config.Io.Port,
+	}
+
+	body, err := json.Marshal(interfaz)
+	if err != nil {
+		log.Printf("error codificando mensaje: %s", err.Error())
+	}
+
+	url := fmt.Sprintf("http://%s:%d/interfaz", config.Io.Ip_memory, config.Io.Port_memory)
+
+	resp, err := http.Post(url, "application/json", bytes.NewBuffer(body))
+	if err != nil {
+		log.Printf("error enviando mensaje a ip:%s puerto:%d", config.Io.Ip_memory, config.Io.Port_memory)
+	}
+
+	log.Printf("respuesta del servidor: %s", resp.Status)
+
+}

@@ -7,6 +7,7 @@ import (
 	"os"
 	"strconv"
 
+	"github.com/sisoputnfrba/tp-golang/memoria/apis"
 	"github.com/sisoputnfrba/tp-golang/memoria/config"
 	"github.com/sisoputnfrba/tp-golang/memoria/utils"
 	"github.com/sisoputnfrba/tp-golang/utils/cliente"
@@ -59,6 +60,8 @@ func main() {
 	mux.HandleFunc("/tamaño_pagina", config.Dar_Tamaño_pagina)
 
 	mux.HandleFunc("/pedido_lectura", utils.Pedido_lectura)
+
+	mux.HandleFunc("/interfaz", apis.Interfaz_Conexion) //Interfaz IO
 
 	puerto := strconv.Itoa(config.Memoria.Port)
 	puerto = ":" + puerto

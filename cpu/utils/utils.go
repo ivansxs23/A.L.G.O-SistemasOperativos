@@ -301,6 +301,95 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 
 			return pcb, nil
 
+		case "IO_FS_CREATE":
+			nombreIO := palabras[1]
+			nombreArchivo := palabras[2]
+			log.Printf("PID: %d - Ejecutando: IO_STDOUT_WRITE - %s", pcb.Pid, nombreIO, nombreArchivo)
+			// Creación del archivo en el sistema de archivos
+			err := dialfs.CreateFile(config.Io.Dialfs_path, nombreArchivo)
+			//CreateFile la subí en el discord
+			if err != nil {
+				log.Printf("Error creando archivo: %s", err.Error())
+			}
+
+		case "IO_FS_DELETE":
+			nombreIO := palabras[1]
+			nombreArchivo := palabras[2]
+			log.Printf("PID: %d - Eliminar Archivo: %s", pcb.Pid, nombreIO, nombreArchivo)
+			// Eliminación del archivo en el sistema de archivos
+			err := dialfs.DeleteFile(config.Io.Dialfs_Path, nombreArchivo)
+			//DeleteFile la subí en el discord
+			if err != nil {
+				log.Printf("Error eliminando archivo: %s", err.Error())
+			}
+
+		case "IO_FS_SEEK":
+
+		case "IO_FS_TRUNCATE":
+			nombreIO := palabras[1]
+			nombreArchivo := palabras[2]
+			registroTamanio, err := strconv.Atoi(palabras[2])
+			if err != nil {
+				log.Printf("Error al convertir tamaño: %s", err.Error())
+				break
+			}
+
+			log.Printf("PID: %d - Truncar Archivo: %s - Tamaño: %d", pcb.Pid, nombreIO, nombreArchivo, registroTamanio)
+
+			// Truncate del archivo en el sistema de archivos
+			err = dialfs.TruncateFile(config.Io.Dialfs_Path, nombreArchivo, registroTamanio)
+			//truncateFile la subí en el discord
+			if err != nil {
+				log.Printf("Error truncando archivo: %s", err.Error())
+			}
+
+		case "IO_FS_WRITE": //ARREGLAR
+			nombreIO := palabras[1]
+			nombreArchivo := palabras[2]
+			registroTamanio, err := strconv.Atoi(palabras[2])
+			registroDireccion := palabras[2]
+
+			if err != nil {
+				log.Printf("Error al convertir tamaño: %s", err.Error())
+				break
+			}
+			registroPunteroArchivo, err := strconv.Atoi(palabras[4])
+			if err != nil {
+				log.Printf("Error al convertir puntero de archivo: %s", err.Error())
+				break
+			}
+
+			log.Printf("PID: %d - Escribir Archivo: %s - Tamaño a Escribir: %d - Puntero Archivo: %d", pcb.Pid, nombreIO, nombreArchivo, registroTamanio, registroPunteroArchivo)
+
+			// Escritura en el archivo en el sistema de archivos
+			err = dialfs.WriteFile(config.Io.Dialfs_Path, nombreArchivo, registroDireccion, registroTamanio, registroPunteroArchivo)
+			if err != nil {
+				log.Printf("Error escribiendo en archivo: %s", err.Error())
+			}
+
+		case "IO_FS_READ": //ARREGLAR
+			nombreIO := palabras[1]
+			nombreArchivo := palabras[2]
+			registroTamanio, err := strconv.Atoi(palabras[2])
+			registroDireccion := palabras[2]
+			if err != nil {
+				log.Printf("Error al convertir tamaño: %s", err.Error())
+				break
+			}
+			registroPunteroArchivo, err := strconv.Atoi(palabras[4])
+			if err != nil {
+				log.Printf("Error al convertir puntero de archivo: %s", err.Error())
+				break
+			}
+
+			log.Printf("PID: %d - Leer Archivo: %s - Tamaño a Leer: %d - Puntero Archivo: %d", pcb.Pid, nombreIO, nombreArchivo, registroTamanio, registroPunteroArchivo)
+
+			// Lectura del archivo en el sistema de archivos
+			err = dialfs.ReadFile(config.Io.Dialfs_Path, nombreArchivo, registroDireccion, registroTamanio, registroPunteroArchivo)
+			if err != nil {
+				log.Printf("Error leyendo archivo: %s", err.Error())
+			}
+
 		case "WAIT":
 
 			recurso := palabras[1]
