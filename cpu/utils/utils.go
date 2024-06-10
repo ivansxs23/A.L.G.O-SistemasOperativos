@@ -280,15 +280,18 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			nombreIO := palabras[1]
 			registro_direccion := palabras[2]
 			registro_tamanio := palabras[3]
-			log.Printf("PID: %d - Ejecutando: IO_STDIN_READ - %s %s %s", pcb.Pid, nombreIO, registro_direccion, registro_tamanio)
+			fmt.Scanln(&entrada)
+
 			pcb.Bloqueo.Motivo = "IO_STDIN_READ"
 			pcb.Bloqueo.Parametro1 = nombreIO
+
 			pcb.Program_counter++
 
 			return pcb, nil
 
 		case "IO_STDOUT_WRITE":
 			nombreIO := palabras[1]
+			ejecutarInterfaz(nombreIO, "IO_STDOUT_WRITE")
 			registro_direccion := palabras[2]
 			registro_tamanio := palabras[3]
 			unidadesTrabajo := "1"

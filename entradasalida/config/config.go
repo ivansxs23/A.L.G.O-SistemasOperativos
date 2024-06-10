@@ -19,6 +19,11 @@ type Config_io struct {
 	Dialfs_block_count int    `json:"dialfs_block_count"`
 }
 
+type InterfazIO struct {
+	Nombre        string
+	Configuracion Config_io
+}
+
 var Io *Config_io
 
 func IniciarConfiguracion(filePath string) *Config_io {

@@ -2,54 +2,87 @@ package utils
 
 import (
 	"fmt"
+	"log"
 	"time"
 
-	"github.com/sisoputnfrba/tp-golang/utils/estructuras"
+	"github.com/sisoputnfrba/tp-golang/entradasalida/config"
 )
 
 // Definimos un nuevo tipo que embeba estructuras.Interfaz
-type ManejadorIO struct {
-	*estructuras.Interfaz
+
+func crearInterfaz(nombreInterfaz string, archivoConfig string) config.InterfazIO {
+	var manejador config.InterfazIO
+	manejador.Configuracion = config.IniciarConfiguracion(archivoConfig)
+	manejador.Nombre = nombreInterfaz
+	return manejador
 }
 
-// Método para manejar operaciones genéricas
-func (manejador *ManejadorIO) ManejarOperacionGenerica(operacion string, canalKernel chan string) {
-	fmt.Printf("Interfaz Genérica %s manejando operación: %s\n", manejador.Nombre, operacion)
+var interfaces map[string]config.InterfazIO
+var instruccion string
 
-	// Simular tiempo de procesamiento
-	tiempoProcesamiento := time.Duration(manejador.UnidadesTrabajo) * time.Second
-	time.Sleep(tiempoProcesamiento)
-
-	// Notificar al kernel que la operación ha sido completada
-	canalKernel <- fmt.Sprintf("Operación %s completada por %s", operacion, manejador.Nombre)
+func init() {
+	interfaces = make(map[string]config.InterfazIO)
 }
 
-// Método para manejar operaciones de STDIN
-func (manejador *ManejadorIO) ManejarOperacionStdin(canalKernel chan string) {
-	fmt.Printf("Interfaz STDIN %s esperando entrada\n", manejador.Nombre)
+func ejecutarInterfaz(nombreIO string, instruccion string) {
+	manejador, existe := interfaces[nombreIO]
+	if !existe {
+		log.Printf("No se encontró la interfaz con nombre: %s", nombreIO)
+	}
+	switch manejador.Configuracion.Type {
+	case "Generica":
+		// Método para manejar operaciones genéricas
+		fmt.Printf("Interfaz Genérica %s manejando operación\n", manejador.Nombre)
+		// Simular tiempo de procesamiento
+		tiempoProcesamiento := time.Duration(manejador.Configuracion.Unit_work_time) * time.Second
+		time.Sleep(tiempoProcesamiento)
 
-	var entrada string
-	fmt.Scanln(&entrada)
+	case "StdIn":
+		if instruccion == "IO_STDIN_READ" {
+			// Método para manejar operaciones de STDIN
+			fmt.Printf("Interfaz STDIN %s esperando entrada\n", manejador.Nombre)
+			var entrada string
+			fmt.Scanln(&entrada)
+			if len(entrada) <= registro_tamanio {
+				//signal conectarse memoria
+				//wait escribir en memoria
+				//EscribirEnMemoria(entrada, registro_direccion)
+				//signal escribir en memoria
+				log.Printf("Entrada almacenada en memoria: %s\n", entrada)
+			} else {
+				//signal conectarse memoria
+				//wait escribir en memoria
+				//EscribirEnMemoria(entrada[:registro_tamanio], registro_direccion)
+				// Lógica para manejar la entrada
+				log.Printf("Entrada almacenada en memoria: %s\n", entrada)
+			}
+		} else {
+			log.Printf("error")
+		}
 
-	// Lógica para manejar la entrada
-	fmt.Printf("Entrada almacenada en memoria: %s\n", entrada)
+	case "StdOut":
+		if instruccion == "IO_STDIN_WRITE" {
+			// Método para manejar operaciones de STDOUT
+			fmt.Printf("Interfaz STDOUT %s leyendo de la memoria\n", manejador.Nombre)
 
-	// Notificar al kernel que la operación ha sido completada
-	canalKernel <- fmt.Sprintf("Entrada STDIN completada por %s", manejador.Nombre)
-}
+			// Lógica para manejar la salida
 
-// Método para manejar operaciones de STDOUT
-func (manejador *ManejadorIO) ManejarOperacionStdout(canalKernel chan string) {
-	fmt.Printf("Interfaz STDOUT %s leyendo de la memoria\n", manejador.Nombre)
+			//signal conectarse memoria
+			//wait leer en memoria
+			//salida := Leer_en_Memoria(registro_direccion, registro_tamanio)
+			//signal leer en memoria
+			log.Printf("lo leido de memoria es:  %s")
+			// Lógica para manejar la salida
+			fmt.Println("Salida:", salida)
 
-	// Lógica para manejar la salida
-	salida := "Datos de ejemplo desde la memoria"
-	fmt.Println("Salida:", salida)
+			salida := "Datos de ejemplo desde la memoria"
+			fmt.Println("Salida:", salida)
 
-	// Simular tiempo de procesamiento
-	tiempoProcesamiento := time.Duration(manejador.UnidadesTrabajo) * time.Second
-	time.Sleep(tiempoProcesamiento)
-
-	// Notificar al kernel que la operación ha sido completada
-	canalKernel <- fmt.Sprintf("Salida STDOUT completada por %s", manejador.Nombre)
+			// Simular tiempo de procesamiento
+			tiempoProcesamiento := time.Duration(manejador.Configuracion.Unit_work_time) * time.Second
+			time.Sleep(tiempoProcesamiento)
+		} else {
+			log.Printf("error")
+		}
+	}
 }
