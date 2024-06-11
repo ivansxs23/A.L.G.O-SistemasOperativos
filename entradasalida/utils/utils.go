@@ -3,6 +3,7 @@ package utils
 import (
 	"fmt"
 	"log"
+	"strconv"
 	"time"
 
 	"github.com/sisoputnfrba/tp-golang/entradasalida/config"
@@ -24,17 +25,28 @@ func init() {
 	interfaces = make(map[string]config.InterfazIO)
 }
 
-func ejecutarInterfaz(nombreIO string, instruccion string) {
+func ejecutarInterfaz(nombreIO string, instruccion string, direccion string, tamanio string, pid int) {
 	manejador, existe := interfaces[nombreIO]
 	if !existe {
 		log.Printf("No se encontró la interfaz con nombre: %s", nombreIO)
 	}
+	registro_direccion_tiempo, err := strconv.Atoi(direccion)
+	if err != nil {
+		fmt.Printf("Error al convertir la cadena a número: %v\n", err)
+		return
+	}
+	registro_tamanio, err := strconv.Atoi(tamanio)
+	if err != nil {
+		fmt.Printf("Error al convertir la cadena a número: %v\n", err)
+		return
+	}
+
 	switch manejador.Configuracion.Type {
 	case "Generica":
 		// Método para manejar operaciones genéricas
 		fmt.Printf("Interfaz Genérica %s manejando operación\n", manejador.Nombre)
 		// Simular tiempo de procesamiento
-		tiempoProcesamiento := time.Duration(manejador.Configuracion.Unit_work_time) * time.Second
+		tiempoProcesamiento := time.Duration(registro_direccion_tiempo) * time.Second
 		time.Sleep(tiempoProcesamiento)
 
 	case "StdIn":
@@ -46,7 +58,7 @@ func ejecutarInterfaz(nombreIO string, instruccion string) {
 			if len(entrada) <= registro_tamanio {
 				//signal conectarse memoria
 				//wait escribir en memoria
-				//EscribirEnMemoria(entrada, registro_direccion)
+				//EscribirEnMemoria(entrada, registro_direccion,pid)
 				//signal escribir en memoria
 				log.Printf("Entrada almacenada en memoria: %s\n", entrada)
 			} else {
@@ -71,9 +83,9 @@ func ejecutarInterfaz(nombreIO string, instruccion string) {
 			//wait leer en memoria
 			//salida := Leer_en_Memoria(registro_direccion, registro_tamanio)
 			//signal leer en memoria
-			log.Printf("lo leido de memoria es:  %s")
+			//log.Printf("lo leido de memoria es:  %s")
 			// Lógica para manejar la salida
-			fmt.Println("Salida:", salida)
+			//fmt.Println("Salida:", salida)
 
 			salida := "Datos de ejemplo desde la memoria"
 			fmt.Println("Salida:", salida)

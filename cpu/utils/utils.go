@@ -269,7 +269,7 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			pcb.Bloqueo.Motivo = "IO_GEN_SLEEP"
 			pcb.Bloqueo.Parametro1 = nombreIO
 			pcb.Bloqueo.Parametro2 = unidadesTrabajo
-
+			ejecutarInterfaz(nombreIO, "IO_STDOUT_WRITE", unidadesTrabajo, "")
 			pcb.Program_counter++
 
 			return pcb, nil
@@ -280,26 +280,25 @@ func Ejecutar_proceso(pcb *estructuras.Pcb_contexto) (*estructuras.Pcb_contexto,
 			nombreIO := palabras[1]
 			registro_direccion := palabras[2]
 			registro_tamanio := palabras[3]
-			fmt.Scanln(&entrada)
-
 			pcb.Bloqueo.Motivo = "IO_STDIN_READ"
 			pcb.Bloqueo.Parametro1 = nombreIO
-
+			//signal preguntarKernel  ----- dsps kernel consulta a memoria
+			//wait kernelListo
+			ejecutarInterfaz(nombreIO, "IO_STDOUT_WRITE", registro_direccion, registro_tamanio)
 			pcb.Program_counter++
 
 			return pcb, nil
 
 		case "IO_STDOUT_WRITE":
 			nombreIO := palabras[1]
-			ejecutarInterfaz(nombreIO, "IO_STDOUT_WRITE")
 			registro_direccion := palabras[2]
 			registro_tamanio := palabras[3]
-			unidadesTrabajo := "1"
 			log.Printf("PID: %d - Ejecutando: IO_STDOUT_WRITE - %s %s %s", pcb.Pid, nombreIO, registro_direccion, registro_tamanio)
 			pcb.Bloqueo.Motivo = "IO_STDOUT_WRITE"
 			pcb.Bloqueo.Parametro1 = nombreIO
-			pcb.Bloqueo.Parametro2 = unidadesTrabajo
-
+			//signal preguntarKernel  ----- dsps kernel consulta a memoria
+			//wait kernelListo
+			ejecutarInterfaz(nombreIO, "IO_STDOUT_WRITE", registro_direccion, registro_tamanio)
 			pcb.Program_counter++
 
 			return pcb, nil

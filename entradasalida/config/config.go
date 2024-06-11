@@ -21,7 +21,7 @@ type Config_io struct {
 
 type InterfazIO struct {
 	Nombre        string
-	Configuracion Config_io
+	Configuracion *Config_io
 }
 
 var Io *Config_io
