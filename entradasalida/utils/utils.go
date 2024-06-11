@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"github.com/sisoputnfrba/tp-golang/entradasalida/config"
+	"github.com/sisoputnfrba/tp-golang/entradasalida"
 )
 
 // Definimos un nuevo tipo que embeba estructuras.Interfaz
@@ -46,7 +47,7 @@ func ejecutarInterfaz(nombreIO string, instruccion string, direccion string, tam
 		// Método para manejar operaciones genéricas
 		fmt.Printf("Interfaz Genérica %s manejando operación\n", manejador.Nombre)
 		// Simular tiempo de procesamiento
-		tiempoProcesamiento := time.Duration(registro_direccion_tiempo) * time.Second
+		tiempoProcesamiento := time.Duration(registro_direccion_tiempo*manejador.configuracion.unit_work_time) * time.Second
 		time.Sleep(tiempoProcesamiento)
 
 	case "StdIn":
@@ -57,12 +58,14 @@ func ejecutarInterfaz(nombreIO string, instruccion string, direccion string, tam
 			fmt.Scanln(&entrada)
 			if len(entrada) <= registro_tamanio {
 				//signal conectarse memoria
+				entradasalida.ConectarseConMemoria(nombreIO)
 				//wait escribir en memoria
 				//EscribirEnMemoria(entrada, registro_direccion,pid)
 				//signal escribir en memoria
 				log.Printf("Entrada almacenada en memoria: %s\n", entrada)
 			} else {
 				//signal conectarse memoria
+				entradasalida.ConectarseConMemoria(nombreIO)
 				//wait escribir en memoria
 				//EscribirEnMemoria(entrada[:registro_tamanio], registro_direccion)
 				// Lógica para manejar la entrada
@@ -80,9 +83,12 @@ func ejecutarInterfaz(nombreIO string, instruccion string, direccion string, tam
 			// Lógica para manejar la salida
 
 			//signal conectarse memoria
+			entradasalida.ConectarseConMemoria(nombreIO)
 			//wait leer en memoria
 			//salida := Leer_en_Memoria(registro_direccion, registro_tamanio)
 			//signal leer en memoria
+			tiempoProcesamiento := time.Duration(manejador.configuracion.unit_work_time) * time.Second
+			time.Sleep(tiempoProcesamiento)
 			//log.Printf("lo leido de memoria es:  %s")
 			// Lógica para manejar la salida
 			//fmt.Println("Salida:", salida)
@@ -91,10 +97,25 @@ func ejecutarInterfaz(nombreIO string, instruccion string, direccion string, tam
 			fmt.Println("Salida:", salida)
 
 			// Simular tiempo de procesamiento
-			tiempoProcesamiento := time.Duration(manejador.Configuracion.Unit_work_time) * time.Second
-			time.Sleep(tiempoProcesamiento)
 		} else {
 			log.Printf("error")
 		}
 	}
+}
+
+func Ejecutar(w http.ResponseWriter, r *http.Request ){
+
+	//recibir Direccion Fisica/s , tamaño del registro 
+
+	switch config.Io.Type {
+	case "Generica": 
+		// 
+
+	case "STDIN": 
+		//Entrada por consola 
+
+	case "STDOUT": 
+		//leer en memoria
+	}
+
 }

@@ -42,6 +42,8 @@ func main() {
 	mux.HandleFunc("/mensaje", servidor.RecibirMensaje)
 	mux.HandleFunc("/kernel", PeticionKernel)
 
+	mux.HandleFunc("/ejecutar_Interfaz", utils.Ejecutar)
+
 	puerto := strconv.Itoa(config.Io.Port)
 	puerto = ":" + puerto
 
